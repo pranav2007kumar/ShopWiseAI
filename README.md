@@ -59,42 +59,35 @@ ShopWiseAI is a research framework for explainable product review analysis. Inst
 ### End-to-End Research & Explainability Architecture
 
 ```mermaid
-graph TD
-    Amazon([🛒 Amazon Reviews<br/>600,000 English Reviews]) --> Split1[Product-Disjoint Split<br/>480k Train / 60k Val / 60k Test]
-    SemEval([💻 SemEval Laptop<br/>2,313 Gold ABSA Pairs]) --> Split2[Sentence-Grouped Split<br/>1,629 Train / 330 Val / 354 Test]
-
-    subgraph "Data & Validation Layer"
-        Split1 --> ValCheck[Split Integrity & Schema Checks<br/>src/data_validation.py]
-        Split2 --> ValCheck
+flowchart LR
+    subgraph D["Data & Validation"]
+        A(["Amazon Reviews<br/>600k Reviews"]) --> V["Split & Schema Checks"]
+        S(["SemEval Laptop<br/>2,313 ABSA Pairs"]) --> V
     end
 
-    subgraph "Model Benchmarking Layer"
-        ValCheck --> SentModels[Overall Sentiment Models<br/>VADER · TF-IDF LogReg/SVM<br/>DistilBERT · BERT · RoBERTa]
-        ValCheck --> ABSAModels[Aspect Sentiment Models<br/>VADER · Aspect TF-IDF SVM<br/>DistilBERT · BERT · RoBERTa]
-        SentModels --> Audit[Strict Checkpoint Audits<br/>src/checkpoints.py]
-        ABSAModels --> Audit
+    subgraph M["Modeling & Audit"]
+        V --> SM["Sentiment Models<br/>VADER · TF-IDF<br/>DistilBERT · BERT · RoBERTa"]
+        V --> AM["ABSA Models<br/>VADER · SVM<br/>DistilBERT · BERT · RoBERTa"]
+        SM --> AU["Checkpoint Audits"]
+        AM --> AU
     end
 
-    subgraph "Downstream Product Pipeline"
-        Audit --> RetSent[Retained DistilBERT Sentiment<br/>86.36% Acc · 0.7029 Macro-F1]
-        Audit --> RetABSA[Retained DistilBERT ABSA<br/>72.88% Acc · 0.7160 Macro-F1]
-        RetSent --> Agg[Aggregation Engine<br/>78,968 Aspect Mentions]
-        RetABSA --> Agg
-        Agg --> Ratings[Estimated 1–5 Feature Ratings<br/>1,958 Product/Aspect Pairs]
-        Agg --> Verdicts[Rule-Based Verdicts<br/>52 Rec · 136 Mixed · 12 Avoid]
+    subgraph P["Product Pipeline"]
+        AU --> RS["DistilBERT Sentiment<br/>86.36% Acc · 0.7029 F1"]
+        AU --> RA["DistilBERT ABSA<br/>72.88% Acc · 0.7160 F1"]
+        RS --> AG["78,968 Mentions<br/>1–5 Feature Ratings"]
+        RA --> AG
+        AG --> VD["Product Verdicts<br/>52 Rec · 136 Mixed · 12 Avoid"]
     end
 
-    subgraph "Explainability & Diagnostics"
-        RetSent --> XAI[SHAP & LIME Engine<br/>src/explainability.py]
-        RetABSA --> XAI
-        XAI --> Probes[14 Mixed-Aspect Probes<br/>& Cross-Aspect Confusion]
-        XAI --> Stability[LIME Seed Stability<br/>40 Fits · 5 Seeds]
+    subgraph X["Explainability"]
+        RS --> XAI["SHAP & LIME"]
+        RA --> XAI
+        XAI --> DG["14 Probes &<br/>5-Seed Stability"]
     end
 
-    Ratings --> Outputs[(outputs/<br/>Notebooks · Tables · Graphs · Reports)]
-    Verdicts --> Outputs
-    Probes --> Outputs
-    Stability --> Outputs
+    VD --> O[("outputs/<br/>Notebooks · Tables<br/>Graphs · Reports")]
+    DG --> O
 ```
 
 ### How a Review Is Analyzed
@@ -292,10 +285,6 @@ python -B scripts/evaluate_human_aspects.py "path/to/ShopWiseAI-my-human-labels.
 | SHAP vs. LIME — Example 1 | SHAP vs. LIME — Example 2 |
 | :---: | :---: |
 | ![SHAP vs LIME Example 1](outputs/visualizations/shap_lime_example_1.png) | ![SHAP vs LIME Example 2](outputs/visualizations/shap_lime_example_2.png) |
-
-| SHAP vs. LIME — Example 3 | SHAP vs. LIME — Example 4 |
-| :---: | :---: |
-| ![SHAP vs LIME Example 3](outputs/visualizations/shap_lime_example_3.png) | ![SHAP vs LIME Example 4](outputs/visualizations/shap_lime_example_4.png) |
 
 Pre-computed results are available in `outputs/`:
 - **outputs/notebooks/**: Four executed notebooks with full outputs and plots
