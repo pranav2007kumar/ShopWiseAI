@@ -1,0 +1,149 @@
+{
+  "files": [
+    {
+      "path": "data/processed/absa_train.csv",
+      "source": "pranavkumar2007/shopwise-ai-1/versions/1",
+      "source_file": "absa_train.csv",
+      "bytes": 302546,
+      "sha256": "13de5a2a36e9b414c04ad913ce1b82ea503889e0b99761f7162b9b0a4fd57671",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "data/processed/reviews_test.csv",
+      "source": "pranavkumar2007/shopwise-ai-1/versions/1",
+      "source_file": "reviews_test.csv",
+      "bytes": 50291227,
+      "sha256": "68b5cdd62dcac6de0a3742ae62243b6ccba0a6d3a18d14159b4dc6d5426ff5d5",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "data/processed/reviews_train.csv",
+      "source": "pranavkumar2007/shopwise-ai-1/versions/1",
+      "source_file": "reviews_train.csv",
+      "bytes": 400704536,
+      "sha256": "767f49ef346d0d7ed538f423f3b2692dc75d5d4dbec1374fc35b2dfdb24e3429",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "data/processed/reviews_val.csv",
+      "source": "pranavkumar2007/shopwise-ai-1/versions/1",
+      "source_file": "reviews_val.csv",
+      "bytes": 50851310,
+      "sha256": "f492fb9a0b608f5e7a3e2da44de74140b3d5d1725c81f4ad892fd45d768ec9f7",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/distilbert-absa/config.json",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/2",
+      "source_file": "distilbert-absa/config.json",
+      "bytes": 772,
+      "sha256": "11547f760f0da667b75779772939d6314534b600a586148d8c0e837056b17345",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/distilbert-absa/model.safetensors",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/2",
+      "source_file": "distilbert-absa/model.safetensors",
+      "bytes": 267835644,
+      "sha256": "22a5ce44e69be732762121ee24b3627b9bcf84e4e3af1e1be02c7acf2e360872",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/distilbert-absa/tokenizer.json",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/2",
+      "source_file": "distilbert-absa/tokenizer.json",
+      "bytes": 711494,
+      "sha256": "79ea220416a57ca8acdf069d71875d5d2ddadef66021aeb6c120a7c546c04344",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/distilbert-absa/tokenizer_config.json",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/2",
+      "source_file": "distilbert-absa/tokenizer_config.json",
+      "bytes": 322,
+      "sha256": "797ed9ba72b500001971b827b0040b8743def8ec38f9cd4cda4c4945734d3596",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/distilbert-sentiment/config.json",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/1",
+      "source_file": "distilbert-sentiment/config.json",
+      "bytes": 772,
+      "sha256": "11547f760f0da667b75779772939d6314534b600a586148d8c0e837056b17345",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/distilbert-sentiment/model.safetensors",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/1",
+      "source_file": "distilbert-sentiment/model.safetensors",
+      "bytes": 267835644,
+      "sha256": "b37d9b70b61ba951975a55a059027b047c6a226eedc30ebd27e165673e10f5a6",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/distilbert-sentiment/tokenizer.json",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/1",
+      "source_file": "distilbert-sentiment/tokenizer.json",
+      "bytes": 711494,
+      "sha256": "6928b16ab22c954c59e08e11d4d327b471376fc7f46c039ae8ec80bf2c16b133",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/distilbert-sentiment/tokenizer_config.json",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/1",
+      "source_file": "distilbert-sentiment/tokenizer_config.json",
+      "bytes": 322,
+      "sha256": "797ed9ba72b500001971b827b0040b8743def8ec38f9cd4cda4c4945734d3596",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/tfidf_logreg.joblib",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/1",
+      "source_file": "tfidf_logreg.joblib",
+      "bytes": 2400927,
+      "sha256": "016c4f02a323e11ead0d60428d05b84322d810ccfff75205d283ce1bc20a659c",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "models/tfidf_vectorizer.joblib",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/1",
+      "source_file": "tfidf_vectorizer.joblib",
+      "bytes": 4130905,
+      "sha256": "e90cce0eeedd9304119c72a9e9df4f36fd91cfa3c2ee4ad952aa0a2e0cb67003",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "reports/kaggle-original/notebook-2-v1/metrics.json",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/1",
+      "source_file": "metrics.json",
+      "bytes": 410,
+      "sha256": "d4138c9823e0caea1aa75627c42c7aa1481b4f000ff36a2313c235336419a0a1",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "reports/kaggle-original/notebook-3-v2/absa_metrics.json",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/2",
+      "source_file": "absa_metrics.json",
+      "bytes": 88,
+      "sha256": "5af3b20dd5324d8882b73abde2d321ed7ba289f408a44a798431602251750bb4",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "reports/kaggle-original/notebook-3-v2/aspect_predictions_sample.csv",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/2",
+      "source_file": "aspect_predictions_sample.csv",
+      "bytes": 2333464,
+      "sha256": "ba59a9948424409b374d26c16faa573150fc6db0a50559c5f880ebe7419fbb07",
+      "status": "existing-preserved"
+    },
+    {
+      "path": "reports/kaggle-original/notebook-3-v2/aspect_sentiment_summary.csv",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/2",
+      "source_file": "aspect_sentiment_summary.csv",
+      "bytes": 290,
+      "sha256": "a9738fe2950c6d3b9e802ecdbd2f2fbe540f787e5931aa648294e785ed8e8eb4",
+      "status": "existing-preserved"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,93 @@
+{
+  "TF-IDF LogReg (val)": {
+    "accuracy": 0.8105,
+    "macro_f1": 0.6265,
+    "f1_negative": 0.6623,
+    "f1_neutral": 0.3102,
+    "f1_positive": 0.9069
+  },
+  "DistilBERT (val)": {
+    "accuracy": 0.8672,
+    "macro_f1": 0.6971,
+    "f1_negative": 0.771,
+    "f1_neutral": 0.377,
+    "f1_positive": 0.9433
+  },
+  "BERT-base (val)": {
+    "accuracy": 0.876,
+    "macro_f1": 0.7062,
+    "f1_negative": 0.7802,
+    "f1_neutral": 0.3899,
+    "f1_positive": 0.9484
+  },
+  "RoBERTa-base (val)": {
+    "accuracy": 0.8875,
+    "macro_f1": 0.7265,
+    "f1_negative": 0.7882,
+    "f1_neutral": 0.4349,
+    "f1_positive": 0.9563
+  },
+  "TF-IDF LogReg (test)": {
+    "accuracy": 0.8065,
+    "macro_f1": 0.6296,
+    "f1_negative": 0.6624,
+    "f1_neutral": 0.3216,
+    "f1_positive": 0.9047,
+    "latency_ms": 0.0289,
+    "device": "cpu"
+  },
+  "DistilBERT (test)": {
+    "accuracy": 0.8636,
+    "macro_f1": 0.7029,
+    "f1_negative": 0.7728,
+    "f1_neutral": 0.3952,
+    "f1_positive": 0.9409,
+    "latency_ms": 3.1886,
+    "device": "cuda"
+  },
+  "BERT-base (test)": {
+    "accuracy": 0.8716,
+    "macro_f1": 0.7112,
+    "f1_negative": 0.7784,
+    "f1_neutral": 0.4095,
+    "f1_positive": 0.9456,
+    "latency_ms": 6.4016,
+    "device": "cuda"
+  },
+  "RoBERTa-base (test)": {
+    "accuracy": 0.8807,
+    "macro_f1": 0.725,
+    "f1_negative": 0.7831,
+    "f1_neutral": 0.4393,
+    "f1_positive": 0.9525,
+    "latency_ms": 5.7437,
+    "device": "cuda"
+  },
+  "VADER (test)": {
+    "accuracy": 0.7686,
+    "macro_f1": 0.4988,
+    "f1_negative": 0.4971,
+    "f1_neutral": 0.1197,
+    "f1_positive": 0.8795,
+    "latency_ms": 0.3083,
+    "device": "cpu"
+  },
+  "TF-IDF SVM (test)": {
+    "accuracy": 0.8449,
+    "macro_f1": 0.6265,
+    "f1_negative": 0.673,
+    "f1_neutral": 0.2774,
+    "f1_positive": 0.9292,
+    "latency_ms": 0.0304,
+    "device": "cpu"
+  },
+  "RoBERTa Zero-Shot (test)": {
+    "accuracy": 0.8163,
+    "macro_f1": 0.6003,
+    "f1_negative": 0.6947,
+    "f1_neutral": 0.1928,
+    "f1_positive": 0.9135,
+    "latency_ms": 8.7493,
+    "device": "cuda"
+  }
+}

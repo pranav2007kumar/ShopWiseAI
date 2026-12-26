@@ -1,0 +1,71 @@
+{
+  "evaluated_on": "SemEval-2014 Laptops sentence-grouped held-out test split (n=354), not Amazon reviews",
+  "split_protocol": "sentence-grouped approximately 70/15/15; validation for checkpoint selection only",
+  "split_sizes": {
+    "train": 1629,
+    "validation": 330,
+    "test": 354
+  },
+  "distilbert_absa": {
+    "accuracy": 0.7288,
+    "macro_f1": 0.716,
+    "per_class": {
+      "negative": {
+        "precision": 0.7742,
+        "recall": 0.8136,
+        "f1-score": 0.7934,
+        "support": 118.0
+      },
+      "neutral": {
+        "precision": 0.5143,
+        "recall": 0.7105,
+        "f1-score": 0.5967,
+        "support": 76.0
+      },
+      "positive": {
+        "precision": 0.864,
+        "recall": 0.675,
+        "f1-score": 0.7579,
+        "support": 160.0
+      }
+    }
+  },
+  "comparison": {
+    "RoBERTa-base-ABSA": {
+      "accuracy": 0.7881,
+      "macro_f1": 0.7748
+    },
+    "BERT-base-ABSA": {
+      "accuracy": 0.7345,
+      "macro_f1": 0.7193
+    },
+    "DistilBERT-ABSA (ours)": {
+      "accuracy": 0.7288,
+      "macro_f1": 0.716
+    },
+    "TF-IDF + SVM (aspect-aware)": {
+      "accuracy": 0.7006,
+      "macro_f1": 0.6586
+    },
+    "VADER (sentence-level)": {
+      "accuracy": 0.6243,
+      "macro_f1": 0.5918
+    }
+  },
+  "amazon_star_rating_check": {
+    "negative_share_in_1_star_reviews": 0.7835,
+    "positive_share_in_5_star_reviews": 0.7266
+  },
+  "error_analysis": {
+    "sample_size": 10000,
+    "both_correct": 7626,
+    "only_distilbert": 1007,
+    "only_baseline": 443,
+    "both_wrong": 924,
+    "negation_reviews": 3193,
+    "baseline_acc_with_negation": 0.6993,
+    "distilbert_acc_with_negation": 0.7729,
+    "baseline_acc_without_negation": 0.8574,
+    "distilbert_acc_without_negation": 0.9057
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "https://www.kaggle.com/code/pranavkumar2007/shop-wise-ai-2",
+  "version": 3,
+  "kernel_version_id": 356929287,
+  "successful": true,
+  "runtime_seconds": 13656.9,
+  "strict_checkpoint_audits_passed": true,
+  "test_models": 7,
+  "metrics_csv_consistent": true,
+  "latest_weights_recovered_locally": true,
+  "files": [
+    {
+      "name": "checkpoint_restore_audits.json",
+      "bytes": 11968,
+      "sha256": "ca4c4594d954d7b07163140ec9f27337841908b52e83b6dc7287f0f72b9fdd00"
+    },
+    {
+      "name": "metrics.json",
+      "bytes": 2063,
+      "sha256": "3cea54da54f5c4633a1fe211ea7fb500795800af8e1bb29cbfc89c13b251bec4"
+    },
+    {
+      "name": "model_comparison.csv",
+      "bytes": 1459,
+      "sha256": "372a0a59502a1ee0d0ab9447f47f6babd91c20dd12a39c6753137f7fcf353f3a"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "root": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI",
+  "archive": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI-cleanup-archive-2026-10-16",
+  "moves": [
+    ".runtime",
+    "IMPLEMENTATION_PLAN.md",
+    "PROJECT_OVERVIEW.md",
+    "ShopWiseAI-architecture_diag.png",
+    "ShopWiseAI_Project_Report.pdf",
+    "_archive_before_2026-09-18_cleanup",
+    "app",
+    "kaggle-ready",
+    "shopwise-ai-1.ipynb",
+    "shopwise-ai-2.ipynb",
+    "shopwise-ai-3.ipynb",
+    "shopwise-ai-4-verdict-and-inference.ipynb",
+    ".runtime-xai/benchmark",
+    "data/raw",
+    "models/.complete",
+    "models/absa_metrics.json",
+    "models/distilbert-absa",
+    "models/distilbert-sentiment",
+    "models/metrics.json",
+    "models/notebook-2-v2",
+    "models/tfidf_logreg.joblib",
+    "models/tfidf_vectorizer.joblib",
+    "reports/CHECKPOINT_REVIEW.md",
+    "reports/MODEL_COMPARISON.md",
+    "reports/NOTEBOOK_2_VERSION_2_RESULTS.md",
+    "reports/NOTEBOOK_4_VERSION_1_RESULTS.md",
+    "reports/first-review-ppt.pdf",
+    "reports/first-review-ppt.tex",
+    "reports/latest_model_verification.json",
+    "reports/notebook4_validation.json",
+    "reports/recovered_model_verification.json",
+    "scripts/__pycache__",
+    "scripts/import_outputs.py",
+    "scripts/prepare_corrected_refresh.py",
+    "scripts/recover_kaggle_outputs.py",
+    "scripts/recover_latest_models.py",
+    "scripts/retry_kaggle_transfers.py",
+    "scripts/smoke_app.py",
+    "scripts/update_checkpoint_notebooks.py",
+    "scripts/verify_recovered_models.py",
+    "src/__pycache__",
+    "src/inference.py",
+    "tests/__pycache__",
+    "tests/test_inference.py",
+    "tests/test_model_loading.py",
+    ".runtime-xai/lime/__pycache__",
+    "data/processed/.complete",
+    "data/processed/aspect_sentiment_summary.csv",
+    "data/processed/product_aspect_summary_test.csv",
+    "data/processed/product_verdicts_test.csv",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/ShopWiseAI-architecture-professional.png",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/ShopWiseAI-architecture-professional.svg",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/ShopWiseAI-architecture.png",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/ShopWiseAI-architecture.svg",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/ShopWiseAI-results.xlsx.inspect.ndjson",
+    "reports/kaggle-original/latest-model-staging",
+    "reports/kaggle-original/notebook-2-v1",
+    "reports/kaggle-original/notebook-2-v2",
+    "reports/kaggle-original/notebook-3-v2",
+    "reports/kaggle-original/notebook-4-v1",
+    "reports/kaggle-original/recovery_attempt_1.json",
+    "reports/kaggle-original/retry_manifest.json",
+    ".runtime-xai/lime/tests/__pycache__",
+    ".runtime-xai/lime/utils/__pycache__",
+    ".runtime-xai/lime/wrappers/__pycache__",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/build/Aspect_counts.png",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/build/Aspect_ratings.png",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/build/Products.png",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/build/Results.png",
+    "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/build/architecture.mjs",
+    "reports/kaggle-original/notebook-2-v3/.complete",
+    "reports/kaggle-original/notebook-3-v3/.complete",
+    "reports/kaggle-original/notebook-4-v2/.complete"
+  ],
+  "backup_before_edit": [
+    "README.md",
+    "PROJECT_STATUS.md",
+    "requirements.txt",
+    "scripts/check_project.py",
+    "tests/run_all_tests.py"
+  ],
+  "protected_files": [
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/config.json",
+      "sha256": "11547f760f0da667b75779772939d6314534b600a586148d8c0e837056b17345"
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/model.safetensors",
+      "sha256": "5f00cc4979badf3c28acc263fbf81ec62ff2b65175a2df66edf45ede851f22a0"
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/tokenizer.json",
+      "sha256": "6928b16ab22c954c59e08e11d4d327b471376fc7f46c039ae8ec80bf2c16b133"
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/tokenizer_config.json",
+      "sha256": "797ed9ba72b500001971b827b0040b8743def8ec38f9cd4cda4c4945734d3596"
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/config.json",
+      "sha256": "11547f760f0da667b75779772939d6314534b600a586148d8c0e837056b17345"
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/model.safetensors",
+      "sha256": "f411e9a00e96ad2335a70f2c8f0f15bb656d9d97f31e2b5d426e41de2ec6d9d8"
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/tokenizer.json",
+      "sha256": "79ea220416a57ca8acdf069d71875d5d2ddadef66021aeb6c120a7c546c04344"
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/tokenizer_config.json",
+      "sha256": "797ed9ba72b500001971b827b0040b8743def8ec38f9cd4cda4c4945734d3596"
+    },
+    {
+      "path": "data/processed/reviews_test.csv",
+      "sha256": "68b5cdd62dcac6de0a3742ae62243b6ccba0a6d3a18d14159b4dc6d5426ff5d5"
+    },
+    {
+      "path": "data/processed/reviews_train.csv",
+      "sha256": "767f49ef346d0d7ed538f423f3b2692dc75d5d4dbec1374fc35b2dfdb24e3429"
+    },
+    {
+      "path": "data/processed/reviews_val.csv",
+      "sha256": "f492fb9a0b608f5e7a3e2da44de74140b3d5d1725c81f4ad892fd45d768ec9f7"
+    },
+    {
+      "path": "data/processed/absa_train.csv",
+      "sha256": "13de5a2a36e9b414c04ad913ce1b82ea503889e0b99761f7162b9b0a4fd57671"
+    },
+    {
+      "path": "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/notebooks/ShopWiseAI-1-v1-executed.ipynb",
+      "sha256": "863af721fe644afb22646324f88e8e733e1f860b381f0c13b086862b08ac8bea"
+    },
+    {
+      "path": "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/notebooks/ShopWiseAI-2-v3-executed.ipynb",
+      "sha256": "348de1dec301efc1e851f3f5a123a885f0569fbb843de1329f661065338eb11a"
+    },
+    {
+      "path": "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/notebooks/ShopWiseAI-3-v3-executed.ipynb",
+      "sha256": "5c804ebe36a0f0be4ba2e77f644750496dfcca55ad9a99df12559591f8b36f2f"
+    },
+    {
+      "path": "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/notebooks/ShopWiseAI-4-v2-executed.ipynb",
+      "sha256": "625e8f6e29d038cac3fb52c37228e8ad0b2fb9c42d9faa81ccd12e9ed3c12df6"
+    },
+    {
+      "path": "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/notebooks/ShopWiseAI-5-SHAP-LIME-executed.ipynb",
+      "sha256": "27b2e7f81af1e7ab13e77ba389e73eecb27fcb9ea70385288199edfbf6ed907d"
+    },
+    {
+      "path": "outputs/01a1216b-f644-7303-80e4-51ea0b6290be/notebooks/ShopWiseAI-6-Extended-validation-executed.ipynb",
+      "sha256": "d5cb918775d88ea296be3446d086aa793a4629aa33986486ecd201449c82c175"
+    }
+  ]
+}

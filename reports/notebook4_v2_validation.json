@@ -1,0 +1,90 @@
+{
+  "source": "https://www.kaggle.com/code/pranavkumar2007/shop-wiseai-4",
+  "version": 2,
+  "kernel_version_id": 356996130,
+  "saved_run_seconds": 645.4,
+  "validation_passed": true,
+  "reviews": 60000,
+  "products": 200,
+  "reviews_per_product": 300,
+  "aspect_rows": 1958,
+  "aspect_mentions": 78968,
+  "verdict_counts": {
+    "Mixed": 136,
+    "Recommended": 52,
+    "Avoid": 12
+  },
+  "score_min": -0.526,
+  "score_max": 0.774,
+  "spearman_score_mean_stars": 0.5651019802704524,
+  "checks": [
+    "Exact test-product coverage",
+    "Integer nonnegative aspect counts",
+    "Mention sums",
+    "Scores and verdict bands recomputed from aspect counts",
+    "Confidence bands recomputed",
+    "Mean stars recomputed from original reviews"
+  ],
+  "limitations": [
+    "Star agreement is a proxy, not human-verified recommendation accuracy.",
+    "Aspects use keyword matching; verdict thresholds are hand-selected.",
+    "Confidence bands describe evidence volume, not calibrated probabilities."
+  ],
+  "files": [
+    {
+      "name": "product_verdicts_test.csv",
+      "bytes": 58681,
+      "sha256": "5c968020e5f1a9f8a379195587954267be66c50306f79225df34fdeb616b0041"
+    },
+    {
+      "name": "product_aspect_summary_test.csv",
+      "bytes": 53660,
+      "sha256": "ad09e4d7cc83886b1dc037934ab431940a15653b00aa17fbf4c4c51d497ea9bd"
+    },
+    {
+      "name": "input_provenance.json",
+      "bytes": 744,
+      "sha256": "2a69e1b9a564c8810b2516f725dac316ac1141277d32020c37c96bc35585514e"
+    },
+    {
+      "name": "sentiment_test_metrics.json",
+      "bytes": 1142,
+      "sha256": "c59c780f7dbdbe21f19bebd3d36788e35a61d17349c6e5bc09b544ca9f38b3fb"
+    },
+    {
+      "name": "error_analysis_corrected.json",
+      "bytes": 524,
+      "sha256": "a101e66f9b766aaaf83030a2063b6bccbe114687ed6221408e8f525f50866fce"
+    },
+    {
+      "name": "error_analysis_predictions.csv",
+      "bytes": 2518178,
+      "sha256": "e555e2e930728994aaae7c6e17b5c91a17d86851e52853f863247a936fd0bae6"
+    },
+    {
+      "name": "negation_examples.csv",
+      "bytes": 3751,
+      "sha256": "5a83971da658d38bd0f18a56432cc6e822948749c7f273244c7d000b11162c84"
+    }
+  ],
+  "corrected_model_hashes_verified": true,
+  "error_analysis_recomputed": true,
+  "full_sentiment_metrics_match_saved_v3": true,
+  "error_analysis": {
+    "sample_size": 10000,
+    "sample_seed": 42,
+    "sentiment_notebook_version": 3,
+    "both_correct": 7628,
+    "only_distilbert": 1006,
+    "only_baseline": 441,
+    "both_wrong": 925,
+    "negation_reviews": 3193,
+    "baseline_acc_with_negation": 0.6993423113059818,
+    "distilbert_acc_with_negation": 0.7726276229251487,
+    "baseline_acc_without_negation": 0.8573527251358896,
+    "distilbert_acc_without_negation": 0.9059791391214925,
+    "limitation": "Observational negation slice using star-derived labels; not a causal experiment."
+  },
+  "sentiment_accuracy": 0.8635833333333334,
+  "sentiment_macro_f1": 0.7029450348345785
+}

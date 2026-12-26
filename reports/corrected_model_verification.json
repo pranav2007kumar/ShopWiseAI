@@ -1,0 +1,23 @@
+{
+  "models": [
+    {
+      "path": "notebook-2-v3/distilbert-sentiment",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-2-v3\\distilbert-sentiment",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "device": "cpu",
+      "sanity_prediction_labels": [
+        "positive",
+        "negative",
+        "neutral"
+      ],
+      "note": "Corrected version 3: loading and three-example execution verified; full 60,000-review score not rerun locally. Saved strict best-checkpoint audits passed."
+    }
+  ]
+}

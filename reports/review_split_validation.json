@@ -1,0 +1,32 @@
+{
+  "train": {
+    "reviews": 480000,
+    "products": 1600,
+    "sentiment_counts": {
+      "positive": 382080,
+      "negative": 65286,
+      "neutral": 32634
+    },
+    "empty_bert_text": 106
+  },
+  "val": {
+    "reviews": 60000,
+    "products": 200,
+    "sentiment_counts": {
+      "positive": 47842,
+      "negative": 8175,
+      "neutral": 3983
+    },
+    "empty_bert_text": 16
+  },
+  "test": {
+    "reviews": 60000,
+    "products": 200,
+    "sentiment_counts": {
+      "positive": 47449,
+      "negative": 8303,
+      "neutral": 4248
+    },
+    "empty_bert_text": 15
+  }
+}

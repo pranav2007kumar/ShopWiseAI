@@ -1,0 +1,1026 @@
+{
+  "text": "That was probably the main concern I had before buying the product since many reviews said that the phone with a case on it didn't fit in the armband.",
+  "aspect": "fit",
+  "origin": "unlabelled Amazon pilot",
+  "id": "A004",
+  "prediction": "negative",
+  "runs": [
+    {
+      "task": "absa",
+      "text": "That was probably the main concern I had before buying the product since many reviews said that the phone with a case on it didn't fit in the armband.",
+      "fixed_aspect": "fit",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8155369162559509,
+        "neutral": 0.14858131110668182,
+        "positive": 0.035881757736206055
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 7,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.721364427798924,
+        "intercept": 0.31400119216761646,
+        "surrogate_prediction": 0.6087884216891095,
+        "original_prediction_residual": -0.2067484945668414,
+        "seconds": 43.08016930001031,
+        "features": [
+          {
+            "index": 26,
+            "token": "fit",
+            "weight": 0.04638085955060989
+          },
+          {
+            "index": 5,
+            "token": "concern",
+            "weight": 0.0456794618533999
+          },
+          {
+            "index": 24,
+            "token": "didn",
+            "weight": 0.03323891516250161
+          },
+          {
+            "index": 25,
+            "token": "t",
+            "weight": 0.0328429587054939
+          },
+          {
+            "index": 18,
+            "token": "phone",
+            "weight": 0.028129167431187103
+          },
+          {
+            "index": 11,
+            "token": "product",
+            "weight": 0.027361694391802655
+          },
+          {
+            "index": 13,
+            "token": "many",
+            "weight": 0.020294226270030125
+          },
+          {
+            "index": 21,
+            "token": "case",
+            "weight": 0.02016929793930173
+          },
+          {
+            "index": 2,
+            "token": "probably",
+            "weight": 0.01649670243910383
+          },
+          {
+            "index": 15,
+            "token": "said",
+            "weight": 0.015952365112205675
+          },
+          {
+            "index": 23,
+            "token": "it",
+            "weight": 0.015758738476649856
+          },
+          {
+            "index": 3,
+            "token": "the",
+            "weight": -0.00751715781079314
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "That was probably the main concern I had before buying the product since many reviews said that the phone with a case on it didn't fit in the armband.",
+      "fixed_aspect": "fit",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8155369162559509,
+        "neutral": 0.14858131110668182,
+        "positive": 0.035881757736206055
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 21,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7370637955143384,
+        "intercept": 0.32220251417569346,
+        "surrogate_prediction": 0.6091240616432043,
+        "original_prediction_residual": -0.2064128546127466,
+        "seconds": 40.82852320000529,
+        "features": [
+          {
+            "index": 5,
+            "token": "concern",
+            "weight": 0.046396162917691615
+          },
+          {
+            "index": 26,
+            "token": "fit",
+            "weight": 0.04403735012012865
+          },
+          {
+            "index": 25,
+            "token": "t",
+            "weight": 0.04041269122485094
+          },
+          {
+            "index": 24,
+            "token": "didn",
+            "weight": 0.03302896126921046
+          },
+          {
+            "index": 11,
+            "token": "product",
+            "weight": 0.029077882898350612
+          },
+          {
+            "index": 18,
+            "token": "phone",
+            "weight": 0.02902039037889628
+          },
+          {
+            "index": 21,
+            "token": "case",
+            "weight": 0.022402221694278458
+          },
+          {
+            "index": 22,
+            "token": "on",
+            "weight": 0.021832184910756475
+          },
+          {
+            "index": 29,
+            "token": "armband",
+            "weight": 0.019613014821143936
+          },
+          {
+            "index": 16,
+            "token": "that",
+            "weight": 0.01808674853357057
+          },
+          {
+            "index": 3,
+            "token": "the",
+            "weight": -0.00880426000407848
+          },
+          {
+            "index": 6,
+            "token": "I",
+            "weight": -0.008181801297288628
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "That was probably the main concern I had before buying the product since many reviews said that the phone with a case on it didn't fit in the armband.",
+      "fixed_aspect": "fit",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8155369162559509,
+        "neutral": 0.14858131110668182,
+        "positive": 0.035881757736206055
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 42,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7136081057610553,
+        "intercept": 0.3185882653629679,
+        "surrogate_prediction": 0.6159196441239904,
+        "original_prediction_residual": -0.19961727213196057,
+        "seconds": 40.75607190000301,
+        "features": [
+          {
+            "index": 5,
+            "token": "concern",
+            "weight": 0.05516215222092776
+          },
+          {
+            "index": 26,
+            "token": "fit",
+            "weight": 0.05018617976297986
+          },
+          {
+            "index": 11,
+            "token": "product",
+            "weight": 0.03374006862916422
+          },
+          {
+            "index": 18,
+            "token": "phone",
+            "weight": 0.03355678322362929
+          },
+          {
+            "index": 25,
+            "token": "t",
+            "weight": 0.03225467317968233
+          },
+          {
+            "index": 24,
+            "token": "didn",
+            "weight": 0.029341472061820837
+          },
+          {
+            "index": 15,
+            "token": "said",
+            "weight": 0.02061584490182342
+          },
+          {
+            "index": 23,
+            "token": "it",
+            "weight": 0.019606508809612296
+          },
+          {
+            "index": 16,
+            "token": "that",
+            "weight": 0.01879570889343837
+          },
+          {
+            "index": 22,
+            "token": "on",
+            "weight": 0.017818322413226922
+          },
+          {
+            "index": 3,
+            "token": "the",
+            "weight": -0.007467159373084133
+          },
+          {
+            "index": 9,
+            "token": "buying",
+            "weight": -0.00627917596219874
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "That was probably the main concern I had before buying the product since many reviews said that the phone with a case on it didn't fit in the armband.",
+      "fixed_aspect": "fit",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8155369162559509,
+        "neutral": 0.14858131110668182,
+        "positive": 0.035881757736206055
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 84,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7439022609177164,
+        "intercept": 0.32280337666801423,
+        "surrogate_prediction": 0.6121706544274037,
+        "original_prediction_residual": -0.20336626182854722,
+        "seconds": 44.38887049999903,
+        "features": [
+          {
+            "index": 5,
+            "token": "concern",
+            "weight": 0.05040100128195565
+          },
+          {
+            "index": 26,
+            "token": "fit",
+            "weight": 0.04454044895415656
+          },
+          {
+            "index": 24,
+            "token": "didn",
+            "weight": 0.04070243545269919
+          },
+          {
+            "index": 25,
+            "token": "t",
+            "weight": 0.03728577861241322
+          },
+          {
+            "index": 18,
+            "token": "phone",
+            "weight": 0.03332765860478189
+          },
+          {
+            "index": 11,
+            "token": "product",
+            "weight": 0.029075717302166675
+          },
+          {
+            "index": 21,
+            "token": "case",
+            "weight": 0.02384071636720105
+          },
+          {
+            "index": 23,
+            "token": "it",
+            "weight": 0.02099545451582068
+          },
+          {
+            "index": 22,
+            "token": "on",
+            "weight": 0.019617220856024208
+          },
+          {
+            "index": 13,
+            "token": "many",
+            "weight": 0.01924913381798848
+          },
+          {
+            "index": 6,
+            "token": "I",
+            "weight": -0.018384830043842545
+          },
+          {
+            "index": 9,
+            "token": "buying",
+            "weight": -0.011283457961975527
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "That was probably the main concern I had before buying the product since many reviews said that the phone with a case on it didn't fit in the armband.",
+      "fixed_aspect": "fit",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8155369162559509,
+        "neutral": 0.14858131110668182,
+        "positive": 0.035881757736206055
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 123,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7332351976870455,
+        "intercept": 0.3074564684397676,
+        "surrogate_prediction": 0.6121351882610797,
+        "original_prediction_residual": -0.20340172799487122,
+        "seconds": 42.357568399995216,
+        "features": [
+          {
+            "index": 5,
+            "token": "concern",
+            "weight": 0.04640276803940415
+          },
+          {
+            "index": 26,
+            "token": "fit",
+            "weight": 0.04550150952541427
+          },
+          {
+            "index": 24,
+            "token": "didn",
+            "weight": 0.042600481763853545
+          },
+          {
+            "index": 25,
+            "token": "t",
+            "weight": 0.03755463377061456
+          },
+          {
+            "index": 11,
+            "token": "product",
+            "weight": 0.029222681592984242
+          },
+          {
+            "index": 16,
+            "token": "that",
+            "weight": 0.025206407071946168
+          },
+          {
+            "index": 18,
+            "token": "phone",
+            "weight": 0.024305467699984675
+          },
+          {
+            "index": 29,
+            "token": "armband",
+            "weight": 0.02005961050569094
+          },
+          {
+            "index": 15,
+            "token": "said",
+            "weight": 0.01716704146233756
+          },
+          {
+            "index": 21,
+            "token": "case",
+            "weight": 0.014823925401854652
+          },
+          {
+            "index": 13,
+            "token": "many",
+            "weight": 0.01267697692787508
+          },
+          {
+            "index": 6,
+            "token": "I",
+            "weight": -0.01084278394064769
+          }
+        ]
+      }
+    }
+  ],
+  "shap": {
+    "task": "absa",
+    "text": "That was probably the main concern I had before buying the product since many reviews said that the phone with a case on it didn't fit in the armband.",
+    "fixed_aspect": "fit",
+    "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+    "device": "cpu",
+    "class_order": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "predicted_class": "negative",
+    "probabilities": {
+      "negative": 0.8155369162559509,
+      "neutral": 0.14858131110668182,
+      "positive": 0.035881757736206055
+    },
+    "explained_class": "negative",
+    "strict_restore": {
+      "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "tensor_keys_restored": 104,
+      "legacy_keys_renamed": {
+        "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+        "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+      },
+      "strict_restore": true
+    },
+    "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+    "shap": {
+      "method": "Partition SHAP (hierarchical Owen values)",
+      "units": "Class-probability contributions",
+      "mask_token": "[MASK]",
+      "collapse_mask_token": false,
+      "max_evals": 128,
+      "baseline": [
+        0.3600149154663086,
+        0.3190914988517761,
+        0.32089361548423767
+      ],
+      "reconstructed_probability": [
+        0.8155369162559509,
+        0.14858131110668182,
+        0.035881757736206
+      ],
+      "additivity_residual": [
+        0.0,
+        0.0,
+        -5.551115123125783e-17
+      ],
+      "seconds": 11.395639299997129,
+      "features": [
+        {
+          "index": 0,
+          "token": "",
+          "weight": 0.008815417066216469,
+          "all_class_weights": [
+            0.008815417066216469,
+            -0.004374485928565264,
+            -0.004440931603312492
+          ]
+        },
+        {
+          "index": 1,
+          "token": "That ",
+          "weight": 0.008815417066216469,
+          "all_class_weights": [
+            0.008815417066216469,
+            -0.004374485928565264,
+            -0.004440931603312492
+          ]
+        },
+        {
+          "index": 2,
+          "token": "was ",
+          "weight": 0.012691142037510872,
+          "all_class_weights": [
+            0.012691142037510872,
+            -0.006576560903340578,
+            -0.006114579737186432
+          ]
+        },
+        {
+          "index": 3,
+          "token": "probably ",
+          "weight": 0.012691142037510872,
+          "all_class_weights": [
+            0.012691142037510872,
+            -0.006576560903340578,
+            -0.006114579737186432
+          ]
+        },
+        {
+          "index": 4,
+          "token": "the ",
+          "weight": 0.013621201738715172,
+          "all_class_weights": [
+            0.013621201738715172,
+            -0.0049896533600986,
+            -0.00863154954276979
+          ]
+        },
+        {
+          "index": 5,
+          "token": "main ",
+          "weight": 0.013621201738715172,
+          "all_class_weights": [
+            0.013621201738715172,
+            -0.0049896533600986,
+            -0.00863154954276979
+          ]
+        },
+        {
+          "index": 6,
+          "token": "concern ",
+          "weight": 0.0199993085116148,
+          "all_class_weights": [
+            0.0199993085116148,
+            -0.008823750540614128,
+            -0.011175555409863591
+          ]
+        },
+        {
+          "index": 7,
+          "token": "I ",
+          "weight": 0.014982013031840324,
+          "all_class_weights": [
+            0.014982013031840324,
+            -0.005225543864071369,
+            -0.009756471263244748
+          ]
+        },
+        {
+          "index": 8,
+          "token": "had ",
+          "weight": 0.004769640043377876,
+          "all_class_weights": [
+            0.004769640043377876,
+            -0.002131076529622078,
+            -0.002638565725646913
+          ]
+        },
+        {
+          "index": 9,
+          "token": "before ",
+          "weight": 0.004769640043377876,
+          "all_class_weights": [
+            0.004769640043377876,
+            -0.002131076529622078,
+            -0.002638565725646913
+          ]
+        },
+        {
+          "index": 10,
+          "token": "buying ",
+          "weight": 0.00491894967854023,
+          "all_class_weights": [
+            0.00491894967854023,
+            -0.0021014390513300896,
+            -0.002817514934577048
+          ]
+        },
+        {
+          "index": 11,
+          "token": "the ",
+          "weight": 0.00491894967854023,
+          "all_class_weights": [
+            0.00491894967854023,
+            -0.0021014390513300896,
+            -0.002817514934577048
+          ]
+        },
+        {
+          "index": 12,
+          "token": "product ",
+          "weight": 0.007806014269590378,
+          "all_class_weights": [
+            0.007806014269590378,
+            -0.00467646261677146,
+            -0.0031295504886657
+          ]
+        },
+        {
+          "index": 13,
+          "token": "since ",
+          "weight": 0.007806014269590378,
+          "all_class_weights": [
+            0.007806014269590378,
+            -0.00467646261677146,
+            -0.0031295504886657
+          ]
+        },
+        {
+          "index": 14,
+          "token": "many ",
+          "weight": 0.011163811199367046,
+          "all_class_weights": [
+            0.011163811199367046,
+            -0.007675819331780076,
+            -0.0034879903541877866
+          ]
+        },
+        {
+          "index": 15,
+          "token": "reviews ",
+          "weight": 0.009717811830341816,
+          "all_class_weights": [
+            0.009717811830341816,
+            -0.006432301132008433,
+            -0.003285508952103555
+          ]
+        },
+        {
+          "index": 16,
+          "token": "said ",
+          "weight": 0.01583734444446034,
+          "all_class_weights": [
+            0.01583734444446034,
+            -0.004879719448379344,
+            -0.010957631463598873
+          ]
+        },
+        {
+          "index": 17,
+          "token": "that ",
+          "weight": 0.014056650093860097,
+          "all_class_weights": [
+            0.014056650093860097,
+            -0.0035345371450401014,
+            -0.010522124072950747
+          ]
+        },
+        {
+          "index": 18,
+          "token": "the ",
+          "weight": 0.014463134213454194,
+          "all_class_weights": [
+            0.014463134213454194,
+            -0.0035279706223971313,
+            -0.010935169592913654
+          ]
+        },
+        {
+          "index": 19,
+          "token": "phone ",
+          "weight": 0.014463134213454194,
+          "all_class_weights": [
+            0.014463134213454194,
+            -0.0035279706223971313,
+            -0.010935169592913654
+          ]
+        },
+        {
+          "index": 20,
+          "token": "with ",
+          "weight": 0.010987074590391582,
+          "all_class_weights": [
+            0.010987074590391582,
+            -0.0023640882327324816,
+            -0.008622986818146374
+          ]
+        },
+        {
+          "index": 21,
+          "token": "a ",
+          "weight": 0.010987074590391582,
+          "all_class_weights": [
+            0.010987074590391582,
+            -0.0023640882327324816,
+            -0.008622986818146374
+          ]
+        },
+        {
+          "index": 22,
+          "token": "case ",
+          "weight": 0.011216500939594375,
+          "all_class_weights": [
+            0.011216500939594375,
+            -0.001877699973475602,
+            -0.009338803211640982
+          ]
+        },
+        {
+          "index": 23,
+          "token": "on ",
+          "weight": 0.011216500939594375,
+          "all_class_weights": [
+            0.011216500939594375,
+            -0.001877699973475602,
+            -0.009338803211640982
+          ]
+        },
+        {
+          "index": 24,
+          "token": "it ",
+          "weight": 0.011512309478388893,
+          "all_class_weights": [
+            0.011512309478388893,
+            -0.0023678119708266526,
+            -0.00914449975308445
+          ]
+        },
+        {
+          "index": 25,
+          "token": "didn",
+          "weight": 0.030340295750647783,
+          "all_class_weights": [
+            0.030340295750647783,
+            -0.01443565854181846,
+            -0.015904633211903274
+          ]
+        },
+        {
+          "index": 26,
+          "token": "'",
+          "weight": 0.030340295750647783,
+          "all_class_weights": [
+            0.030340295750647783,
+            -0.01443565854181846,
+            -0.015904633211903274
+          ]
+        },
+        {
+          "index": 27,
+          "token": "t ",
+          "weight": 0.0323673440143466,
+          "all_class_weights": [
+            0.0323673440143466,
+            -0.015561786790688833,
+            -0.01680555217899382
+          ]
+        },
+        {
+          "index": 28,
+          "token": "fit ",
+          "weight": 0.0186830253029863,
+          "all_class_weights": [
+            0.0186830253029863,
+            -0.0072249413157502804,
+            -0.011458084608117739
+          ]
+        },
+        {
+          "index": 29,
+          "token": "in ",
+          "weight": 0.0186830253029863,
+          "all_class_weights": [
+            0.0186830253029863,
+            -0.0072249413157502804,
+            -0.011458084608117739
+          ]
+        },
+        {
+          "index": 30,
+          "token": "the ",
+          "weight": 0.016150236750642456,
+          "all_class_weights": [
+            0.016150236750642456,
+            -0.005686281869808832,
+            -0.010463955501715342
+          ]
+        },
+        {
+          "index": 31,
+          "token": "arm",
+          "weight": 0.0118275818725427,
+          "all_class_weights": [
+            0.0118275818725427,
+            -0.0006966780250271159,
+            -0.011130909668281674
+          ]
+        },
+        {
+          "index": 32,
+          "token": "band",
+          "weight": 0.0118275818725427,
+          "all_class_weights": [
+            0.0118275818725427,
+            -0.0006966780250271159,
+            -0.011130909668281674
+          ]
+        },
+        {
+          "index": 33,
+          "token": ".",
+          "weight": 0.009455216427644094,
+          "all_class_weights": [
+            0.009455216427644094,
+            -0.0003692054500182467,
+            -0.009086025413125753
+          ]
+        },
+        {
+          "index": 34,
+          "token": "",
+          "weight": 0.0,
+          "all_class_weights": [
+            0.0,
+            0.0,
+            1.4901161193847656e-08
+          ]
+        }
+      ]
+    }
+  },
+  "stability": {
+    "pairwise": [
+      {
+        "seeds": [
+          7,
+          21
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          42
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          123
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          42
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          84
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          84
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          123
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          84,
+          123
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      }
+    ],
+    "mean_top5_jaccard": 0.7333333333333333,
+    "min_local_r_squared": 0.7136081057610553,
+    "max_local_r_squared": 0.7439022609177164,
+    "max_absolute_surrogate_residual": 0.2067484945668414
+  }
+}

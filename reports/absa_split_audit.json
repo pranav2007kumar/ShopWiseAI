@@ -1,0 +1,50 @@
+{
+  "raw_rows": 2358,
+  "excluded_label_counts": {
+    "conflict": 45
+  },
+  "three_class_rows": 2313,
+  "sentence_groups": 1453,
+  "original_85_15_row_split_reconstruction": {
+    "seed": 42,
+    "train_rows": 1966,
+    "validation_rows": 347,
+    "shared_sentence_groups": 183,
+    "validation_rows_with_sentence_in_train": 196
+  },
+  "corrected_sentence_grouped_split": {
+    "train": {
+      "rows": 1629,
+      "sentence_groups": 1017,
+      "class_counts": {
+        "positive": 677,
+        "negative": 630,
+        "neutral": 322
+      }
+    },
+    "validation": {
+      "rows": 330,
+      "sentence_groups": 218,
+      "class_counts": {
+        "positive": 150,
+        "negative": 118,
+        "neutral": 62
+      }
+    },
+    "test": {
+      "rows": 354,
+      "sentence_groups": 218,
+      "class_counts": {
+        "positive": 160,
+        "negative": 118,
+        "neutral": 76
+      }
+    }
+  },
+  "corrected_shared_sentence_groups": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "note": "Split audit only. Corrected model training and test scoring remain pending."
+}

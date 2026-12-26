@@ -1,0 +1,15 @@
+{
+  "sample_size": 10000,
+  "sample_seed": 42,
+  "sentiment_notebook_version": 3,
+  "both_correct": 7628,
+  "only_distilbert": 1006,
+  "only_baseline": 441,
+  "both_wrong": 925,
+  "negation_reviews": 3193,
+  "baseline_acc_with_negation": 0.6993423113059818,
+  "distilbert_acc_with_negation": 0.7726276229251487,
+  "baseline_acc_without_negation": 0.8573527251358896,
+  "distilbert_acc_without_negation": 0.9059791391214925,
+  "limitation": "Observational negation slice using star-derived labels; not a causal experiment."
+}

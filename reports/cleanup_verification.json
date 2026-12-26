@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-16",
+  "checks_passed": true,
+  "scope": "Research project; app excluded",
+  "archive": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI-cleanup-archive-2026-10-16",
+  "archive_entries_moved": 73,
+  "archive_size": {
+    "bytes": 838891952,
+    "files": 1122
+  },
+  "protected_files": [
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/config.json",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/model.safetensors",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/tokenizer.json",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/tokenizer_config.json",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/config.json",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/model.safetensors",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/tokenizer.json",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/tokenizer_config.json",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "data/processed/reviews_test.csv",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "data/processed/reviews_train.csv",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "data/processed/reviews_val.csv",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "data/processed/absa_train.csv",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "results/notebooks/ShopWiseAI-1-v1-executed.ipynb",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "results/notebooks/ShopWiseAI-2-v3-executed.ipynb",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "results/notebooks/ShopWiseAI-3-v3-executed.ipynb",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "results/notebooks/ShopWiseAI-4-v2-executed.ipynb",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "results/notebooks/ShopWiseAI-5-SHAP-LIME-executed.ipynb",
+      "sha256_unchanged": true
+    },
+    {
+      "path": "results/notebooks/ShopWiseAI-6-Extended-validation-executed.ipynb",
+      "sha256_unchanged": true
+    }
+  ],
+  "app_code_removed_from_active_project": true,
+  "final_deliverables": "results/",
+  "note": "Historical archive remains on the same disk; this reduces active-project clutter, not disk usage.",
+  "research_tests": {
+    "passed": 31,
+    "failed": 0,
+    "note": "Executed outside restricted Windows sandbox after its temporary-file access prevented seven initial checks."
+  },
+  "source_syntax_checked": true,
+  "review_zips_verified": true,
+  "streamlit_dependency_removed": true,
+  "root_folders": [
+    ".runtime-xai",
+    "data",
+    "models",
+    "reports",
+    "results",
+    "scripts",
+    "src",
+    "tests"
+  ]
+}

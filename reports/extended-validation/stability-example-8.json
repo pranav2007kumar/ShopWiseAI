@@ -1,0 +1,836 @@
+{
+  "text": "I love my new case, it reminds me of the outer box.",
+  "aspect": "shipping",
+  "origin": "unlabelled Amazon pilot",
+  "id": "A008",
+  "prediction": "positive",
+  "runs": [
+    {
+      "task": "absa",
+      "text": "I love my new case, it reminds me of the outer box.",
+      "fixed_aspect": "shipping",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.04339953139424324,
+        "neutral": 0.0887305736541748,
+        "positive": 0.8678698539733887
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 7,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8850441158846478,
+        "intercept": 0.1540934037342821,
+        "surrogate_prediction": 0.6778020126923672,
+        "original_prediction_residual": -0.1900678412810215,
+        "seconds": 20.211142600004678,
+        "features": [
+          {
+            "index": 1,
+            "token": "love",
+            "weight": 0.21635842465754906
+          },
+          {
+            "index": 6,
+            "token": "reminds",
+            "weight": 0.07637800438315644
+          },
+          {
+            "index": 3,
+            "token": "new",
+            "weight": 0.05318755176684467
+          },
+          {
+            "index": 5,
+            "token": "it",
+            "weight": 0.04268784676996844
+          },
+          {
+            "index": 0,
+            "token": "I",
+            "weight": 0.034530998494602776
+          },
+          {
+            "index": 8,
+            "token": "of",
+            "weight": 0.03272623331910273
+          },
+          {
+            "index": 7,
+            "token": "me",
+            "weight": 0.019879541886410373
+          },
+          {
+            "index": 2,
+            "token": "my",
+            "weight": 0.017039593980418124
+          },
+          {
+            "index": 11,
+            "token": "box",
+            "weight": 0.015889210897517443
+          },
+          {
+            "index": 10,
+            "token": "outer",
+            "weight": 0.015376897154366756
+          },
+          {
+            "index": 4,
+            "token": "case",
+            "weight": -0.006848702023642
+          },
+          {
+            "index": 9,
+            "token": "the",
+            "weight": 0.006503007671790288
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "I love my new case, it reminds me of the outer box.",
+      "fixed_aspect": "shipping",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.04339953139424324,
+        "neutral": 0.0887305736541748,
+        "positive": 0.8678698539733887
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 21,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8821490611532192,
+        "intercept": 0.15575971890044654,
+        "surrogate_prediction": 0.6764937756683627,
+        "original_prediction_residual": -0.191376078305026,
+        "seconds": 20.42391420000058,
+        "features": [
+          {
+            "index": 1,
+            "token": "love",
+            "weight": 0.20066597351240828
+          },
+          {
+            "index": 6,
+            "token": "reminds",
+            "weight": 0.08471496917190205
+          },
+          {
+            "index": 3,
+            "token": "new",
+            "weight": 0.03893317011323068
+          },
+          {
+            "index": 5,
+            "token": "it",
+            "weight": 0.03825105655590273
+          },
+          {
+            "index": 8,
+            "token": "of",
+            "weight": 0.03484947568785064
+          },
+          {
+            "index": 0,
+            "token": "I",
+            "weight": 0.03448232458967289
+          },
+          {
+            "index": 11,
+            "token": "box",
+            "weight": 0.0303160800027672
+          },
+          {
+            "index": 2,
+            "token": "my",
+            "weight": 0.02502737179918544
+          },
+          {
+            "index": 7,
+            "token": "me",
+            "weight": 0.015141354117159235
+          },
+          {
+            "index": 10,
+            "token": "outer",
+            "weight": 0.014660012528888045
+          },
+          {
+            "index": 9,
+            "token": "the",
+            "weight": 0.010628411413697128
+          },
+          {
+            "index": 4,
+            "token": "case",
+            "weight": -0.00693614272474809
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "I love my new case, it reminds me of the outer box.",
+      "fixed_aspect": "shipping",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.04339953139424324,
+        "neutral": 0.0887305736541748,
+        "positive": 0.8678698539733887
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 42,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8875251795761447,
+        "intercept": 0.14795435341440488,
+        "surrogate_prediction": 0.6798164151304187,
+        "original_prediction_residual": -0.18805343884297,
+        "seconds": 21.523571400000947,
+        "features": [
+          {
+            "index": 1,
+            "token": "love",
+            "weight": 0.2088572034854026
+          },
+          {
+            "index": 6,
+            "token": "reminds",
+            "weight": 0.07899593665472478
+          },
+          {
+            "index": 3,
+            "token": "new",
+            "weight": 0.05158798920711915
+          },
+          {
+            "index": 5,
+            "token": "it",
+            "weight": 0.048187550264776696
+          },
+          {
+            "index": 8,
+            "token": "of",
+            "weight": 0.039374641221235976
+          },
+          {
+            "index": 0,
+            "token": "I",
+            "weight": 0.03936922724275749
+          },
+          {
+            "index": 2,
+            "token": "my",
+            "weight": 0.02342537371171532
+          },
+          {
+            "index": 11,
+            "token": "box",
+            "weight": 0.01568586185295822
+          },
+          {
+            "index": 10,
+            "token": "outer",
+            "weight": 0.013705151267959643
+          },
+          {
+            "index": 7,
+            "token": "me",
+            "weight": 0.011772833878519774
+          },
+          {
+            "index": 9,
+            "token": "the",
+            "weight": 0.0042660017613677746
+          },
+          {
+            "index": 4,
+            "token": "case",
+            "weight": -0.003365708832523597
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "I love my new case, it reminds me of the outer box.",
+      "fixed_aspect": "shipping",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.04339953139424324,
+        "neutral": 0.0887305736541748,
+        "positive": 0.8678698539733887
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 84,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8790985557939219,
+        "intercept": 0.1403626836767783,
+        "surrogate_prediction": 0.6761430998102208,
+        "original_prediction_residual": -0.19172675416316787,
+        "seconds": 23.240715200008708,
+        "features": [
+          {
+            "index": 1,
+            "token": "love",
+            "weight": 0.21387027869397532
+          },
+          {
+            "index": 6,
+            "token": "reminds",
+            "weight": 0.08469033573259221
+          },
+          {
+            "index": 3,
+            "token": "new",
+            "weight": 0.05810492814480084
+          },
+          {
+            "index": 5,
+            "token": "it",
+            "weight": 0.038104833299738954
+          },
+          {
+            "index": 0,
+            "token": "I",
+            "weight": 0.034858190435093445
+          },
+          {
+            "index": 2,
+            "token": "my",
+            "weight": 0.03270466878886161
+          },
+          {
+            "index": 8,
+            "token": "of",
+            "weight": 0.0269182810777102
+          },
+          {
+            "index": 11,
+            "token": "box",
+            "weight": 0.020578368701506002
+          },
+          {
+            "index": 10,
+            "token": "outer",
+            "weight": 0.015545834085188342
+          },
+          {
+            "index": 7,
+            "token": "me",
+            "weight": 0.012542118420918635
+          },
+          {
+            "index": 4,
+            "token": "case",
+            "weight": -0.009199612687028567
+          },
+          {
+            "index": 9,
+            "token": "the",
+            "weight": 0.007062191440085354
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "I love my new case, it reminds me of the outer box.",
+      "fixed_aspect": "shipping",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.04339953139424324,
+        "neutral": 0.0887305736541748,
+        "positive": 0.8678698539733887
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 123,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8878493081416821,
+        "intercept": 0.14653214081245042,
+        "surrogate_prediction": 0.6747658141735404,
+        "original_prediction_residual": -0.19310403979984825,
+        "seconds": 22.9481633999967,
+        "features": [
+          {
+            "index": 1,
+            "token": "love",
+            "weight": 0.20114271482373536
+          },
+          {
+            "index": 6,
+            "token": "reminds",
+            "weight": 0.08950684692612156
+          },
+          {
+            "index": 5,
+            "token": "it",
+            "weight": 0.04665972646048953
+          },
+          {
+            "index": 3,
+            "token": "new",
+            "weight": 0.04519307687962165
+          },
+          {
+            "index": 8,
+            "token": "of",
+            "weight": 0.04281894512774637
+          },
+          {
+            "index": 0,
+            "token": "I",
+            "weight": 0.029966552152117375
+          },
+          {
+            "index": 2,
+            "token": "my",
+            "weight": 0.01648371909387932
+          },
+          {
+            "index": 7,
+            "token": "me",
+            "weight": 0.0161427717167016
+          },
+          {
+            "index": 10,
+            "token": "outer",
+            "weight": 0.014531561173895145
+          },
+          {
+            "index": 9,
+            "token": "the",
+            "weight": 0.014452129895534505
+          },
+          {
+            "index": 11,
+            "token": "box",
+            "weight": 0.012635941869368342
+          },
+          {
+            "index": 4,
+            "token": "case",
+            "weight": -0.001300312758120558
+          }
+        ]
+      }
+    }
+  ],
+  "shap": {
+    "task": "absa",
+    "text": "I love my new case, it reminds me of the outer box.",
+    "fixed_aspect": "shipping",
+    "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+    "device": "cpu",
+    "class_order": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "predicted_class": "positive",
+    "probabilities": {
+      "negative": 0.04339953139424324,
+      "neutral": 0.0887305736541748,
+      "positive": 0.8678698539733887
+    },
+    "explained_class": "positive",
+    "strict_restore": {
+      "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "tensor_keys_restored": 104,
+      "legacy_keys_renamed": {
+        "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+        "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+      },
+      "strict_restore": true
+    },
+    "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+    "shap": {
+      "method": "Partition SHAP (hierarchical Owen values)",
+      "units": "Class-probability contributions",
+      "mask_token": "[MASK]",
+      "collapse_mask_token": false,
+      "max_evals": 128,
+      "baseline": [
+        0.36464813351631165,
+        0.33021464943885803,
+        0.30513718724250793
+      ],
+      "reconstructed_probability": [
+        0.043399531394243296,
+        0.0887305736541748,
+        0.8678698539733887
+      ],
+      "additivity_residual": [
+        5.551115123125783e-17,
+        0.0,
+        0.0
+      ],
+      "seconds": 6.033686700000544,
+      "features": [
+        {
+          "index": 0,
+          "token": "",
+          "weight": 0.002182574011385441,
+          "all_class_weights": [
+            -0.006401177030056715,
+            0.004218599759042263,
+            0.002182574011385441
+          ]
+        },
+        {
+          "index": 1,
+          "token": "I ",
+          "weight": 0.02360775414854288,
+          "all_class_weights": [
+            -0.015551303513348103,
+            -0.008056464605033398,
+            0.02360775414854288
+          ]
+        },
+        {
+          "index": 2,
+          "token": "love ",
+          "weight": 0.15020897518843412,
+          "all_class_weights": [
+            -0.06786326575092971,
+            -0.08234569802880287,
+            0.15020897518843412
+          ]
+        },
+        {
+          "index": 3,
+          "token": "my ",
+          "weight": 0.03549161087721586,
+          "all_class_weights": [
+            -0.03867153427563608,
+            0.00317990779876709,
+            0.03549161087721586
+          ]
+        },
+        {
+          "index": 4,
+          "token": "new ",
+          "weight": 0.04096114387114843,
+          "all_class_weights": [
+            -0.026030160719528794,
+            -0.01493098276356856,
+            0.04096114387114843
+          ]
+        },
+        {
+          "index": 5,
+          "token": "case",
+          "weight": 0.030896981557210285,
+          "all_class_weights": [
+            -0.024220451014116406,
+            -0.006676525498429934,
+            0.030896981557210285
+          ]
+        },
+        {
+          "index": 6,
+          "token": ", ",
+          "weight": 0.022935164471467335,
+          "all_class_weights": [
+            -0.014305911492556334,
+            -0.008629250029722849,
+            0.022935164471467335
+          ]
+        },
+        {
+          "index": 7,
+          "token": "it ",
+          "weight": 0.054765659384429455,
+          "all_class_weights": [
+            -0.025908539770171046,
+            -0.02885713428258896,
+            0.054765659384429455
+          ]
+        },
+        {
+          "index": 8,
+          "token": "reminds ",
+          "weight": 0.0528722507879138,
+          "all_class_weights": [
+            -0.02142464159987867,
+            -0.031447600573301315,
+            0.0528722507879138
+          ]
+        },
+        {
+          "index": 9,
+          "token": "me ",
+          "weight": 0.03433022182434797,
+          "all_class_weights": [
+            -0.011742372764274478,
+            -0.022587865591049194,
+            0.03433022182434797
+          ]
+        },
+        {
+          "index": 10,
+          "token": "of ",
+          "weight": 0.03930992912501097,
+          "all_class_weights": [
+            -0.012208657106384635,
+            -0.027101285755634308,
+            0.03930992912501097
+          ]
+        },
+        {
+          "index": 11,
+          "token": "the ",
+          "weight": 0.01792176098873218,
+          "all_class_weights": [
+            -0.01371447982576986,
+            -0.004207272315397859,
+            0.01792176098873218
+          ]
+        },
+        {
+          "index": 12,
+          "token": "outer ",
+          "weight": 0.018197113958497844,
+          "all_class_weights": [
+            -0.014148022358616192,
+            -0.00404908019118011,
+            0.018197113958497844
+          ]
+        },
+        {
+          "index": 13,
+          "token": "box",
+          "weight": 0.024855471526583035,
+          "all_class_weights": [
+            -0.019334935195123155,
+            -0.005520527251064777,
+            0.024855471526583035
+          ]
+        },
+        {
+          "index": 14,
+          "token": ".",
+          "weight": 0.014196055009961128,
+          "all_class_weights": [
+            -0.009723149705678225,
+            -0.004472911357879639,
+            0.014196055009961128
+          ]
+        },
+        {
+          "index": 15,
+          "token": "",
+          "weight": 0.0,
+          "all_class_weights": [
+            0.0,
+            1.4901161193847656e-08,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "stability": {
+    "pairwise": [
+      {
+        "seeds": [
+          7,
+          21
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          42
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          123
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          42
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          84
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          84
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          84,
+          123
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      }
+    ],
+    "mean_top5_jaccard": 0.8,
+    "min_local_r_squared": 0.8790985557939219,
+    "max_local_r_squared": 0.8878493081416821,
+    "max_absolute_surrogate_residual": 0.19310403979984825
+  }
+}

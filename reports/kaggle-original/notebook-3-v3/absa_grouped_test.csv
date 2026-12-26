@@ -1,0 +1,355 @@
+text,span,label,ordinal,label_id
+I charge it at night and skip taking the cord with me because of the good battery life.,cord,neutral,0,1
+I charge it at night and skip taking the cord with me because of the good battery life.,battery life,positive,0,2
+"However, the multi-touch gestures and large tracking area make having an external mouse unnecessary (unless you're gaming).",multi-touch gestures,positive,0,2
+"However, the multi-touch gestures and large tracking area make having an external mouse unnecessary (unless you're gaming).",tracking area,positive,0,2
+"However, the multi-touch gestures and large tracking area make having an external mouse unnecessary (unless you're gaming).",external mouse,neutral,0,1
+"However, the multi-touch gestures and large tracking area make having an external mouse unnecessary (unless you're gaming).",gaming,neutral,0,1
+I can barely use any usb devices because they will not stay connected properly.,usb devices,negative,0,0
+"After paying several hundred dollars for this service, it is frustrating that you cannot get help after hours.",service,negative,0,0
+Also kinda loud when the fan was running.,fan,negative,0,0
+"In desparation, I called their Customer Service number and was told that my warranty had expired (2 days old) and that the priviledge of talking to a technician would cost me (""have your credit card ready"").",Customer Service number,neutral,0,1
+"In desparation, I called their Customer Service number and was told that my warranty had expired (2 days old) and that the priviledge of talking to a technician would cost me (""have your credit card ready"").",warranty,negative,0,0
+"In desparation, I called their Customer Service number and was told that my warranty had expired (2 days old) and that the priviledge of talking to a technician would cost me (""have your credit card ready"").",talking to a technician,negative,0,0
+Spent 2 hours on phone with HP Technical Support.,HP Technical Support,neutral,0,1
+"Speaking of the browser, it too has problems.",browser,negative,0,0
+It's just as fast with one program open as it is with sixteen open.,program,neutral,0,1
+I was happy with My purchase of a Toshiba Satellite L305D-S5934 laptop until it came time to have it repaired under the Toshiba Warranty.,Toshiba Warranty,negative,0,0
+I also enjoy the fact that my MacBook Pro laptop allows me to run Windows 7 on it by using the VMWare program.,Windows 7,positive,0,2
+I also enjoy the fact that my MacBook Pro laptop allows me to run Windows 7 on it by using the VMWare program.,VMWare program,neutral,0,1
+"It's so much easier to navigate through the operating system, to find files, and it runs a lot faster!",operating system,positive,0,2
+"It's so much easier to navigate through the operating system, to find files, and it runs a lot faster!",runs,positive,0,2
+"It's so much easier to navigate through the operating system, to find files, and it runs a lot faster!",navigate,positive,0,2
+"It's so much easier to navigate through the operating system, to find files, and it runs a lot faster!",find files,positive,0,2
+"The reality was, it heated up very quickly, and took way too long to do simple things, like opening my Documents folder.",opening my Documents folder,negative,0,0
+And if you have a iphone or ipod touch you can connect and download songs to it at high speed.,speed,positive,0,2
+I love the glass touchpad.,glass touchpad,positive,0,2
+"After talking it over with the very knowledgeable sales associate, I chose the MacBook Pro over the white MacBook.",sales associate,positive,0,2
+"If you really want a bang-up system and don't need to run Windows applications, go with an Apple;",system,positive,0,2
+"If you really want a bang-up system and don't need to run Windows applications, go with an Apple;",Windows applications,neutral,0,1
+"I play a lot of casual games online, and the touchpad is very responsive.",touchpad,positive,0,2
+"It is everything I'd hoped it would be from a look and feel standpoint, but somehow a bit more sturdy.",look and feel standpoint,positive,0,2
+Mostly I love the drag and drop feature.,drag and drop feature,positive,0,2
+  Taking it back to Best Buy I found that a tiny plastic piece inside had broken (manuf issue).,manuf,negative,0,0
+  After that the said it was under warranty.,warranty,neutral,0,1
+The start menu is not the easiest thing to navigate due to the stacking.,start menu,negative,0,0
+The start menu is not the easiest thing to navigate due to the stacking.,navigate,negative,0,0
+"The tech store I purchased this from sent it back,,,,,eventually I got a new or repaired machine approximately 3 weeks later.",tech store,negative,0,0
+The magnetic plug-in power charging power cord is great (I even put it to the test by accident)- excellent innovation!,magnetic plug-in power charging power cord,positive,0,2
+"While Apple's saving grace is the fact that they at least stand behind their products, and their support is great, it would be nice if their products were more reliable to justify the premium.",support,positive,0,2
+"I was ready to take it back for a refund, but the Geek Squad camed through and pointed me in the right direction to get it fixed.",Geek Squad,positive,0,2
+The store honored their warrenty and made the comment that they don't even recommend the HP brand because of the problems with their warrentys.,warrenty,positive,0,2
+The store honored their warrenty and made the comment that they don't even recommend the HP brand because of the problems with their warrentys.,warrentys,negative,0,0
+"Well I spilled something on it and they replaced it with this model, which gets hot and the battery doesn't make it through 1 DVD.",battery,negative,0,0
+But Sony said we could send it back and be charged for adding the bluetooth an additional seventy something dollars.,adding the bluetooth,negative,0,0
+HOW DOES THE POWER SUPPLY NOT WORK!!!,POWER SUPPLY,negative,0,0
+Sells for the same as a netbook without sacrificing size.,size,positive,0,2
+"With awesome graphics and assuring security, it's perfect!",graphics,positive,0,2
+"With awesome graphics and assuring security, it's perfect!",security,positive,0,2
+"Laptop was in new condition and operational, but for the audio problem when 1st sent for repair.",audio,negative,0,0
+"Great Laptop for the price, works well with action pack games.",price,positive,0,2
+"Great Laptop for the price, works well with action pack games.",action pack games,neutral,0,1
+"Great Laptop for the price, works well with action pack games.",works,positive,0,2
+It runs very quiet too which is a plus.,runs,positive,0,2
+"It was heavy,bulky, and hard to carry because of the size.",size,negative,0,0
+Sometimes you really have to tap the pad to get it to worki,pad,negative,0,0
+It is so nice not to worry about that and the extra expense that comes along with the necessary virus protection on PC's.,virus protection,positive,0,2
+I can't say enough of how satisfied I am with their product and help aftermarket.,product and help aftermarket,positive,0,2
+"I connect a LaCie 2Big external drive via the firewire 800 interface, which is useful for Time Machine.",LaCie 2Big external drive,neutral,0,1
+"I connect a LaCie 2Big external drive via the firewire 800 interface, which is useful for Time Machine.",firewire 800 interface,positive,0,2
+"I connect a LaCie 2Big external drive via the firewire 800 interface, which is useful for Time Machine.",Time Machine,neutral,0,1
+"I am overall very pleased with my toshiba satellite, I like the extra features, I love the windows 7 home premium.",extra features,positive,0,2
+"I am overall very pleased with my toshiba satellite, I like the extra features, I love the windows 7 home premium.",windows 7 home premium,positive,0,2
+The battery life was shorter than expected.,battery life,negative,0,0
+"The image is great, and the soud is excelent.",image,positive,0,2
+"The image is great, and the soud is excelent.",soud,positive,0,2
+"Finally, I should note that I took the 2GB RAM stick from my old EeePC and installed it before I even powered on for the first time.",2GB RAM stick,neutral,0,1
+Windows is also rather unsteady on its feet and is susceptible to many bugs.,Windows,negative,0,0
+"From the build quality to the performance, everything about it has been sub-par from what I would have expected from Apple.",build quality,negative,0,0
+"From the build quality to the performance, everything about it has been sub-par from what I would have expected from Apple.",performance,negative,0,0
+"Also, the extended warranty was a problem.",extended warranty,negative,0,0
+They sent it back with a huge crack in it and it still didn't work.,work,negative,0,0
+I would recommend it just because of the internet speed probably because thats the only thing i really care about.,internet speed,positive,0,2
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",programs,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",Garageband,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",Photo Booth,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",iPhoto,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",iMovie,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",video-editing,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",movie-making,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",photo management,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",music,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",Pages,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",Numbers,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",Keynote,neutral,0,1
+"There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",school or office use,neutral,0,1
+"For the Bluetooth to work properly, you must install the Launch Manager on the Drivers/Applications DVD, or it will not show after the reload.",Bluetooth,neutral,0,1
+"For the Bluetooth to work properly, you must install the Launch Manager on the Drivers/Applications DVD, or it will not show after the reload.",Drivers/Applications DVD,neutral,0,1
+"For the Bluetooth to work properly, you must install the Launch Manager on the Drivers/Applications DVD, or it will not show after the reload.",Launch Manager,neutral,0,1
+Games being the main issue.,Games,negative,0,0
+and looks very sexyy:D  really the mac book pro is the best laptop specially for students in college if you are not caring about price.,price,negative,0,0
+"I'm still within the one year warranty but the repair ""depot""  has deemed that this time it was caused by physical abuse and is not  covered.",warranty,negative,0,0
+"I'm still within the one year warranty but the repair ""depot""  has deemed that this time it was caused by physical abuse and is not  covered.","repair ""depot""",negative,0,0
+"Screen is awesome, battery life is good.",Screen,positive,0,2
+"Screen is awesome, battery life is good.",battery life,positive,0,2
+The technical service for dell is so 3rd world it might as well not even bother.,technical service for dell,negative,0,0
+Excellent speed for processing data.,speed,positive,0,2
+"The driver updates don't fix the issue, very frustrating.",driver updates,negative,0,0
+Keyboard good sized and wasy to use.,Keyboard,positive,0,2
+Keyboard good sized and wasy to use.,use,positive,0,2
+I had to call HP and ask for a recovery disk because the computer does not come with one and completely redo it all.,recovery disk,negative,0,0
+"WHEN TYPING, LETTERS AND SPACES ARE FREQUENTLY OMITTED REQUIRING THE USER TO REDO MANY WORDS AND SENTENCES.",TYPING,negative,0,0
+"Great OS, fabulous improvements to the existing line bumping up the processor speed and adding the thunderbolt port.",OS,positive,0,2
+"Great OS, fabulous improvements to the existing line bumping up the processor speed and adding the thunderbolt port.",processor speed,positive,0,2
+"Great OS, fabulous improvements to the existing line bumping up the processor speed and adding the thunderbolt port.",thunderbolt port,positive,0,2
+"It has plenty of memory, lots of hard drive, and great graphics.",memory,positive,0,2
+"It has plenty of memory, lots of hard drive, and great graphics.",hard drive,positive,0,2
+"It has plenty of memory, lots of hard drive, and great graphics.",graphics,positive,0,2
+My problem was with DELL Customer Service.,DELL Customer Service,negative,0,0
+"Quality Display  I love HP,, it's the only computer/printer we will buy.",Quality Display,positive,0,2
+"Though the picture, video, and music software is nowhere close to professional grade software Im used to (CS5) but does the job for beginner and even intermediate media designers.",music software,negative,0,0
+"Though the picture, video, and music software is nowhere close to professional grade software Im used to (CS5) but does the job for beginner and even intermediate media designers.",software,positive,1,2
+"Though the picture, video, and music software is nowhere close to professional grade software Im used to (CS5) but does the job for beginner and even intermediate media designers.",picture,negative,0,0
+"Though the picture, video, and music software is nowhere close to professional grade software Im used to (CS5) but does the job for beginner and even intermediate media designers.",video,negative,0,0
+I had to re-install Windows within two weeks of the purchase and soon discovered cracks in the screen hinges.,Windows,negative,0,0
+I had to re-install Windows within two weeks of the purchase and soon discovered cracks in the screen hinges.,screen hinges,negative,0,0
+and plenty of storage with 250 gb(though I will upgrade this and the ram..),storage,positive,0,2
+and plenty of storage with 250 gb(though I will upgrade this and the ram..),ram,neutral,0,1
+The feature are good enough for what I need.,feature,positive,0,2
+"Plain and simple, it(laptop) runs great and loads fast.",runs,positive,0,2
+"Plain and simple, it(laptop) runs great and loads fast.",loads,positive,0,2
+The only problem is a lack of screen resolutions!,screen resolutions,negative,0,0
+"I was originally concerned that I couldn't view work I had done in college on my Mac because of the PC formatting, but I was even more thrilled to learn of programs like iLife and iWork that allow you to convert your PC documents into readable files on Macs.",programs,positive,0,2
+"I was originally concerned that I couldn't view work I had done in college on my Mac because of the PC formatting, but I was even more thrilled to learn of programs like iLife and iWork that allow you to convert your PC documents into readable files on Macs.",iLife,positive,0,2
+"I was originally concerned that I couldn't view work I had done in college on my Mac because of the PC formatting, but I was even more thrilled to learn of programs like iLife and iWork that allow you to convert your PC documents into readable files on Macs.",iWork,positive,0,2
+10 hours of battery life is really something else....,battery life,positive,0,2
+I reinstalled windows through the recovery discs and everything seemed good again.,windows,positive,0,2
+I reinstalled windows through the recovery discs and everything seemed good again.,recovery discs,positive,0,2
+":-)If you buy this - don't go into it expecting 7 hrs of battery life, and you'll be perfectly satisfied.",battery life,negative,0,0
+"It pretty much does everything we could ever need, and looks great to boot.",boot,positive,0,2
+great battery life.,battery life,positive,0,2
+The real stand out on this computer is the feel of the keyboard and it's speed.,keyboard,positive,0,2
+The real stand out on this computer is the feel of the keyboard and it's speed.,speed,positive,0,2
+Delivery was early too.,Delivery,positive,0,2
+I wasn't a big fan of the Netbooks but this one was very well designed.,designed,positive,0,2
+"Would like more trendy, high tech features.",features,negative,0,0
+"Some problems can be fixed if you purchase new software, but there is no guarentee.",software,negative,0,0
+"I don't have stupid pop up windows (even when I have pop ups blocked), I don't have to wait 5 minutes for a webpage to download, and best of all I can run all the web programming software I need to use all at once without slowing me down.",pop up windows,positive,0,2
+"I don't have stupid pop up windows (even when I have pop ups blocked), I don't have to wait 5 minutes for a webpage to download, and best of all I can run all the web programming software I need to use all at once without slowing me down.",web programming software,positive,0,2
+"I don't have stupid pop up windows (even when I have pop ups blocked), I don't have to wait 5 minutes for a webpage to download, and best of all I can run all the web programming software I need to use all at once without slowing me down.",pop ups,neutral,0,1
+As well as having the plug in the computer come loose.,plug,negative,0,0
+"Also, the space bar makes a noisy click every time you use it.",space bar,negative,0,0
+iPhotos is an excellent program for storing and organizing photos.,iPhotos,positive,0,2
+iPhotos is an excellent program for storing and organizing photos.,program,positive,0,2
+The Computer itself is a good product but the repair depot stinks.,repair depot,negative,0,0
+Everything from the design to the OS is simple and to the point.,design,positive,0,2
+Everything from the design to the OS is simple and to the point.,OS,positive,0,2
+It discharges too quickly.,discharges,negative,0,0
+Then it ceased charging at all.,charging,negative,0,0
+For those that care about noise this thing doesn't really make any;,noise,positive,0,2
+"I had my IWORKS, Itunes, Email, MS Office, network and printers set up and completely working perfectly within an hour.",IWORKS,positive,0,2
+"I had my IWORKS, Itunes, Email, MS Office, network and printers set up and completely working perfectly within an hour.",Itunes,positive,0,2
+"I had my IWORKS, Itunes, Email, MS Office, network and printers set up and completely working perfectly within an hour.",MS Office,positive,0,2
+"Whenever tried to turn it on, it would restart as soon as the BIOS launched Windows (or Winblows, as I like ot call it).",BIOS,negative,0,0
+"Whenever tried to turn it on, it would restart as soon as the BIOS launched Windows (or Winblows, as I like ot call it).",Windows,negative,0,0
+") I also purchased  Applecare  for $300, which is a three year extended warranty, since I ve never seen any laptop that lasted more than two.",Applecare,neutral,0,1
+") I also purchased  Applecare  for $300, which is a three year extended warranty, since I ve never seen any laptop that lasted more than two.",extended warranty,neutral,0,1
+"I run windows via bootcamp for the couple programs I do not want to buy a mac version of, like my cad programs.",windows,neutral,0,1
+"I run windows via bootcamp for the couple programs I do not want to buy a mac version of, like my cad programs.",programs,neutral,0,1
+"I run windows via bootcamp for the couple programs I do not want to buy a mac version of, like my cad programs.",cad programs,neutral,0,1
+"I run windows via bootcamp for the couple programs I do not want to buy a mac version of, like my cad programs.",bootcamp,neutral,0,1
+  since then i have had minor problems with slow operation.,operation,negative,0,0
+  This time the mouse pad and right click key wouldn't work!,mouse pad,negative,0,0
+  This time the mouse pad and right click key wouldn't work!,right click key,negative,0,0
+  I could not find a phone number anywhere to call an actual live person for tech support and had to result the their online chat.,tech support,negative,0,0
+  I could not find a phone number anywhere to call an actual live person for tech support and had to result the their online chat.,online chat,neutral,0,1
+3) Horrible customer support,customer support,negative,0,0
+in 5 months the connect quality got worse and worse.,connect quality,negative,0,0
+For the [$] price (special offer) this is a great laptop.,price,positive,0,2
+Great pick for portability and affordability.,portability,positive,0,2
+Great pick for portability and affordability.,affordability,positive,0,2
+"I previously purchased a 13"" macbook (had pro specs and was aluminum style) which had a nvidia 9800 (If I am not mistaken) and it had major heating issues.",aluminum style,positive,0,2
+"I previously purchased a 13"" macbook (had pro specs and was aluminum style) which had a nvidia 9800 (If I am not mistaken) and it had major heating issues.",specs,positive,0,2
+"I previously purchased a 13"" macbook (had pro specs and was aluminum style) which had a nvidia 9800 (If I am not mistaken) and it had major heating issues.",nvidia 9800,neutral,0,1
+The only thing is that the battery won't last more than 1/2 an hour.,battery,negative,0,0
+I have no idea how this could have even gotten past quality control during production.,quality control,negative,0,0
+But the arm velcro is torn after one use.,arm velcro,negative,0,0
+"We carry the netbook around here and there, hence it's kinda of irritating when the LCD just ""slide"" downwards.",LCD,negative,0,0
+I dislike the quality and the placement of the speakers.,speakers,negative,0,0
+"I bought it from HSN because it was ""bundled"" with extra software, but as it turns out, that software just crashes it more often.....",software,negative,1,0
+Unless you need the Bluetooth 3.,Bluetooth 3,neutral,0,1
+I was sorly disapointed to discover that HP (what I thought was a reputable company) wouldn't honor the warrenty when the fan blade fell apart.,warrenty,negative,0,0
+I was sorly disapointed to discover that HP (what I thought was a reputable company) wouldn't honor the warrenty when the fan blade fell apart.,fan blade,negative,0,0
+Do yourself a favor and invest in a few external harddrives if you are planning on purchasing this laptop.,external harddrives,negative,0,0
+I don't understand why only Windows 7 Starter is included.,Windows 7 Starter,negative,0,0
+The only thing I would change about it is the mouse keys.,mouse keys,negative,0,0
+It's still beautiful and has better color reproduction than I could ever expect from a notebook.,color reproduction,positive,0,2
+"u can do what u want in just few seconds, even to start up your computer takes few seconds.",start up,positive,0,2
+They sent out a Sony 'Certified' technician.,Sony 'Certified' technician,neutral,0,1
+They have developed excellent proprietary software for editing video and pictures and I'm looking forward to utilizing these tools on the regular.,proprietary software,positive,0,2
+The only downfall is the battery only last 1.5-2.0 hrs when not plugged in.,battery,negative,0,0
+The graphics on this computer are also stellar - very clear and vivid.,graphics,positive,0,2
+"The computer loads in about a 1/10th of the time that my PC did, and I have all of the programs that were on my PC.",programs,positive,0,2
+"The computer loads in about a 1/10th of the time that my PC did, and I have all of the programs that were on my PC.",loads,positive,0,2
+The biggest problem is that the box had no instructions in it.,instructions,negative,0,0
+"Screen, keyboard, and mouse: If you cant see yourself spending the extra money to jump up to a Mac the beautiful screen, responsive island backlit keyboard, and fun multi-touch mouse is worth the extra money to me alone.",Screen,neutral,0,1
+"Screen, keyboard, and mouse: If you cant see yourself spending the extra money to jump up to a Mac the beautiful screen, responsive island backlit keyboard, and fun multi-touch mouse is worth the extra money to me alone.",keyboard,neutral,0,1
+"Screen, keyboard, and mouse: If you cant see yourself spending the extra money to jump up to a Mac the beautiful screen, responsive island backlit keyboard, and fun multi-touch mouse is worth the extra money to me alone.",screen,positive,0,2
+"Screen, keyboard, and mouse: If you cant see yourself spending the extra money to jump up to a Mac the beautiful screen, responsive island backlit keyboard, and fun multi-touch mouse is worth the extra money to me alone.",island backlit keyboard,positive,0,2
+"Screen, keyboard, and mouse: If you cant see yourself spending the extra money to jump up to a Mac the beautiful screen, responsive island backlit keyboard, and fun multi-touch mouse is worth the extra money to me alone.",multi-touch mouse,positive,0,2
+"Screen, keyboard, and mouse: If you cant see yourself spending the extra money to jump up to a Mac the beautiful screen, responsive island backlit keyboard, and fun multi-touch mouse is worth the extra money to me alone.",mouse,neutral,0,1
+"I also purchased iWork to go with it which has programs for word processing, spreadsheets, and presentations (similar to Microsoft Office).",iWork,neutral,0,1
+"I also purchased iWork to go with it which has programs for word processing, spreadsheets, and presentations (similar to Microsoft Office).",programs,neutral,0,1
+"I also purchased iWork to go with it which has programs for word processing, spreadsheets, and presentations (similar to Microsoft Office).",Microsoft Office,neutral,0,1
+"I also purchased iWork to go with it which has programs for word processing, spreadsheets, and presentations (similar to Microsoft Office).",word processing,neutral,0,1
+"I also purchased iWork to go with it which has programs for word processing, spreadsheets, and presentations (similar to Microsoft Office).",spreadsheets,neutral,0,1
+"I also purchased iWork to go with it which has programs for word processing, spreadsheets, and presentations (similar to Microsoft Office).",presentations,neutral,0,1
+Good monitor and performed well.,monitor,positive,0,2
+Good monitor and performed well.,performed,positive,0,2
+"Apparently there is a manufacturing defect, something with the amount of thermal paste.",thermal paste,negative,0,0
+  I actually contact Toshiba before I started having problem and was given run around after I supplied serial number in order to delay me sending in laptop until after warrenty expired.,warrenty,negative,0,0
+"I love the easy to see screen, and It works well for work, persoal or just play.",screen,positive,0,2
+"I love the easy to see screen, and It works well for work, persoal or just play.",works,positive,0,2
+It really is perfect for work and play.,play,positive,0,2
+It really is perfect for work and play.,work,positive,0,2
+"Eventually my battery wouldn't charge, so unless I had it plugged in it wouldn't even power on.",battery,negative,0,0
+"Accordingly, I have decided to NEVER purchase another HP product (my five year old Compaq) lasted 5-years before the hard drive crashed.",hard drive,negative,0,0
+The extended warranty for the $4000 and up computers was the only one available for purchase on the drop drown menu.,extended warranty,neutral,0,1
+Another issue I have with it is the battery.,battery,negative,0,0
+"After 2 months of complaints, Asus finally sent the right power supply to my techies.",power supply,neutral,0,1
+"After 2 months of complaints, Asus finally sent the right power supply to my techies.",techies,neutral,0,1
+also the keyboard does not liht up so unless your sitting in a room with some light you cant see anything and thats bad for me because my boyfriend tends to watch tv in the dark at night which leaves me with no way of seeing the keyboard.,keyboard,negative,0,0
+also the keyboard does not liht up so unless your sitting in a room with some light you cant see anything and thats bad for me because my boyfriend tends to watch tv in the dark at night which leaves me with no way of seeing the keyboard.,keyboard,negative,1,0
+"Needs Power and Mouse Cable to Plug in back instead of side, In the way of operating a mouse in small area.",Mouse Cable,negative,0,0
+"Needs Power and Mouse Cable to Plug in back instead of side, In the way of operating a mouse in small area.",mouse,negative,0,0
+  i have tried to charge on different batteries with no luck.,batteries,negative,0,0
+the size of has actually help me out quite a bit by me being able to fit it in an already full backpack and to use it at a resturant where the food on the table is always so space consuming.,size,positive,0,2
+Not easy to carry.,carry,negative,0,0
+"The operating system and user interface is very intuitive, and the large multi-touch track pad is amazing.",operating system,positive,0,2
+"The operating system and user interface is very intuitive, and the large multi-touch track pad is amazing.",user interface,positive,0,2
+"The operating system and user interface is very intuitive, and the large multi-touch track pad is amazing.",multi-touch track pad,positive,0,2
+It is extremely portable and easily connects to WIFI at the library and elsewhere.,connects to WIFI,positive,0,2
+"First things first, Macbook pro has many applications to make life easier, unlike the windows computers.",applications,positive,0,2
+"First things first, Macbook pro has many applications to make life easier, unlike the windows computers.",windows,negative,0,0
+"Now mainboard is broken, have to wait for a new one.",mainboard,negative,0,0
+This is a nicely sized laptop with lots of processing power and long battery life.,processing power,positive,0,2
+This is a nicely sized laptop with lots of processing power and long battery life.,battery life,positive,0,2
+This is a nicely sized laptop with lots of processing power and long battery life.,sized,positive,0,2
+"The keyboard, which generally felt okay even for someone used to a desktop keyboard, now looks terrible.",desktop keyboard,neutral,0,1
+Summary: HP knew they were shipping out bad BIOS and did nothing proactive to resolve it.,BIOS,negative,0,0
+Iphoto is great for adding pictures right to facebook and other social networking sites.,Iphoto,positive,0,2
+"A cheaper price should not equal a ""cheap"" product.",price,positive,0,2
+Adjust the sensitivity since it's not that responsive to begin with.,sensitivity,negative,0,0
+  The company sent me a whole new cord overnight and apologized.,cord,positive,0,2
+iLife is easily compatible with Microsoft Office so you can send and receive files from a PC.,iLife,positive,0,2
+iLife is easily compatible with Microsoft Office so you can send and receive files from a PC.,Microsoft Office,neutral,0,1
+The computer was two weeks late in delivery because HP forgot to complete the required import paperwork.,delivery,negative,0,0
+"I bought it for my mom and she reports that the battery life lasts all day for her, it's very lightweight, and the response for the computing she's doing (Internet focused activity: mail, research, etc.) is excellent;",battery life,positive,0,2
+"I bought it for my mom and she reports that the battery life lasts all day for her, it's very lightweight, and the response for the computing she's doing (Internet focused activity: mail, research, etc.) is excellent;",response,positive,0,2
+"I bought it for my mom and she reports that the battery life lasts all day for her, it's very lightweight, and the response for the computing she's doing (Internet focused activity: mail, research, etc.) is excellent;",Internet focused activity,neutral,0,1
+Learning all of the keyboard shortcuts only took a few minutes to get used to as some of the shortcuts are the same on Windows machines.,keyboard shortcuts,positive,0,2
+Learning all of the keyboard shortcuts only took a few minutes to get used to as some of the shortcuts are the same on Windows machines.,shortcuts,neutral,1,1
+The only bad thing about it is they give you the worst batteries possible.,batteries,negative,0,0
+the speed is fine.,speed,positive,0,2
+  This process continued to repeat itself until the mother board had been replaced 4 times and the hard drive replaced 3 times.,mother board,negative,0,0
+  This process continued to repeat itself until the mother board had been replaced 4 times and the hard drive replaced 3 times.,hard drive,negative,0,0
+I could save ten essay papers and have hardly any memory left.,memory,negative,0,0
+Seems like maybe a bad shipment from Toshiba.,shipment,negative,0,0
+The keyboard is slick and quiet and not bulky like some other laptops I have had in the past.,keyboard,positive,0,2
+GET THIS COMPUTER FOR PORTABILITY AND FAST PROCESSING!!!,PORTABILITY,positive,0,2
+GET THIS COMPUTER FOR PORTABILITY AND FAST PROCESSING!!!,PROCESSING,positive,0,2
+I'm tired of the inept service.,service,negative,0,0
+"Garageband is easy to work with, like all the other apple applications I've had experience with.",Garageband,positive,0,2
+"Garageband is easy to work with, like all the other apple applications I've had experience with.",apple applications,positive,0,2
+"The display on this computer is the best I've seen in a very long time, the battery life is very long and very convienent.",display,positive,0,2
+"The display on this computer is the best I've seen in a very long time, the battery life is very long and very convienent.",battery life,positive,0,2
+"WIth the upgraded memory, the MacBook Pro never has an issue running many many applications at once!",upgraded memory,positive,0,2
+"WIth the upgraded memory, the MacBook Pro never has an issue running many many applications at once!",applications,neutral,0,1
+"WIth the upgraded memory, the MacBook Pro never has an issue running many many applications at once!",running,positive,0,2
+Mac also has many apps and programs that are quite cheap or free.,apps,positive,0,2
+Mac also has many apps and programs that are quite cheap or free.,programs,positive,0,2
+The computer will constantly be getting hot and burning your leg unless you go through the hassle of taking off the entire back of it just to clean out the fan.,fan,negative,0,0
+Downfalls: sharp edges.,edges,negative,0,0
+i needed one to be able to carry to work everyday and this one seems to fit all of the criteria.,carry,neutral,0,1
+"In addition, all the design tools on Pages and Keynotes makes it much easier to create professional looking documents and presentations.",Pages,positive,0,2
+"In addition, all the design tools on Pages and Keynotes makes it much easier to create professional looking documents and presentations.",Keynotes,positive,0,2
+"Browsing, also, was no problem for me when I used itunes ( which usually slows down my PC ).",Browsing,positive,0,2
+"Browsing, also, was no problem for me when I used itunes ( which usually slows down my PC ).",itunes,positive,0,2
+"Again, decent comp for the price, and I was in need of one quickly as my other laptop died on me.",price,positive,0,2
+"Its small enough where I can take it pretty much anywhere, but still has a big enough screen to get everything done.",screen,positive,0,2
+You can even run a parallels type program easily and run any leftover PC software that you absolutely cannot be without.,parallels type program,positive,0,2
+You can even run a parallels type program easily and run any leftover PC software that you absolutely cannot be without.,software,positive,0,2
+It has easy to use features and all the speed and power I could ask for.,features,positive,0,2
+It has easy to use features and all the speed and power I could ask for.,speed,positive,0,2
+It has easy to use features and all the speed and power I could ask for.,power,positive,0,2
+"The screen takes some getting use to, because it is smaller than the laptop.",screen,negative,0,0
+  Dealing with the support drone on the other end of the chat was sheer torture.,support,negative,0,0
+"The Final Cut Pro on this laptop is so fast and easy, and I can use this to seemlessly transfer all my work to my home computer, which is also a mac.",Final Cut Pro,positive,0,2
+"The Mac Snow Leopard O/S is extremely easy to use, although very different than Win XP, Visa or Win7.",Mac Snow Leopard O/S,positive,0,2
+"The Mac Snow Leopard O/S is extremely easy to use, although very different than Win XP, Visa or Win7.",Win XP,neutral,0,1
+"The Mac Snow Leopard O/S is extremely easy to use, although very different than Win XP, Visa or Win7.",Visa,neutral,0,1
+"The Mac Snow Leopard O/S is extremely easy to use, although very different than Win XP, Visa or Win7.",Win7,neutral,0,1
+"The Mac Snow Leopard O/S is extremely easy to use, although very different than Win XP, Visa or Win7.",use,positive,0,2
+"I do transcription work on the side, and the flatline keyboard makes typing quick and easy as well.",flatline keyboard,positive,0,2
+Speakers doesn't sound that great.,Speakers,negative,0,0
+"I use the computer to basically check emails, surf the web, print coupons and for my college papers.",surf the web,neutral,0,1
+"We love the size of the screen, although it is still lightweight and very easy to tote around.",size of the screen,positive,0,2
+"We love the size of the screen, although it is still lightweight and very easy to tote around.",tote,positive,0,2
+"I would definitely reccomend this if you are in the market for an easy to use, stylish, fun, awesome computer.",use,positive,0,2
+"I have never really been big on downloading anything so I wasn't too worried about getting a virus, plus I thought I was protected by Norton.",Norton,negative,0,0
+I purchased a Toshiba Satellite M60 (with harman/kardon speakers!) in December of 2005.,speakers,positive,0,2
+"The battery never held a charge longer than one hour and within two months, stopped holding a charge for more than ten minutes.",battery,negative,0,0
+"The battery never held a charge longer than one hour and within two months, stopped holding a charge for more than ten minutes.",charge,negative,0,0
+"The battery never held a charge longer than one hour and within two months, stopped holding a charge for more than ten minutes.",charge,negative,1,0
+So we exchanged it for the same on and after 2 hours it didn't work.,work,negative,0,0
+the mouse is way way way to sensitve.,mouse,negative,0,0
+"After way too many times sending the thing in for repairs (delivery service was slow, and without the laptop I had no access to the internet, and thus no way of tracking it to find out when I might hope to see my computer again), it finally kicked the bucket after just over 2 years.",delivery service,negative,0,0
+the i3 processor doesn't seem to run hot and the fan rarely turns on.,i3 processor,positive,0,2
+the i3 processor doesn't seem to run hot and the fan rarely turns on.,fan,positive,0,2
+"  The battery never held a charge longer than one hour and within two months, stopped holding a charge for more than ten minutes.",battery,negative,0,0
+"  The battery never held a charge longer than one hour and within two months, stopped holding a charge for more than ten minutes.",charge,negative,0,0
+"  The battery never held a charge longer than one hour and within two months, stopped holding a charge for more than ten minutes.",charge,negative,1,0
+"However, I love this particular Mac because its very fast, great size, and has fantastic features like the lighted keyboard and easy mouse pad.",size,positive,0,2
+"However, I love this particular Mac because its very fast, great size, and has fantastic features like the lighted keyboard and easy mouse pad.",features,positive,0,2
+"However, I love this particular Mac because its very fast, great size, and has fantastic features like the lighted keyboard and easy mouse pad.",lighted keyboard,positive,0,2
+"However, I love this particular Mac because its very fast, great size, and has fantastic features like the lighted keyboard and easy mouse pad.",mouse pad,positive,0,2
+"Applications open in seconds and there are no lags, hiccups or awkward moments when you wonder whether your computer is out for tea.",Applications,positive,0,2
+We paid for the three year warranty and the extended warranty after that one ended as well.,three year warranty,neutral,0,1
+We paid for the three year warranty and the extended warranty after that one ended as well.,extended warranty,neutral,0,1
+It has just enough RAM to run smoothly and enough memory to satisfy my needs.,RAM,positive,0,2
+It has just enough RAM to run smoothly and enough memory to satisfy my needs.,memory,positive,0,2
+"So then you may be lucky to get ahold to someone who understands that its no good and they will let you send it back, but of course you are taking a chance of them testing it out to see what has happened, and they tell you that it was not on their side , then you are stuck paying for the repair (the price of a new one).",price,negative,0,0
+"It is so simple to use, I use it more than my desktop.",use,positive,0,2
+I also had a problem with the touchpad that caused the mouse pointer to jump all over the screen.,touchpad,negative,0,0
+I also had a problem with the touchpad that caused the mouse pointer to jump all over the screen.,screen,neutral,0,1
+I also had a problem with the touchpad that caused the mouse pointer to jump all over the screen.,mouse pointer,negative,0,0
+"I took it in to the Apple store and guess what? They fixed it, no cost out of pocket.",cost,negative,0,0
+The large screen gives you the option to comfortably watch movies or TV shows on your computer instead of buying an additional TV for your dorm room.,screen,positive,0,2
+"Of course, I inspected the other netbooks and clearly their hinges are tighter and I even demonstrate the difference between my netbook and others.",hinges,negative,0,0
+"The touchpad is extremely sensitive, which is the only drawback.",touchpad,negative,0,0
+also it comes with very useful applications like iphoto that it is the best photo application i have ever had,applications,positive,0,2
+also it comes with very useful applications like iphoto that it is the best photo application i have ever had,iphoto,positive,0,2
+also it comes with very useful applications like iphoto that it is the best photo application i have ever had,photo application,positive,0,2
+"They don t translate from a Mac, even on Word, resulting in a ton of run-on sentences.",Word,negative,0,0
+It is easy to navigate and update programs.,update programs,neutral,0,1
+It is easy to navigate and update programs.,navigate,positive,0,2
+defective software.,software,negative,0,0
+"The fact that the screen reacts to the lighting around you is an added luxury-when you are working around others in dark areas and want privacy or don't want to bother them with bright lighting, it is very convenient to have a darker, softer lit screen.",screen,positive,0,2
+"The fact that the screen reacts to the lighting around you is an added luxury-when you are working around others in dark areas and want privacy or don't want to bother them with bright lighting, it is very convenient to have a darker, softer lit screen.",screen,positive,1,2
+When I called Sony the Customer Service was Great.,Customer Service,positive,0,2
+You can't even get a satellite card which is why I bought to begin with.,satellite card,negative,0,0
+"It is a REAL touchpad, not the toy I saw in other brands.",touchpad,positive,0,2
+"Long story, but after many calls to various  offices, I was told that no one can override the depot and that managers  don't take phone calls or e/mails.",depot,neutral,0,1
+"  Worse, for the price I could get a *netbook* that outperforms this machine.",price,negative,0,0
+"I had the staff telling me older version did not make the fan noise cause it is a ""different"" computer.",staff,negative,0,0
+"I had the staff telling me older version did not make the fan noise cause it is a ""different"" computer.",fan noise,negative,0,0
+You can do it all on this bad boy but the main thing this netbook was desinged for was surfing the web and boy o boy does it ever.,surfing the web,positive,0,2
+"The laptop is relatively simple to use, though I bought  Macs for Dummies,  which is well worth $2",use,positive,0,2
+"The leather carrying case, keyboard and mouse arrived in two days from Memphis warehouse.",leather carrying case,neutral,0,1
+"The leather carrying case, keyboard and mouse arrived in two days from Memphis warehouse.",keyboard,neutral,0,1
+"The leather carrying case, keyboard and mouse arrived in two days from Memphis warehouse.",mouse,neutral,0,1
+"We also use Paralles so we can run virtual machines of Windows XP Professional, Windows 7 Home Premium, Windows Server Enterprise 2003, and Windows Server 2008 Enterprise.",Paralles,neutral,0,1
+"We also use Paralles so we can run virtual machines of Windows XP Professional, Windows 7 Home Premium, Windows Server Enterprise 2003, and Windows Server 2008 Enterprise.",Windows XP Professional,neutral,0,1
+"We also use Paralles so we can run virtual machines of Windows XP Professional, Windows 7 Home Premium, Windows Server Enterprise 2003, and Windows Server 2008 Enterprise.",Windows 7 Home Premium,neutral,0,1
+"We also use Paralles so we can run virtual machines of Windows XP Professional, Windows 7 Home Premium, Windows Server Enterprise 2003, and Windows Server 2008 Enterprise.",Windows Server Enterprise 2003,neutral,0,1
+"We also use Paralles so we can run virtual machines of Windows XP Professional, Windows 7 Home Premium, Windows Server Enterprise 2003, and Windows Server 2008 Enterprise.",Windows Server 2008 Enterprise,neutral,0,1

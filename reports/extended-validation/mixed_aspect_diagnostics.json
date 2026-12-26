@@ -1,0 +1,175 @@
+{
+  "examples": [
+    {
+      "text": "The case fits perfectly.",
+      "aspect": "case",
+      "authored_expectation": "positive",
+      "kind": "isolated praise",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.06271299719810486,
+        "neutral": 0.12641674280166626,
+        "positive": 0.8108702301979065
+      }
+    },
+    {
+      "text": "The charger does not work.",
+      "aspect": "charging",
+      "authored_expectation": "negative",
+      "kind": "isolated complaint",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8709560632705688,
+        "neutral": 0.10349839925765991,
+        "positive": 0.025545619428157806
+      }
+    },
+    {
+      "text": "The case fits perfectly, but the charger does not work.",
+      "aspect": "case",
+      "authored_expectation": "positive",
+      "kind": "mixed sentence",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8561323285102844,
+        "neutral": 0.1055106669664383,
+        "positive": 0.03835705667734146
+      }
+    },
+    {
+      "text": "The case fits perfectly, but the charger does not work.",
+      "aspect": "charging",
+      "authored_expectation": "negative",
+      "kind": "mixed sentence",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8464363813400269,
+        "neutral": 0.12010130286216736,
+        "positive": 0.033462267369031906
+      }
+    },
+    {
+      "text": "The charger does not work, but the case fits perfectly.",
+      "aspect": "case",
+      "authored_expectation": "positive",
+      "kind": "reversed clauses",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.866333544254303,
+        "neutral": 0.10079385340213776,
+        "positive": 0.03287262097001076
+      }
+    },
+    {
+      "text": "The charger does not work, but the case fits perfectly.",
+      "aspect": "charging",
+      "authored_expectation": "negative",
+      "kind": "reversed clauses",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.854866087436676,
+        "neutral": 0.11511987447738647,
+        "positive": 0.03001408837735653
+      }
+    },
+    {
+      "text": "The case fits perfectly and the charger works well.",
+      "aspect": "case",
+      "authored_expectation": "positive",
+      "kind": "both positive",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04676416888833046,
+        "neutral": 0.12799589335918427,
+        "positive": 0.825239896774292
+      }
+    },
+    {
+      "text": "The case fits perfectly and the charger works well.",
+      "aspect": "charging",
+      "authored_expectation": "positive",
+      "kind": "both positive",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04688704386353493,
+        "neutral": 0.16328929364681244,
+        "positive": 0.7898236513137817
+      }
+    },
+    {
+      "text": "The case fits badly and the charger does not work.",
+      "aspect": "case",
+      "authored_expectation": "negative",
+      "kind": "both negative",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8918103575706482,
+        "neutral": 0.08181155472993851,
+        "positive": 0.02637806534767151
+      }
+    },
+    {
+      "text": "The case fits badly and the charger does not work.",
+      "aspect": "charging",
+      "authored_expectation": "negative",
+      "kind": "both negative",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8878624439239502,
+        "neutral": 0.08687112480401993,
+        "positive": 0.025266410782933235
+      }
+    },
+    {
+      "text": "The battery lasts all day, but the screen is cracked.",
+      "aspect": "battery",
+      "authored_expectation": "positive",
+      "kind": "second feature pair",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8496550917625427,
+        "neutral": 0.12308382242918015,
+        "positive": 0.027261115610599518
+      }
+    },
+    {
+      "text": "The battery lasts all day, but the screen is cracked.",
+      "aspect": "screen",
+      "authored_expectation": "negative",
+      "kind": "second feature pair",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8603858351707458,
+        "neutral": 0.11215603351593018,
+        "positive": 0.027458151802420616
+      }
+    },
+    {
+      "text": "The battery lasts all day.",
+      "aspect": "battery",
+      "authored_expectation": "positive",
+      "kind": "isolated battery",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.26246416568756104,
+        "neutral": 0.6452286243438721,
+        "positive": 0.09230713546276093
+      }
+    },
+    {
+      "text": "The screen is cracked.",
+      "aspect": "screen",
+      "authored_expectation": "negative",
+      "kind": "isolated screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8764409422874451,
+        "neutral": 0.08890879154205322,
+        "positive": 0.034650202840566635
+      }
+    }
+  ],
+  "weights_sha256": "f411e9a00e96ad2335a70f2c8f0f15bb656d9d97f31e2b5d426e41de2ec6d9d8",
+  "scope": "Authored behavioural probes, not a representative accuracy benchmark. Expectations are explicit linguistic judgements.",
+  "production_model_changed": false
+}

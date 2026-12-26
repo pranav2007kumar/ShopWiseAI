@@ -1,0 +1,98 @@
+{
+  "checks_passed": true,
+  "examples": [
+    {
+      "example": 1,
+      "task": "sentiment",
+      "fixed_aspect": null,
+      "shap_maximum_reconstruction_error": 0.0,
+      "lime_local_r_squared": 0.858882116456043,
+      "weights_hash_verified": true,
+      "strict_restore": true
+    },
+    {
+      "example": 2,
+      "task": "sentiment",
+      "fixed_aspect": null,
+      "shap_maximum_reconstruction_error": 0.0,
+      "lime_local_r_squared": 0.8440041915282026,
+      "weights_hash_verified": true,
+      "strict_restore": true
+    },
+    {
+      "example": 3,
+      "task": "absa",
+      "fixed_aspect": "case",
+      "shap_maximum_reconstruction_error": 0.0,
+      "lime_local_r_squared": 0.7912452628962166,
+      "weights_hash_verified": true,
+      "strict_restore": true
+    },
+    {
+      "example": 4,
+      "task": "absa",
+      "fixed_aspect": "charging",
+      "shap_maximum_reconstruction_error": 0.0,
+      "lime_local_r_squared": 0.7984897889937053,
+      "weights_hash_verified": true,
+      "strict_restore": true
+    }
+  ],
+  "files": [
+    {
+      "file": "attributions.csv",
+      "bytes": 5044,
+      "sha256": "bdd9db24ab26fced846dd56b07f1a2ae101ef93d739eddd0a85933ee46f6dc11"
+    },
+    {
+      "file": "example-1-SHAP-LIME.png",
+      "bytes": 85979,
+      "sha256": "4eafea798bce3f4549385078908ff95f91b83b621357371db1900759b9c0a754"
+    },
+    {
+      "file": "example-1.json",
+      "bytes": 5470,
+      "sha256": "7e65ead443a39d37c30e8d3a0c1fdbf3639663cf6a56c1d388f01898bbdf92fb"
+    },
+    {
+      "file": "example-2-SHAP-LIME.png",
+      "bytes": 93894,
+      "sha256": "3eafc5860656a05b869e22e25c791af74c368ca3140ceb565f8450bbdde66f5b"
+    },
+    {
+      "file": "example-2.json",
+      "bytes": 6507,
+      "sha256": "b5597acb66818fc1ba2df8fb16cc58f813bd31c62ab8d4dabe1d1bf683c759d0"
+    },
+    {
+      "file": "example-3-SHAP-LIME.png",
+      "bytes": 98558,
+      "sha256": "e13f7e61b2d55b6cd883896edc609610fafdc464134a5efefb516d695bde794c"
+    },
+    {
+      "file": "example-3.json",
+      "bytes": 7037,
+      "sha256": "2f23d90233ca9ce5a6992e2c30f7afb95cf0166e535096d09299c81d840e6823"
+    },
+    {
+      "file": "example-4-SHAP-LIME.png",
+      "bytes": 99073,
+      "sha256": "ecb5962e287880cbfa119b88021273ffa17e75615b8809920c26f7a2669d7a00"
+    },
+    {
+      "file": "example-4.json",
+      "bytes": 7110,
+      "sha256": "1d9bed996a303a34c16c57a980bd1f187cc60328eb79cfa81ba960227cc1ac85"
+    },
+    {
+      "file": "explanations.json",
+      "bytes": 30680,
+      "sha256": "55dce4303fb9bcd4390f147a876e352d4a530512d679b82df87edc07cc34ad82"
+    },
+    {
+      "file": "ShopWiseAI-SHAP-LIME.html",
+      "bytes": 15089,
+      "sha256": "a63805566f90b6184f46386c0c8c6e6f0680e3261b7423efe7bc4c277ba56585"
+    }
+  ]
+}

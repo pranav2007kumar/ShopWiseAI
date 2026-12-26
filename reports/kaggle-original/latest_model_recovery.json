@@ -1,0 +1,95 @@
+{
+  "files": [
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/config.json",
+      "bytes": 772,
+      "sha256": "11547f760f0da667b75779772939d6314534b600a586148d8c0e837056b17345",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/3",
+      "source_file": "distilbert-absa/config.json"
+    },
+    {
+      "path": "models/notebook-2-v2/distilbert-sentiment/config.json",
+      "bytes": 772,
+      "sha256": "11547f760f0da667b75779772939d6314534b600a586148d8c0e837056b17345",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/2",
+      "source_file": "distilbert-sentiment/config.json"
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/tokenizer_config.json",
+      "bytes": 322,
+      "sha256": "797ed9ba72b500001971b827b0040b8743def8ec38f9cd4cda4c4945734d3596",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/3",
+      "source_file": "distilbert-absa/tokenizer_config.json"
+    },
+    {
+      "path": "models/notebook-2-v2/distilbert-sentiment/tokenizer_config.json",
+      "bytes": 322,
+      "sha256": "797ed9ba72b500001971b827b0040b8743def8ec38f9cd4cda4c4945734d3596",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/2",
+      "source_file": "distilbert-sentiment/tokenizer_config.json"
+    },
+    {
+      "path": "models/notebook-2-v2/distilbert-sentiment/tokenizer.json",
+      "bytes": 711494,
+      "sha256": "6928b16ab22c954c59e08e11d4d327b471376fc7f46c039ae8ec80bf2c16b133",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/2",
+      "source_file": "distilbert-sentiment/tokenizer.json"
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/tokenizer.json",
+      "bytes": 711494,
+      "sha256": "79ea220416a57ca8acdf069d71875d5d2ddadef66021aeb6c120a7c546c04344",
+      "source": "pranavkumar2007/shopwise-ai-3/versions/3",
+      "source_file": "distilbert-absa/tokenizer.json"
+    },
+    {
+      "path": "models/notebook-3-v3/distilbert-absa/model.safetensors",
+      "bytes": 267835644,
+      "sha256": "f411e9a00e96ad2335a70f2c8f0f15bb656d9d97f31e2b5d426e41de2ec6d9d8",
+      "source_md5_verified": false,
+      "source_size_verified": true,
+      "source": "pranavkumar2007/shopwise-ai-3/versions/3",
+      "source_file": "distilbert-absa/model.safetensors"
+    },
+    {
+      "path": "models/notebook-2-v2/distilbert-sentiment/model.safetensors",
+      "bytes": 267835644,
+      "sha256": "63ea127eba16477e232a63d7b7d588825e0eab20b64adcc4a4377a5825945715",
+      "source_md5_verified": false,
+      "source_size_verified": true,
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/2",
+      "source_file": "distilbert-sentiment/model.safetensors"
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/config.json",
+      "bytes": 772,
+      "sha256": "11547f760f0da667b75779772939d6314534b600a586148d8c0e837056b17345",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/3",
+      "source_file": "distilbert-sentiment/config.json"
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/tokenizer_config.json",
+      "bytes": 322,
+      "sha256": "797ed9ba72b500001971b827b0040b8743def8ec38f9cd4cda4c4945734d3596",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/3",
+      "source_file": "distilbert-sentiment/tokenizer_config.json"
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/tokenizer.json",
+      "bytes": 711494,
+      "sha256": "6928b16ab22c954c59e08e11d4d327b471376fc7f46c039ae8ec80bf2c16b133",
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/3",
+      "source_file": "distilbert-sentiment/tokenizer.json"
+    },
+    {
+      "path": "models/notebook-2-v3/distilbert-sentiment/model.safetensors",
+      "bytes": 267835644,
+      "sha256": "5f00cc4979badf3c28acc263fbf81ec62ff2b65175a2df66edf45ede851f22a0",
+      "source_md5_verified": false,
+      "source_size_verified": true,
+      "source": "pranavkumar2007/shop-wise-ai-2/versions/3",
+      "source_file": "distilbert-sentiment/model.safetensors"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,756 @@
+{
+  "text": "That may be where the other pack of batteries are.",
+  "aspect": "battery",
+  "origin": "unlabelled Amazon pilot",
+  "id": "A016",
+  "prediction": "neutral",
+  "runs": [
+    {
+      "task": "absa",
+      "text": "That may be where the other pack of batteries are.",
+      "fixed_aspect": "battery",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "neutral",
+      "probabilities": {
+        "negative": 0.2756364345550537,
+        "neutral": 0.6662754416465759,
+        "positive": 0.058088112622499466
+      },
+      "explained_class": "neutral",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 7,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.6419349044168823,
+        "intercept": 0.3516588570378042,
+        "surrogate_prediction": 0.4273930298267468,
+        "original_prediction_residual": -0.2388824118198291,
+        "seconds": 20.175994899997022,
+        "features": [
+          {
+            "index": 6,
+            "token": "pack",
+            "weight": 0.04080251413114104
+          },
+          {
+            "index": 1,
+            "token": "may",
+            "weight": -0.027100300628093998
+          },
+          {
+            "index": 8,
+            "token": "batteries",
+            "weight": 0.019026516693954092
+          },
+          {
+            "index": 5,
+            "token": "other",
+            "weight": 0.014522777077613336
+          },
+          {
+            "index": 2,
+            "token": "be",
+            "weight": 0.013146922665195526
+          },
+          {
+            "index": 4,
+            "token": "the",
+            "weight": 0.011261856320192849
+          },
+          {
+            "index": 3,
+            "token": "where",
+            "weight": -0.0057197467807413565
+          },
+          {
+            "index": 7,
+            "token": "of",
+            "weight": 0.005299647293842016
+          },
+          {
+            "index": 0,
+            "token": "That",
+            "weight": 0.004931202032528156
+          },
+          {
+            "index": 9,
+            "token": "are",
+            "weight": -0.00043721601668902916
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "That may be where the other pack of batteries are.",
+      "fixed_aspect": "battery",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "neutral",
+      "probabilities": {
+        "negative": 0.2756364345550537,
+        "neutral": 0.6662754416465759,
+        "positive": 0.058088112622499466
+      },
+      "explained_class": "neutral",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 21,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.695056384212714,
+        "intercept": 0.3493190447458102,
+        "surrogate_prediction": 0.4276847272538077,
+        "original_prediction_residual": -0.23859071439276824,
+        "seconds": 15.1466223999887,
+        "features": [
+          {
+            "index": 6,
+            "token": "pack",
+            "weight": 0.044273555742816995
+          },
+          {
+            "index": 1,
+            "token": "may",
+            "weight": -0.030097806930662167
+          },
+          {
+            "index": 8,
+            "token": "batteries",
+            "weight": 0.019982852611491284
+          },
+          {
+            "index": 2,
+            "token": "be",
+            "weight": 0.013562299429588752
+          },
+          {
+            "index": 5,
+            "token": "other",
+            "weight": 0.012597735268581815
+          },
+          {
+            "index": 4,
+            "token": "the",
+            "weight": 0.010175122744872969
+          },
+          {
+            "index": 7,
+            "token": "of",
+            "weight": 0.009718831741958818
+          },
+          {
+            "index": 0,
+            "token": "That",
+            "weight": 0.004112415909006922
+          },
+          {
+            "index": 3,
+            "token": "where",
+            "weight": -0.004020305390347462
+          },
+          {
+            "index": 9,
+            "token": "are",
+            "weight": -0.0019390186193104623
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "That may be where the other pack of batteries are.",
+      "fixed_aspect": "battery",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "neutral",
+      "probabilities": {
+        "negative": 0.2756364345550537,
+        "neutral": 0.6662754416465759,
+        "positive": 0.058088112622499466
+      },
+      "explained_class": "neutral",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 42,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.6973191350717461,
+        "intercept": 0.35162048229328646,
+        "surrogate_prediction": 0.42786973648408844,
+        "original_prediction_residual": -0.2384057051624875,
+        "seconds": 14.56000209999911,
+        "features": [
+          {
+            "index": 6,
+            "token": "pack",
+            "weight": 0.0448924048446643
+          },
+          {
+            "index": 1,
+            "token": "may",
+            "weight": -0.028279563362127422
+          },
+          {
+            "index": 8,
+            "token": "batteries",
+            "weight": 0.021536878476514084
+          },
+          {
+            "index": 2,
+            "token": "be",
+            "weight": 0.013723999610480863
+          },
+          {
+            "index": 5,
+            "token": "other",
+            "weight": 0.012404148634545184
+          },
+          {
+            "index": 7,
+            "token": "of",
+            "weight": 0.0075510413259240695
+          },
+          {
+            "index": 4,
+            "token": "the",
+            "weight": 0.0073613449639875475
+          },
+          {
+            "index": 3,
+            "token": "where",
+            "weight": -0.004352636495164143
+          },
+          {
+            "index": 0,
+            "token": "That",
+            "weight": 0.0028662120925991253
+          },
+          {
+            "index": 9,
+            "token": "are",
+            "weight": -0.0014545759006216448
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "That may be where the other pack of batteries are.",
+      "fixed_aspect": "battery",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "neutral",
+      "probabilities": {
+        "negative": 0.2756364345550537,
+        "neutral": 0.6662754416465759,
+        "positive": 0.058088112622499466
+      },
+      "explained_class": "neutral",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 84,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.6553899285445937,
+        "intercept": 0.3528815827537683,
+        "surrogate_prediction": 0.4256481038726181,
+        "original_prediction_residual": -0.24062733777395784,
+        "seconds": 15.294771600005333,
+        "features": [
+          {
+            "index": 6,
+            "token": "pack",
+            "weight": 0.04086081655024313
+          },
+          {
+            "index": 1,
+            "token": "may",
+            "weight": -0.0318594908006466
+          },
+          {
+            "index": 8,
+            "token": "batteries",
+            "weight": 0.01944720742943355
+          },
+          {
+            "index": 5,
+            "token": "other",
+            "weight": 0.01626084417826726
+          },
+          {
+            "index": 2,
+            "token": "be",
+            "weight": 0.01259049200824283
+          },
+          {
+            "index": 4,
+            "token": "the",
+            "weight": 0.007802141551160397
+          },
+          {
+            "index": 0,
+            "token": "That",
+            "weight": 0.005487717492552769
+          },
+          {
+            "index": 7,
+            "token": "of",
+            "weight": 0.004097283794693403
+          },
+          {
+            "index": 3,
+            "token": "where",
+            "weight": -0.0016188932338752134
+          },
+          {
+            "index": 9,
+            "token": "are",
+            "weight": -0.00030159785122173103
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "That may be where the other pack of batteries are.",
+      "fixed_aspect": "battery",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "neutral",
+      "probabilities": {
+        "negative": 0.2756364345550537,
+        "neutral": 0.6662754416465759,
+        "positive": 0.058088112622499466
+      },
+      "explained_class": "neutral",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 123,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.646543322216308,
+        "intercept": 0.35654735000146115,
+        "surrogate_prediction": 0.42541929528264216,
+        "original_prediction_residual": -0.24085614636393377,
+        "seconds": 15.36374159999832,
+        "features": [
+          {
+            "index": 6,
+            "token": "pack",
+            "weight": 0.04234629861540317
+          },
+          {
+            "index": 1,
+            "token": "may",
+            "weight": -0.02723107319335748
+          },
+          {
+            "index": 8,
+            "token": "batteries",
+            "weight": 0.01784415377766178
+          },
+          {
+            "index": 2,
+            "token": "be",
+            "weight": 0.013949767054765071
+          },
+          {
+            "index": 5,
+            "token": "other",
+            "weight": 0.011675027837447177
+          },
+          {
+            "index": 4,
+            "token": "the",
+            "weight": 0.009002337468249763
+          },
+          {
+            "index": 7,
+            "token": "of",
+            "weight": 0.006293652873385362
+          },
+          {
+            "index": 3,
+            "token": "where",
+            "weight": -0.004847670656408992
+          },
+          {
+            "index": 9,
+            "token": "are",
+            "weight": -0.002140441769875704
+          },
+          {
+            "index": 0,
+            "token": "That",
+            "weight": 0.0019798932739108718
+          }
+        ]
+      }
+    }
+  ],
+  "shap": {
+    "task": "absa",
+    "text": "That may be where the other pack of batteries are.",
+    "fixed_aspect": "battery",
+    "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+    "device": "cpu",
+    "class_order": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "predicted_class": "neutral",
+    "probabilities": {
+      "negative": 0.2756364345550537,
+      "neutral": 0.6662754416465759,
+      "positive": 0.058088112622499466
+    },
+    "explained_class": "neutral",
+    "strict_restore": {
+      "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "tensor_keys_restored": 104,
+      "legacy_keys_renamed": {
+        "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+        "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+      },
+      "strict_restore": true
+    },
+    "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+    "shap": {
+      "method": "Partition SHAP (hierarchical Owen values)",
+      "units": "Class-probability contributions",
+      "mask_token": "[MASK]",
+      "collapse_mask_token": false,
+      "max_evals": 128,
+      "baseline": [
+        0.361285924911499,
+        0.35383254289627075,
+        0.2848815321922302
+      ],
+      "reconstructed_probability": [
+        0.2756364345550537,
+        0.6662754416465759,
+        0.058088112622499466
+      ],
+      "additivity_residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seconds": 4.335889000009047,
+      "features": [
+        {
+          "index": 0,
+          "token": "",
+          "weight": -0.002967042848467827,
+          "all_class_weights": [
+            0.002027246169745922,
+            -0.002967042848467827,
+            0.0009397927206009626
+          ]
+        },
+        {
+          "index": 1,
+          "token": "That ",
+          "weight": 0.0287924874573946,
+          "all_class_weights": [
+            -0.012993869371712208,
+            0.0287924874573946,
+            -0.015798613661900163
+          ]
+        },
+        {
+          "index": 2,
+          "token": "may ",
+          "weight": -0.002696078270673752,
+          "all_class_weights": [
+            0.03090157825499773,
+            -0.002696078270673752,
+            -0.028205489506945014
+          ]
+        },
+        {
+          "index": 3,
+          "token": "be ",
+          "weight": 0.01863439381122589,
+          "all_class_weights": [
+            -0.008986114524304867,
+            0.01863439381122589,
+            -0.009648289298638701
+          ]
+        },
+        {
+          "index": 4,
+          "token": "where ",
+          "weight": 0.015254905447363853,
+          "all_class_weights": [
+            0.0023439424112439156,
+            0.015254905447363853,
+            -0.017598829930648208
+          ]
+        },
+        {
+          "index": 5,
+          "token": "the ",
+          "weight": 0.01788925938308239,
+          "all_class_weights": [
+            0.0003162035718560219,
+            0.01788925938308239,
+            -0.018205454340204597
+          ]
+        },
+        {
+          "index": 6,
+          "token": "other ",
+          "weight": 0.02869449555873871,
+          "all_class_weights": [
+            0.0009244363754987717,
+            0.02869449555873871,
+            -0.029618929838761687
+          ]
+        },
+        {
+          "index": 7,
+          "token": "pack ",
+          "weight": 0.05056837573647499,
+          "all_class_weights": [
+            -0.02399572730064392,
+            0.05056837573647499,
+            -0.02657263888977468
+          ]
+        },
+        {
+          "index": 8,
+          "token": "of ",
+          "weight": 0.024595689338942368,
+          "all_class_weights": [
+            -0.01085434171060721,
+            0.024595689338942368,
+            -0.013741357484832406
+          ]
+        },
+        {
+          "index": 9,
+          "token": "batteries ",
+          "weight": 0.02685495310773452,
+          "all_class_weights": [
+            -0.007527987162272136,
+            0.02685495310773452,
+            -0.019326961832121015
+          ]
+        },
+        {
+          "index": 10,
+          "token": "are",
+          "weight": 0.03427259375651678,
+          "all_class_weights": [
+            -0.018019006277124088,
+            0.03427259375651678,
+            -0.016253577079623938
+          ]
+        },
+        {
+          "index": 11,
+          "token": ".",
+          "weight": 0.07254886627197266,
+          "all_class_weights": [
+            -0.039785806089639664,
+            0.07254886627197266,
+            -0.032763040624558926
+          ]
+        },
+        {
+          "index": 12,
+          "token": "",
+          "weight": 0.0,
+          "all_class_weights": [
+            -4.470348358154297e-08,
+            0.0,
+            -2.9802322387695312e-08
+          ]
+        }
+      ]
+    }
+  },
+  "stability": {
+    "pairwise": [
+      {
+        "seeds": [
+          7,
+          21
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          42
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          42
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          84,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      }
+    ],
+    "mean_top5_jaccard": 1.0,
+    "min_local_r_squared": 0.6419349044168823,
+    "max_local_r_squared": 0.6973191350717461,
+    "max_absolute_surrogate_residual": 0.24085614636393377
+  }
+}
