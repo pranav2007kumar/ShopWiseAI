@@ -1,0 +1,5 @@
+-r requirements-models.txt
+shap==0.52.0
+lime==0.2.0.1
+matplotlib==3.10.5
+# Optional explanation dependencies; model training is not required.

@@ -1,0 +1,18 @@
+# Files exceeding GitHub's 100 MB limit
+data/processed/reviews_train.csv
+models/notebook-2-v3/distilbert-sentiment/model.safetensors
+models/notebook-3-v3/distilbert-absa/model.safetensors
+
+# Raw local review bundle and draft archives (curated copy lives in outputs/)
+/results/
+
+# Loose root screenshots
+Screenshot *.png
+
+# Node, Python, and OS caches
+node_modules/
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db

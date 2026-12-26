@@ -1,0 +1,5 @@
+-r requirements.txt
+torch==2.7.1
+transformers==5.15.0
+# Training notebooks run in Kaggle's GPU environment; datasets and accelerate
+# must be installed there if they are not included in that environment.
