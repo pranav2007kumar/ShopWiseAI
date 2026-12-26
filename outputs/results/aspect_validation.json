@@ -1,0 +1,49 @@
+{
+  "notebook_version": 3,
+  "runtime_seconds": 334,
+  "saved_run_successful": true,
+  "split_sizes": {
+    "train": 1629,
+    "validation": 330,
+    "test": 354
+  },
+  "shared_sentence_groups": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "strict_restore_audits_verified": true,
+  "checkpoint_models": 3,
+  "files": [
+    {
+      "path": "reports\\kaggle-original\\notebook-3-v3\\absa_grouped_test.csv",
+      "bytes": 46839,
+      "sha256": "a07ac5739d22ffac6a99760836c53298ec2280b4b40ce2fd9610a3c489a3a03d"
+    },
+    {
+      "path": "reports\\kaggle-original\\notebook-3-v3\\absa_grouped_train.csv",
+      "bytes": 213162,
+      "sha256": "1b64c587b5722d9cb20061dbef727d9f515da334186a7470169bc95130473b9a"
+    },
+    {
+      "path": "reports\\kaggle-original\\notebook-3-v3\\absa_grouped_validation.csv",
+      "bytes": 41276,
+      "sha256": "36a7cc34dd63d27323f0371bd26dfea03638e55904218a1275cdf3f58edfd82c"
+    },
+    {
+      "path": "reports\\kaggle-original\\notebook-3-v3\\absa_metrics.json",
+      "bytes": 1761,
+      "sha256": "6b05ec463f212e470324f892e1aaa3efc29eaf26a10cd094cc78eea9ed10c464"
+    },
+    {
+      "path": "reports\\kaggle-original\\notebook-3-v3\\absa_model_comparison.csv",
+      "bytes": 318,
+      "sha256": "eaf84d740f1382e76737fe82462356acd681e875067a6523bc13c557cd81dd82"
+    },
+    {
+      "path": "reports\\kaggle-original\\notebook-3-v3\\checkpoint_restore_audits.json",
+      "bytes": 11977,
+      "sha256": "3e1e951453e7b046d0044f79cf3d225fcf6f9604462b51d8f46223e9faaa996e"
+    }
+  ]
+}

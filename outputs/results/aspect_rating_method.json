@@ -1,0 +1,37 @@
+{
+  "rating_type": "Estimated sentiment-derived aspect rating; not customer feature stars",
+  "formula": "(negative_count + 3*neutral_count + 5*positive_count) / mentions",
+  "mapping": {
+    "negative": 1,
+    "neutral": 3,
+    "positive": 5
+  },
+  "rows": 1958,
+  "products": 200,
+  "aspects": [
+    "battery",
+    "cable",
+    "case",
+    "charging",
+    "color",
+    "fit",
+    "magnet",
+    "price",
+    "quality",
+    "screen",
+    "shipping",
+    "sound"
+  ],
+  "no_mentions": "n.a.; no rating is assigned",
+  "evidence_volume": {
+    "High": "30+ mentions",
+    "Medium": "10–29 mentions",
+    "Low": "1–9 mentions"
+  },
+  "limitations": [
+    "Illustrative linear scale, not calibrated customer stars.",
+    "Counts are model predictions on keyword-matched sentence/aspect pairs.",
+    "Multiple mentions can come from the same review; mention count is not unique reviewers.",
+    "Amazon aspect accuracy is unmeasured."
+  ]
+}

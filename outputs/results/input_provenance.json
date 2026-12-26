@@ -1,0 +1,19 @@
+{
+  "notebook_1_version": 1,
+  "notebook_2_version": 3,
+  "notebook_3_version": 3,
+  "models": [
+    {
+      "folder": "distilbert-sentiment",
+      "path": "/kaggle/input/notebooks/pranavkumar2007/shop-wise-ai-2/distilbert-sentiment",
+      "audit_sha256": "ca4c4594d954d7b07163140ec9f27337841908b52e83b6dc7287f0f72b9fdd00",
+      "weights_sha256": "5f00cc4979badf3c28acc263fbf81ec62ff2b65175a2df66edf45ede851f22a0"
+    },
+    {
+      "folder": "distilbert-absa",
+      "path": "/kaggle/input/notebooks/pranavkumar2007/shopwise-ai-3/distilbert-absa",
+      "audit_sha256": "3e1e951453e7b046d0044f79cf3d225fcf6f9604462b51d8f46223e9faaa996e",
+      "weights_sha256": "f411e9a00e96ad2335a70f2c8f0f15bb656d9d97f31e2b5d426e41de2ec6d9d8"
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+[
+  {
+    "file": "ShopWiseAI-results.html",
+    "bytes": 425093,
+    "sha256": "970fd237d6fa693028c7a1dc353ae979ef9eca923857c149d77555f798ac845d"
+  },
+  {
+    "file": "ShopWiseAI-results.xlsx",
+    "bytes": 142795,
+    "sha256": "54a9a9be75ceca4ca60fc4703fffed35fb1586827de157c988efbb85554e524a"
+  },
+  {
+    "file": "START_HERE.md",
+    "bytes": 3100,
+    "sha256": "9a700f353a3e62be27f8502ede9fc68aa7e61224d3621e5502e640fb4f0a2425"
+  },
+  {
+    "file": "results/aspect_checkpoint_audits.json",
+    "bytes": 11977,
+    "sha256": "3e1e951453e7b046d0044f79cf3d225fcf6f9604462b51d8f46223e9faaa996e"
+  },
+  {
+    "file": "results/aspect_model_comparison.csv",
+    "bytes": 318,
+    "sha256": "eaf84d740f1382e76737fe82462356acd681e875067a6523bc13c557cd81dd82"
+  },
+  {
+    "file": "results/aspect_rating_method.json",
+    "bytes": 977,
+    "sha256": "66ed99adfa102d7325ab91a9e9eb7de350aed2be909de390614213e1508b6a59"
+  },
+  {
+    "file": "results/aspect_validation.json",
+    "bytes": 1610,
+    "sha256": "d250960902cbe32f04061d4534320f9a29c4a6393f5d02c1ff7f899082fe627a"
+  },
+  {
+    "file": "results/error_analysis_corrected.json",
+    "bytes": 524,
+    "sha256": "a101e66f9b766aaaf83030a2063b6bccbe114687ed6221408e8f525f50866fce"
+  },
+  {
+    "file": "results/error_analysis_predictions.csv",
+    "bytes": 2518178,
+    "sha256": "e555e2e930728994aaae7c6e17b5c91a17d86851e52853f863247a936fd0bae6"
+  },
+  {
+    "file": "results/estimated_aspect_ratings.csv",
+    "bytes": 246956,
+    "sha256": "84042b77eece61a7be927373147c4f70834cba61ab101a3736489f6f4afe6882"
+  },
+  {
+    "file": "results/explainability_results.md",
+    "bytes": 4289,
+    "sha256": "2c63ea57120a2a6a5782e1dd4a716240c30c73384955c8a345b59aad331b2eea"
+  },
+  {
+    "file": "results/input_provenance.json",
+    "bytes": 744,
+    "sha256": "2a69e1b9a564c8810b2516f725dac316ac1141277d32020c37c96bc35585514e"
+  },
+  {
+    "file": "results/literature_comparison.md",
+    "bytes": 6046,
+    "sha256": "b96abbaac17d01cbaf7684000936c4707f49bce5d5b06f686121c1248485d158"
+  },
+  {
+    "file": "results/negation_examples.csv",
+    "bytes": 3751,
+    "sha256": "5a83971da658d38bd0f18a56432cc6e822948749c7f273244c7d000b11162c84"
+  },
+  {
+    "file": "results/product_aspect_ratings.csv",
+    "bytes": 28105,
+    "sha256": "92a377b34234d13e4963f837fcfee85d4bcb91ddc37b4c61ffec753f1bd62515"
+  },
+  {
+    "file": "results/product_aspect_summary_test.csv",
+    "bytes": 53660,
+    "sha256": "ad09e4d7cc83886b1dc037934ab431940a15653b00aa17fbf4c4c51d497ea9bd"
+  },
+  {
+    "file": "results/product_summaries_with_aspect_ratings.csv",
+    "bytes": 119549,
+    "sha256": "767d30a7d14bf362c4a47fe1616c168b3fd4d1dce6b02cfb2bdab6ea6b1318fa"
+  },
+  {
+    "file": "results/product_validation.json",
+    "bytes": 3033,
+    "sha256": "7dedbe9d547171e3e919b9b58eaf927dcf020492a5e1eb8bbd175f8e9f7945dc"
+  },
+  {
+    "file": "results/product_verdicts_test.csv",
+    "bytes": 58681,
+    "sha256": "5c968020e5f1a9f8a379195587954267be66c50306f79225df34fdeb616b0041"
+  },
+  {
+    "file": "results/project_report.md",
+    "bytes": 11825,
+    "sha256": "468ea8672ea887b312c1c92a14a0be9428e7fbb2590c38bb097797a9eee12801"
+  },
+  {
+    "file": "results/sentiment_checkpoint_audits.json",
+    "bytes": 11968,
+    "sha256": "ca4c4594d954d7b07163140ec9f27337841908b52e83b6dc7287f0f72b9fdd00"
+  },
+  {
+    "file": "results/sentiment_comparison.csv",
+    "bytes": 1459,
+    "sha256": "372a0a59502a1ee0d0ab9447f47f6babd91c20dd12a39c6753137f7fcf353f3a"
+  },
+  {
+    "file": "results/sentiment_test_metrics.json",
+    "bytes": 1142,
+    "sha256": "c59c780f7dbdbe21f19bebd3d36788e35a61d17349c6e5bc09b544ca9f38b3fb"
+  },
+  {
+    "file": "results/sentiment_validation.json",
+    "bytes": 833,
+    "sha256": "c7a2512f2156c99d6e5f50f2ba3a557bc847f7066fd437a81480814d06386878"
+  },
+  {
+    "file": "notebooks/merged_notebook_manifest.json",
+    "bytes": 2485,
+    "sha256": "2e151d98a2c6c3e31fcc2bb135533f465f1a6b72d17632ca9431e46537183aad"
+  },
+  {
+    "file": "notebooks/notebook_manifest.json",
+    "bytes": 4711,
+    "sha256": "a7dcea085da060be3fc526b2906bba1df3fe76abbd6a51a8c85db57e8cfefdd8"
+  },
+  {
+    "file": "notebooks/ShopWiseAI-1-v1-executed.ipynb",
+    "bytes": 275048,
+    "sha256": "863af721fe644afb22646324f88e8e733e1f860b381f0c13b086862b08ac8bea"
+  },
+  {
+    "file": "notebooks/ShopWiseAI-2-v3-executed.ipynb",
+    "bytes": 1095181,
+    "sha256": "348de1dec301efc1e851f3f5a123a885f0569fbb843de1329f661065338eb11a"
+  },
+  {
+    "file": "notebooks/ShopWiseAI-3-v3-executed.ipynb",
+    "bytes": 816720,
+    "sha256": "5c804ebe36a0f0be4ba2e77f644750496dfcca55ad9a99df12559591f8b36f2f"
+  },
+  {
+    "file": "notebooks/ShopWiseAI-4-Results-and-explainability-executed.ipynb",
+    "bytes": 998329,
+    "sha256": "be000201616a6292b614b6006b8bd4c1cbc9b3c185b3475979892f86da956430"
+  },
+  {
+    "file": "extended-validation/annotation_items.json",
+    "bytes": 85417,
+    "sha256": "6d9f2e3a3704caae51be2a10c41d0fc42736eadd0f222518ea83e006e2fe4044"
+  },
+  {
+    "file": "extended-validation/annotation_predictions_PRIVATE.json",
+    "bytes": 50872,
+    "sha256": "14a54af619460ae20b916dcb56579e0a1f3920f028dd861cf5bdadd5a50ff220"
+  },
+  {
+    "file": "extended-validation/annotation_token_budget.json",
+    "bytes": 15465,
+    "sha256": "02f5ab4dbf21e864827d7bc4cf42e86c45cc2a5c4c0e46fdb31d232310b03d61"
+  },
+  {
+    "file": "extended-validation/Extended-validation.html",
+    "bytes": 10292,
+    "sha256": "563d70366a69e3de554194666797e25d09839721fabc3ef4f4b9201517000fbb"
+  },
+  {
+    "file": "extended-validation/EXTENDED_VALIDATION.md",
+    "bytes": 6568,
+    "sha256": "38d0e4956539e288e6d01a9f8740a538d54f071081e4c74e0278bc9d8f044cec"
+  },
+  {
+    "file": "extended-validation/Label-Amazon-aspects.html",
+    "bytes": 80554,
+    "sha256": "d569f5b4b2c847ac8eddb5caf4c943078d3a72f6cbf6bcb8dc592e566640cc13"
+  },
+  {
+    "file": "extended-validation/LIME-stability.png",
+    "bytes": 100045,
+    "sha256": "b4c56d593f705c30afd7f8398bec8e994e9217a7fb06f8b178aa78fa8435fdb5"
+  },
+  {
+    "file": "extended-validation/Mixed-aspect-diagnostic.png",
+    "bytes": 62281,
+    "sha256": "50a834033a2828f4641428ddd74af4acb06fd40e61d10d85d4bc9c242ad51b68"
+  },
+  {
+    "file": "extended-validation/mixed_aspect_diagnostics.json",
+    "bytes": 5527,
+    "sha256": "62069b6f08356df0d8a50b1a11c769132d122a6a9d85b57bcdda83028f4f8cee"
+  },
+  {
+    "file": "extended-validation/sampling.json",
+    "bytes": 964,
+    "sha256": "89973b4fb074f31c5b9043a56e86162a17aca5a0b36249848878594f170eea2f"
+  },
+  {
+    "file": "extended-validation/stability-example-1.json",
+    "bytes": 22646,
+    "sha256": "185ffe978bb14a1e78a87af2664c4a72486f8e22b27802b7d5c2f83895008f37"
+  },
+  {
+    "file": "extended-validation/stability-example-2.json",
+    "bytes": 22730,
+    "sha256": "e93a59b06f82549bbe9180c241d648666cf48cbb8c0be11f8045eff42baeed03"
+  },
+  {
+    "file": "extended-validation/stability-example-3.json",
+    "bytes": 22057,
+    "sha256": "16fccd93fb1c9d42609e12f0973ce5081312d4d3fceef6dd109feada4e08a2ce"
+  },
+  {
+    "file": "extended-validation/stability-example-4.json",
+    "bytes": 30100,
+    "sha256": "f7858dcaad38f92129006eac0c73113702b73f931ec9d29ce6cfe48d1b024ecf"
+  },
+  {
+    "file": "extended-validation/stability-example-5.json",
+    "bytes": 19055,
+    "sha256": "b79e7e21a0c6a23066a012b26adec46ef0e47c8e4b551693084d89d34e2aa10c"
+  },
+  {
+    "file": "extended-validation/stability-example-6.json",
+    "bytes": 30109,
+    "sha256": "41d927799acbcb080a355f683a4c2b4af034e2a696b1528a95ca1df10cd6a6fb"
+  },
+  {
+    "file": "extended-validation/stability-example-7.json",
+    "bytes": 22009,
+    "sha256": "26c264ba6670a1a733ab833dd219c27be422263ae87427b8cd80cf23a7ce4f15"
+  },
+  {
+    "file": "extended-validation/stability-example-8.json",
+    "bytes": 24132,
+    "sha256": "36c042ef1e6ec73b87420df00f4cb5fbed8a79113bfe5e07ce3c4d4a6b486b80"
+  },
+  {
+    "file": "extended-validation/stability_detailed_summary.json",
+    "bytes": 20845,
+    "sha256": "d50172907f7a071222ec5b8158e1e2effef62acaaa7210132f32bc2fe882c710"
+  },
+  {
+    "file": "extended-validation/stability_results.json",
+    "bytes": 219888,
+    "sha256": "464093f44f0966c524619a6ebbc1d1dc4d23484b9afd3faa50694ca9229eeabe"
+  },
+  {
+    "file": "extended-validation/validation.json",
+    "bytes": 374,
+    "sha256": "6220c2a8a9cba5e98d163c3419b8c3420683ee9bdf65ad13d816af0140af4d37"
+  },
+  {
+    "file": "extended-validation/source/evaluate_human_aspects.py",
+    "bytes": 2517,
+    "sha256": "0a0c82a647e1ebab83558c09d01b6fb404942cea34724853c9dca2941130ea54"
+  },
+  {
+    "file": "extended-validation/source/extend_validation.py",
+    "bytes": 12640,
+    "sha256": "e17a89b4e7a5af8000f4d76b5a0dddbd4c7bac6e0112837137645f107b22b229"
+  },
+  {
+    "file": "extended-validation/source/plot_extended_validation.py",
+    "bytes": 2909,
+    "sha256": "558c37278ddaed83c1ff9433ae0f582907e319c08048a1bcad9d4907715dc5cd"
+  },
+  {
+    "file": "extended-validation/source/report_extended_validation.py",
+    "bytes": 15874,
+    "sha256": "ba66f0a36c72b42174ea1c1478979feab440a890521be4efdf70c89b083f2c2d"
+  },
+  {
+    "file": "explainability/attributions.csv",
+    "bytes": 5044,
+    "sha256": "bdd9db24ab26fced846dd56b07f1a2ae101ef93d739eddd0a85933ee46f6dc11"
+  },
+  {
+    "file": "explainability/example-1-SHAP-LIME.png",
+    "bytes": 85979,
+    "sha256": "4eafea798bce3f4549385078908ff95f91b83b621357371db1900759b9c0a754"
+  },
+  {
+    "file": "explainability/example-1.json",
+    "bytes": 5470,
+    "sha256": "7e65ead443a39d37c30e8d3a0c1fdbf3639663cf6a56c1d388f01898bbdf92fb"
+  },
+  {
+    "file": "explainability/example-2-SHAP-LIME.png",
+    "bytes": 93894,
+    "sha256": "3eafc5860656a05b869e22e25c791af74c368ca3140ceb565f8450bbdde66f5b"
+  },
+  {
+    "file": "explainability/example-2.json",
+    "bytes": 6507,
+    "sha256": "b5597acb66818fc1ba2df8fb16cc58f813bd31c62ab8d4dabe1d1bf683c759d0"
+  },
+  {
+    "file": "explainability/example-3-SHAP-LIME.png",
+    "bytes": 98558,
+    "sha256": "e13f7e61b2d55b6cd883896edc609610fafdc464134a5efefb516d695bde794c"
+  },
+  {
+    "file": "explainability/example-3.json",
+    "bytes": 7037,
+    "sha256": "2f23d90233ca9ce5a6992e2c30f7afb95cf0166e535096d09299c81d840e6823"
+  },
+  {
+    "file": "explainability/example-4-SHAP-LIME.png",
+    "bytes": 99073,
+    "sha256": "ecb5962e287880cbfa119b88021273ffa17e75615b8809920c26f7a2669d7a00"
+  },
+  {
+    "file": "explainability/example-4.json",
+    "bytes": 7110,
+    "sha256": "1d9bed996a303a34c16c57a980bd1f187cc60328eb79cfa81ba960227cc1ac85"
+  },
+  {
+    "file": "explainability/explanations.json",
+    "bytes": 30680,
+    "sha256": "55dce4303fb9bcd4390f147a876e352d4a530512d679b82df87edc07cc34ad82"
+  },
+  {
+    "file": "explainability/ShopWiseAI-SHAP-LIME.html",
+    "bytes": 15089,
+    "sha256": "a63805566f90b6184f46386c0c8c6e6f0680e3261b7423efe7bc4c277ba56585"
+  },
+  {
+    "file": "explainability/validation.json",
+    "bytes": 2865,
+    "sha256": "d6df9aa8af1db6dea631ea3cf25d2b1d5ba0d40f701249e4fcaa08058588383e"
+  },
+  {
+    "file": "explainability/source/checkpoints.py",
+    "bytes": 2078,
+    "sha256": "d888ad155a7e2ebc784cf2db49926d84186af66c79f9d40bd811dc0d3a82cdd4"
+  },
+  {
+    "file": "explainability/source/explainability.py",
+    "bytes": 9130,
+    "sha256": "e52a63dd8dec767dd88ddcb96a1fbc47692878e11280efa0290a10019be3e26c"
+  },
+  {
+    "file": "explainability/source/explain_reviews.py",
+    "bytes": 11715,
+    "sha256": "aecca0666c85487068ebe849f596fd2f69ddf43671b408a5b38bd340d1314cb0"
+  },
+  {
+    "file": "explainability/source/requirements-explainability.txt",
+    "bytes": 142,
+    "sha256": "5fe2f99d51b40ed7a0fd40c7b516d9be7179735f12c6267ebadbd0c6d0994d98"
+  },
+  {
+    "file": "ShopWiseAI-architecture-professional-XAI.png",
+    "bytes": 617309,
+    "sha256": "b8ca6aa81b4e7985156d2612ce218cbf675a799b15c3864c9a4d3485672cfc25"
+  },
+  {
+    "file": "ShopWiseAI-architecture-professional-XAI.svg",
+    "bytes": 20954,
+    "sha256": "4a315caf1e9a3edad8a6bc2a3f507ac2a88f48063f9ab91656eaa869302a23be"
+  }
+]
