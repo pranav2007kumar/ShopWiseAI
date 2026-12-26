@@ -285,21 +285,17 @@ python -B scripts/evaluate_human_aspects.py "path/to/ShopWiseAI-my-human-labels.
 
 ### Graphs & Visualizations
 
-| Sentiment Model Comparison | ABSA Model Comparison |
+| LIME Seed Stability | Mixed-Aspect Diagnostic |
 | :---: | :---: |
-| ![Sentiment Comparison](outputs/visualizations/sentiment_comparison.png) | ![ABSA Comparison](outputs/visualizations/absa_comparison.png) |
+| ![LIME Stability](outputs/visualizations/lime_stability.png) | ![Mixed-Aspect Diagnostic](outputs/visualizations/mixed_aspect_diagnostic.png) |
 
-| Dataset Summary | Aspect Rating Distribution |
+| SHAP vs. LIME — Example 1 | SHAP vs. LIME — Example 2 |
 | :---: | :---: |
-| ![Dataset Summary](outputs/visualizations/dataset_summary.png) | ![Aspect Ratings](outputs/visualizations/aspect_ratings.png) |
+| ![SHAP vs LIME Example 1](outputs/visualizations/shap_lime_example_1.png) | ![SHAP vs LIME Example 2](outputs/visualizations/shap_lime_example_2.png) |
 
-| Product Verdicts | LIME Stability |
+| SHAP vs. LIME — Example 3 | SHAP vs. LIME — Example 4 |
 | :---: | :---: |
-| ![Product Verdicts](outputs/visualizations/product_verdicts.png) | ![LIME Stability](outputs/visualizations/lime_stability.png) |
-
-| Mixed-Aspect Diagnostic | SHAP vs. LIME Example |
-| :---: | :---: |
-| ![Mixed-Aspect Diagnostic](outputs/visualizations/mixed_aspect_diagnostic.png) | ![SHAP vs LIME](outputs/visualizations/shap_lime_example_2.png) |
+| ![SHAP vs LIME Example 3](outputs/visualizations/shap_lime_example_3.png) | ![SHAP vs LIME Example 4](outputs/visualizations/shap_lime_example_4.png) |
 
 Pre-computed results are available in `outputs/`:
 - **outputs/notebooks/**: Four executed notebooks with full outputs and plots
