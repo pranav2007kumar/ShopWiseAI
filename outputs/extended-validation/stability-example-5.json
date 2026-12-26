@@ -1,0 +1,641 @@
+{
+  "text": "Crazy price for a piece of crap",
+  "aspect": "price",
+  "origin": "unlabelled Amazon pilot",
+  "id": "A015",
+  "prediction": "negative",
+  "runs": [
+    {
+      "task": "absa",
+      "text": "Crazy price for a piece of crap",
+      "fixed_aspect": "price",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.46244531869888306,
+        "neutral": 0.159145787358284,
+        "positive": 0.37840890884399414
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 7,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7389442284093736,
+        "intercept": 0.352953418564513,
+        "surrogate_prediction": 0.3606249267867418,
+        "original_prediction_residual": -0.10182039191214126,
+        "seconds": 13.628013400011696,
+        "features": [
+          {
+            "index": 6,
+            "token": "crap",
+            "weight": 0.03512573318302768
+          },
+          {
+            "index": 2,
+            "token": "for",
+            "weight": -0.022506621898481037
+          },
+          {
+            "index": 0,
+            "token": "Crazy",
+            "weight": 0.013478142120398096
+          },
+          {
+            "index": 1,
+            "token": "price",
+            "weight": -0.009984316590766356
+          },
+          {
+            "index": 3,
+            "token": "a",
+            "weight": -0.007761007802719365
+          },
+          {
+            "index": 5,
+            "token": "of",
+            "weight": -0.0004482169268891935
+          },
+          {
+            "index": 4,
+            "token": "piece",
+            "weight": -0.0002322038623410191
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "Crazy price for a piece of crap",
+      "fixed_aspect": "price",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.46244531869888306,
+        "neutral": 0.159145787358284,
+        "positive": 0.37840890884399414
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 21,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7701734959226423,
+        "intercept": 0.35058532251157004,
+        "surrogate_prediction": 0.36323309778298857,
+        "original_prediction_residual": -0.09921222091589449,
+        "seconds": 13.516681799999787,
+        "features": [
+          {
+            "index": 6,
+            "token": "crap",
+            "weight": 0.03558853859015387
+          },
+          {
+            "index": 2,
+            "token": "for",
+            "weight": -0.021276606469642276
+          },
+          {
+            "index": 0,
+            "token": "Crazy",
+            "weight": 0.014716334491210917
+          },
+          {
+            "index": 1,
+            "token": "price",
+            "weight": -0.009288254310873012
+          },
+          {
+            "index": 3,
+            "token": "a",
+            "weight": -0.007850424559696824
+          },
+          {
+            "index": 4,
+            "token": "piece",
+            "weight": 0.0012971772580227018
+          },
+          {
+            "index": 5,
+            "token": "of",
+            "weight": -0.000538989727756825
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "Crazy price for a piece of crap",
+      "fixed_aspect": "price",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.46244531869888306,
+        "neutral": 0.159145787358284,
+        "positive": 0.37840890884399414
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 42,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7359205977257431,
+        "intercept": 0.3512140516241439,
+        "surrogate_prediction": 0.36043005225508984,
+        "original_prediction_residual": -0.10201526644379322,
+        "seconds": 13.593947500005015,
+        "features": [
+          {
+            "index": 6,
+            "token": "crap",
+            "weight": 0.035382235217723254
+          },
+          {
+            "index": 2,
+            "token": "for",
+            "weight": -0.020788272035251645
+          },
+          {
+            "index": 0,
+            "token": "Crazy",
+            "weight": 0.014304328630474242
+          },
+          {
+            "index": 1,
+            "token": "price",
+            "weight": -0.010374401023910181
+          },
+          {
+            "index": 3,
+            "token": "a",
+            "weight": -0.008711947261496125
+          },
+          {
+            "index": 4,
+            "token": "piece",
+            "weight": -0.0003439523356741115
+          },
+          {
+            "index": 5,
+            "token": "of",
+            "weight": -0.0002519905609194668
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "Crazy price for a piece of crap",
+      "fixed_aspect": "price",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.46244531869888306,
+        "neutral": 0.159145787358284,
+        "positive": 0.37840890884399414
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 84,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7506116913794822,
+        "intercept": 0.3510579205128161,
+        "surrogate_prediction": 0.3595612163056723,
+        "original_prediction_residual": -0.10288410239321077,
+        "seconds": 12.830921599990688,
+        "features": [
+          {
+            "index": 6,
+            "token": "crap",
+            "weight": 0.037578087224683185
+          },
+          {
+            "index": 2,
+            "token": "for",
+            "weight": -0.02220821829282697
+          },
+          {
+            "index": 0,
+            "token": "Crazy",
+            "weight": 0.015942973899293195
+          },
+          {
+            "index": 1,
+            "token": "price",
+            "weight": -0.01210501296706166
+          },
+          {
+            "index": 3,
+            "token": "a",
+            "weight": -0.008261530825206814
+          },
+          {
+            "index": 5,
+            "token": "of",
+            "weight": -0.0015847251712485624
+          },
+          {
+            "index": 4,
+            "token": "piece",
+            "weight": -0.0008582780747762047
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "Crazy price for a piece of crap",
+      "fixed_aspect": "price",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.46244531869888306,
+        "neutral": 0.159145787358284,
+        "positive": 0.37840890884399414
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 123,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7310470968708376,
+        "intercept": 0.35169245100706875,
+        "surrogate_prediction": 0.3611715467024384,
+        "original_prediction_residual": -0.10127377199644466,
+        "seconds": 13.568813400008366,
+        "features": [
+          {
+            "index": 6,
+            "token": "crap",
+            "weight": 0.03568386298499294
+          },
+          {
+            "index": 2,
+            "token": "for",
+            "weight": -0.02200421520160994
+          },
+          {
+            "index": 0,
+            "token": "Crazy",
+            "weight": 0.01390973211291554
+          },
+          {
+            "index": 1,
+            "token": "price",
+            "weight": -0.009639210751270355
+          },
+          {
+            "index": 3,
+            "token": "a",
+            "weight": -0.0068066756307728245
+          },
+          {
+            "index": 5,
+            "token": "of",
+            "weight": -0.0015130557138746733
+          },
+          {
+            "index": 4,
+            "token": "piece",
+            "weight": -0.00015134210501101993
+          }
+        ]
+      }
+    }
+  ],
+  "shap": {
+    "task": "absa",
+    "text": "Crazy price for a piece of crap",
+    "fixed_aspect": "price",
+    "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+    "device": "cpu",
+    "class_order": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "predicted_class": "negative",
+    "probabilities": {
+      "negative": 0.46244531869888306,
+      "neutral": 0.159145787358284,
+      "positive": 0.37840890884399414
+    },
+    "explained_class": "negative",
+    "strict_restore": {
+      "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "tensor_keys_restored": 104,
+      "legacy_keys_renamed": {
+        "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+        "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+      },
+      "strict_restore": true
+    },
+    "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+    "shap": {
+      "method": "Partition SHAP (hierarchical Owen values)",
+      "units": "Class-probability contributions",
+      "mask_token": "[MASK]",
+      "collapse_mask_token": false,
+      "max_evals": 128,
+      "baseline": [
+        0.34705397486686707,
+        0.340757817029953,
+        0.3121882975101471
+      ],
+      "reconstructed_probability": [
+        0.46244531869888306,
+        0.159145787358284,
+        0.37840890884399414
+      ],
+      "additivity_residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seconds": 2.0093390999973053,
+      "features": [
+        {
+          "index": 0,
+          "token": "",
+          "weight": -3.725290298461914e-08,
+          "all_class_weights": [
+            -3.725290298461914e-08,
+            7.450580596923828e-09,
+            3.725290298461914e-08
+          ]
+        },
+        {
+          "index": 1,
+          "token": "Crazy ",
+          "weight": 0.03934069722890854,
+          "all_class_weights": [
+            0.03934069722890854,
+            -0.06708268448710442,
+            0.027741998434066772
+          ]
+        },
+        {
+          "index": 2,
+          "token": "price ",
+          "weight": 0.0009128786623477936,
+          "all_class_weights": [
+            0.0009128786623477936,
+            -0.015020826831459999,
+            0.014107964932918549
+          ]
+        },
+        {
+          "index": 3,
+          "token": "for ",
+          "weight": -0.00492902472615242,
+          "all_class_weights": [
+            -0.00492902472615242,
+            -0.021365905180573463,
+            0.026294901967048645
+          ]
+        },
+        {
+          "index": 4,
+          "token": "a ",
+          "weight": 0.006573669612407684,
+          "all_class_weights": [
+            0.006573669612407684,
+            -0.01770593784749508,
+            0.011132258921861649
+          ]
+        },
+        {
+          "index": 5,
+          "token": "piece ",
+          "weight": 0.010719574987888336,
+          "all_class_weights": [
+            0.010719574987888336,
+            -0.01590142957866192,
+            0.005181837826967239
+          ]
+        },
+        {
+          "index": 6,
+          "token": "of ",
+          "weight": 0.01553136296570301,
+          "all_class_weights": [
+            0.01553136296570301,
+            -0.020515725016593933,
+            0.004984332248568535
+          ]
+        },
+        {
+          "index": 7,
+          "token": "crap",
+          "weight": 0.047242263332009315,
+          "all_class_weights": [
+            0.047242263332009315,
+            -0.0240195170044899,
+            -0.023222746327519417
+          ]
+        },
+        {
+          "index": 8,
+          "token": "",
+          "weight": -4.0978193283081055e-08,
+          "all_class_weights": [
+            -4.0978193283081055e-08,
+            -1.1175870895385742e-08,
+            2.60770320892334e-08
+          ]
+        }
+      ]
+    }
+  },
+  "stability": {
+    "pairwise": [
+      {
+        "seeds": [
+          7,
+          21
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 0.8571428571428571
+      },
+      {
+        "seeds": [
+          7,
+          42
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          42
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 0.8571428571428571
+      },
+      {
+        "seeds": [
+          21,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 0.8571428571428571
+      },
+      {
+        "seeds": [
+          21,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 0.8571428571428571
+      },
+      {
+        "seeds": [
+          42,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          84,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      }
+    ],
+    "mean_top5_jaccard": 1.0,
+    "min_local_r_squared": 0.7310470968708376,
+    "max_local_r_squared": 0.7701734959226423,
+    "max_absolute_surrogate_residual": 0.10288410239321077
+  }
+}

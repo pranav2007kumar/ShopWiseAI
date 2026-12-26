@@ -1,0 +1,775 @@
+{
+  "text": "The case fits perfectly, but the charger does not work.",
+  "aspect": "case",
+  "origin": "authored probe",
+  "prediction": "negative",
+  "runs": [
+    {
+      "task": "absa",
+      "text": "The case fits perfectly, but the charger does not work.",
+      "fixed_aspect": "case",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8561323285102844,
+        "neutral": 0.1055106669664383,
+        "positive": 0.03835705667734146
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 7,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8004327136533667,
+        "intercept": 0.30740280432833955,
+        "surrogate_prediction": 0.5571056922759812,
+        "original_prediction_residual": -0.29902663623430326,
+        "seconds": 17.23835970000073,
+        "features": [
+          {
+            "index": 8,
+            "token": "not",
+            "weight": 0.12947787257572554
+          },
+          {
+            "index": 9,
+            "token": "work",
+            "weight": 0.06190274223461341
+          },
+          {
+            "index": 7,
+            "token": "does",
+            "weight": 0.04483705062767309
+          },
+          {
+            "index": 3,
+            "token": "perfectly",
+            "weight": -0.04206840935093872
+          },
+          {
+            "index": 6,
+            "token": "charger",
+            "weight": 0.03199210195888768
+          },
+          {
+            "index": 2,
+            "token": "fits",
+            "weight": -0.02493886108252382
+          },
+          {
+            "index": 1,
+            "token": "case",
+            "weight": 0.02319373570960975
+          },
+          {
+            "index": 5,
+            "token": "the",
+            "weight": 0.021495956312281142
+          },
+          {
+            "index": 0,
+            "token": "The",
+            "weight": 0.005912255034207235
+          },
+          {
+            "index": 4,
+            "token": "but",
+            "weight": -0.002101556071893683
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "The case fits perfectly, but the charger does not work.",
+      "fixed_aspect": "case",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8561323285102844,
+        "neutral": 0.1055106669664383,
+        "positive": 0.03835705667734146
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 21,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7925687865243592,
+        "intercept": 0.3257379900715577,
+        "surrogate_prediction": 0.5446274207997064,
+        "original_prediction_residual": -0.31150490771057804,
+        "seconds": 17.115986499993596,
+        "features": [
+          {
+            "index": 8,
+            "token": "not",
+            "weight": 0.11664460863723952
+          },
+          {
+            "index": 9,
+            "token": "work",
+            "weight": 0.06386164756231677
+          },
+          {
+            "index": 3,
+            "token": "perfectly",
+            "weight": -0.04205641333955844
+          },
+          {
+            "index": 7,
+            "token": "does",
+            "weight": 0.04199786973872256
+          },
+          {
+            "index": 2,
+            "token": "fits",
+            "weight": -0.038162715222024135
+          },
+          {
+            "index": 6,
+            "token": "charger",
+            "weight": 0.03391194088793755
+          },
+          {
+            "index": 1,
+            "token": "case",
+            "weight": 0.020371239402387397
+          },
+          {
+            "index": 5,
+            "token": "the",
+            "weight": 0.018619627435997873
+          },
+          {
+            "index": 0,
+            "token": "The",
+            "weight": 0.007857409765669173
+          },
+          {
+            "index": 4,
+            "token": "but",
+            "weight": -0.004155784140539574
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "The case fits perfectly, but the charger does not work.",
+      "fixed_aspect": "case",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8561323285102844,
+        "neutral": 0.1055106669664383,
+        "positive": 0.03835705667734146
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 42,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.7912452628962166,
+        "intercept": 0.3043545666847052,
+        "surrogate_prediction": 0.5562401924883098,
+        "original_prediction_residual": -0.2998921360219746,
+        "seconds": 17.127271600009408,
+        "features": [
+          {
+            "index": 8,
+            "token": "not",
+            "weight": 0.12705881393593588
+          },
+          {
+            "index": 9,
+            "token": "work",
+            "weight": 0.06192071905026578
+          },
+          {
+            "index": 7,
+            "token": "does",
+            "weight": 0.04649486618454148
+          },
+          {
+            "index": 3,
+            "token": "perfectly",
+            "weight": -0.03820815773958477
+          },
+          {
+            "index": 6,
+            "token": "charger",
+            "weight": 0.0379531458974219
+          },
+          {
+            "index": 1,
+            "token": "case",
+            "weight": 0.03003147654704896
+          },
+          {
+            "index": 2,
+            "token": "fits",
+            "weight": -0.029875519339090446
+          },
+          {
+            "index": 5,
+            "token": "the",
+            "weight": 0.020971829142264378
+          },
+          {
+            "index": 4,
+            "token": "but",
+            "weight": -0.010603790074427527
+          },
+          {
+            "index": 0,
+            "token": "The",
+            "weight": 0.006142242199229014
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "The case fits perfectly, but the charger does not work.",
+      "fixed_aspect": "case",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8561323285102844,
+        "neutral": 0.1055106669664383,
+        "positive": 0.03835705667734146
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 84,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.774895367294795,
+        "intercept": 0.3226122961344119,
+        "surrogate_prediction": 0.5435185764122733,
+        "original_prediction_residual": -0.3126137520980111,
+        "seconds": 17.09669479999866,
+        "features": [
+          {
+            "index": 8,
+            "token": "not",
+            "weight": 0.12067562613416735
+          },
+          {
+            "index": 9,
+            "token": "work",
+            "weight": 0.07036147586403015
+          },
+          {
+            "index": 3,
+            "token": "perfectly",
+            "weight": -0.04249626614268096
+          },
+          {
+            "index": 7,
+            "token": "does",
+            "weight": 0.040399667588480605
+          },
+          {
+            "index": 2,
+            "token": "fits",
+            "weight": -0.037220122042513376
+          },
+          {
+            "index": 6,
+            "token": "charger",
+            "weight": 0.028029830659648324
+          },
+          {
+            "index": 5,
+            "token": "the",
+            "weight": 0.022600809038939552
+          },
+          {
+            "index": 1,
+            "token": "case",
+            "weight": 0.019336542251069996
+          },
+          {
+            "index": 4,
+            "token": "but",
+            "weight": -0.00949239714111293
+          },
+          {
+            "index": 0,
+            "token": "The",
+            "weight": 0.008711114067832742
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "The case fits perfectly, but the charger does not work.",
+      "fixed_aspect": "case",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.8561323285102844,
+        "neutral": 0.1055106669664383,
+        "positive": 0.03835705667734146
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 123,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8004757048757597,
+        "intercept": 0.33150769267451247,
+        "surrogate_prediction": 0.5375572719959352,
+        "original_prediction_residual": -0.31857505651434925,
+        "seconds": 16.224157599994214,
+        "features": [
+          {
+            "index": 8,
+            "token": "not",
+            "weight": 0.11280771479309043
+          },
+          {
+            "index": 9,
+            "token": "work",
+            "weight": 0.0673626234271041
+          },
+          {
+            "index": 3,
+            "token": "perfectly",
+            "weight": -0.04644826127054253
+          },
+          {
+            "index": 7,
+            "token": "does",
+            "weight": 0.03920823400736117
+          },
+          {
+            "index": 6,
+            "token": "charger",
+            "weight": 0.031500587989455944
+          },
+          {
+            "index": 1,
+            "token": "case",
+            "weight": 0.02880386731672689
+          },
+          {
+            "index": 2,
+            "token": "fits",
+            "weight": -0.023113159695767913
+          },
+          {
+            "index": 4,
+            "token": "but",
+            "weight": -0.022958520191985365
+          },
+          {
+            "index": 5,
+            "token": "the",
+            "weight": 0.013767764317820976
+          },
+          {
+            "index": 0,
+            "token": "The",
+            "weight": 0.005118728628159027
+          }
+        ]
+      }
+    }
+  ],
+  "shap": {
+    "task": "absa",
+    "text": "The case fits perfectly, but the charger does not work.",
+    "fixed_aspect": "case",
+    "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+    "device": "cpu",
+    "class_order": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "predicted_class": "negative",
+    "probabilities": {
+      "negative": 0.8561323285102844,
+      "neutral": 0.1055106669664383,
+      "positive": 0.03835705667734146
+    },
+    "explained_class": "negative",
+    "strict_restore": {
+      "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "tensor_keys_restored": 104,
+      "legacy_keys_renamed": {
+        "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+        "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+      },
+      "strict_restore": true
+    },
+    "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+    "shap": {
+      "method": "Partition SHAP (hierarchical Owen values)",
+      "units": "Class-probability contributions",
+      "mask_token": "[MASK]",
+      "collapse_mask_token": false,
+      "max_evals": 128,
+      "baseline": [
+        0.38133615255355835,
+        0.3288264870643616,
+        0.2898373603820801
+      ],
+      "reconstructed_probability": [
+        0.8561323285102844,
+        0.10551066696643827,
+        0.03835705667734146
+      ],
+      "additivity_residual": [
+        0.0,
+        -2.7755575615628914e-17,
+        0.0
+      ],
+      "seconds": 19.616029400000116,
+      "features": [
+        {
+          "index": 0,
+          "token": "",
+          "weight": 0.002813052386045456,
+          "all_class_weights": [
+            0.002813052386045456,
+            -0.00222565745934844,
+            -0.0005873764865100383
+          ]
+        },
+        {
+          "index": 1,
+          "token": "The ",
+          "weight": 0.03642401471734047,
+          "all_class_weights": [
+            0.03642401471734047,
+            -0.02261555241420865,
+            -0.013808448519557714
+          ]
+        },
+        {
+          "index": 2,
+          "token": "case ",
+          "weight": 0.008270024011532467,
+          "all_class_weights": [
+            0.008270024011532467,
+            -0.011326698586344719,
+            0.0030566831585019816
+          ]
+        },
+        {
+          "index": 3,
+          "token": "fits ",
+          "weight": 0.004263571153084437,
+          "all_class_weights": [
+            0.004263571153084437,
+            -0.00917822029441595,
+            0.004914652137085794
+          ]
+        },
+        {
+          "index": 4,
+          "token": "perfectly",
+          "weight": 0.006894926230112712,
+          "all_class_weights": [
+            0.006894926230112712,
+            -0.014165886677801609,
+            0.007270966935902833
+          ]
+        },
+        {
+          "index": 5,
+          "token": ", ",
+          "weight": 0.05461694300174713,
+          "all_class_weights": [
+            0.05461694300174713,
+            -0.04534430429339409,
+            -0.009272633120417595
+          ]
+        },
+        {
+          "index": 6,
+          "token": "but ",
+          "weight": 0.051193248480558395,
+          "all_class_weights": [
+            0.051193248480558395,
+            -0.02425582893192768,
+            -0.026937423273921013
+          ]
+        },
+        {
+          "index": 7,
+          "token": "the ",
+          "weight": 0.03102884627878666,
+          "all_class_weights": [
+            0.03102884627878666,
+            -0.00912134007861217,
+            -0.02190749766305089
+          ]
+        },
+        {
+          "index": 8,
+          "token": "charge",
+          "weight": 0.02634261269122362,
+          "all_class_weights": [
+            0.02634261269122362,
+            -0.004714056694259247,
+            -0.021628554677590728
+          ]
+        },
+        {
+          "index": 9,
+          "token": "r ",
+          "weight": 0.024149921722710133,
+          "all_class_weights": [
+            0.024149921722710133,
+            -0.0041638667074342574,
+            -0.01998605183325708
+          ]
+        },
+        {
+          "index": 10,
+          "token": "does ",
+          "weight": 0.049482746204982206,
+          "all_class_weights": [
+            0.049482746204982206,
+            -0.013112673535943031,
+            -0.03637007491973539
+          ]
+        },
+        {
+          "index": 11,
+          "token": "not ",
+          "weight": 0.0797191980915765,
+          "all_class_weights": [
+            0.0797191980915765,
+            -0.017337357625365257,
+            -0.06238182967839141
+          ]
+        },
+        {
+          "index": 12,
+          "token": "work",
+          "weight": 0.05379626962045828,
+          "all_class_weights": [
+            0.05379626962045828,
+            -0.02622837759554386,
+            -0.02756789218013485
+          ]
+        },
+        {
+          "index": 13,
+          "token": ".",
+          "weight": 0.04580080136656761,
+          "all_class_weights": [
+            0.04580080136656761,
+            -0.019525999203324318,
+            -0.02627482358366251
+          ]
+        },
+        {
+          "index": 14,
+          "token": "",
+          "weight": 0.0,
+          "all_class_weights": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "stability": {
+    "pairwise": [
+      {
+        "seeds": [
+          7,
+          21
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          42
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          84
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          42
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          123
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          84
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          84,
+          123
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      }
+    ],
+    "mean_top5_jaccard": 0.8,
+    "min_local_r_squared": 0.774895367294795,
+    "max_local_r_squared": 0.8004757048757597,
+    "max_absolute_surrogate_residual": 0.31857505651434925
+  }
+}

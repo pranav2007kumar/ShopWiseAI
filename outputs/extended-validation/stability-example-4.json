@@ -1,0 +1,1016 @@
+{
+  "text": "It looks like they did not want to honor their warranty regarding providing replacement or even offer a full refund, which they state on the Screen Protector case.",
+  "aspect": "screen",
+  "origin": "unlabelled Amazon pilot",
+  "id": "A014",
+  "prediction": "negative",
+  "runs": [
+    {
+      "task": "absa",
+      "text": "It looks like they did not want to honor their warranty regarding providing replacement or even offer a full refund, which they state on the Screen Protector case.",
+      "fixed_aspect": "screen",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.6683779954910278,
+        "neutral": 0.3011985421180725,
+        "positive": 0.03042343072593212
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 7,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8459161272485063,
+        "intercept": 0.32622752116908377,
+        "surrogate_prediction": 0.549386989445043,
+        "original_prediction_residual": -0.11899100604598478,
+        "seconds": 35.65710759999638,
+        "features": [
+          {
+            "index": 5,
+            "token": "not",
+            "weight": 0.09036976620965363
+          },
+          {
+            "index": 4,
+            "token": "did",
+            "weight": 0.047886501243192
+          },
+          {
+            "index": 15,
+            "token": "even",
+            "weight": 0.02923054135333256
+          },
+          {
+            "index": 19,
+            "token": "refund",
+            "weight": 0.02687132151664945
+          },
+          {
+            "index": 6,
+            "token": "want",
+            "weight": 0.018624554602200204
+          },
+          {
+            "index": 2,
+            "token": "like",
+            "weight": 0.016918106401096727
+          },
+          {
+            "index": 14,
+            "token": "or",
+            "weight": 0.014784059826846538
+          },
+          {
+            "index": 13,
+            "token": "replacement",
+            "weight": 0.012940766528867186
+          },
+          {
+            "index": 10,
+            "token": "warranty",
+            "weight": -0.011711112321448084
+          },
+          {
+            "index": 12,
+            "token": "providing",
+            "weight": -0.00920959195885813
+          },
+          {
+            "index": 16,
+            "token": "offer",
+            "weight": -0.006775187140002036
+          },
+          {
+            "index": 20,
+            "token": "which",
+            "weight": -0.006770257985570751
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "It looks like they did not want to honor their warranty regarding providing replacement or even offer a full refund, which they state on the Screen Protector case.",
+      "fixed_aspect": "screen",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.6683779954910278,
+        "neutral": 0.3011985421180725,
+        "positive": 0.03042343072593212
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 21,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8441280904376154,
+        "intercept": 0.31566304949364493,
+        "surrogate_prediction": 0.5575791994403291,
+        "original_prediction_residual": -0.11079879605069876,
+        "seconds": 41.816855700002634,
+        "features": [
+          {
+            "index": 5,
+            "token": "not",
+            "weight": 0.08677608035293864
+          },
+          {
+            "index": 4,
+            "token": "did",
+            "weight": 0.04099974552235607
+          },
+          {
+            "index": 15,
+            "token": "even",
+            "weight": 0.02249055918661573
+          },
+          {
+            "index": 19,
+            "token": "refund",
+            "weight": 0.02194142136807675
+          },
+          {
+            "index": 14,
+            "token": "or",
+            "weight": 0.019839664249928668
+          },
+          {
+            "index": 2,
+            "token": "like",
+            "weight": 0.019356373733264504
+          },
+          {
+            "index": 10,
+            "token": "warranty",
+            "weight": -0.016662617127842325
+          },
+          {
+            "index": 6,
+            "token": "want",
+            "weight": 0.016004122789320882
+          },
+          {
+            "index": 7,
+            "token": "to",
+            "weight": 0.015382252881679777
+          },
+          {
+            "index": 27,
+            "token": "case",
+            "weight": 0.013232632043154847
+          },
+          {
+            "index": 11,
+            "token": "regarding",
+            "weight": 0.012470044320443175
+          },
+          {
+            "index": 12,
+            "token": "providing",
+            "weight": -0.009914129373252622
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "It looks like they did not want to honor their warranty regarding providing replacement or even offer a full refund, which they state on the Screen Protector case.",
+      "fixed_aspect": "screen",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.6683779954910278,
+        "neutral": 0.3011985421180725,
+        "positive": 0.03042343072593212
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 42,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8465965893283636,
+        "intercept": 0.3101092793176373,
+        "surrogate_prediction": 0.5581208733226188,
+        "original_prediction_residual": -0.110257122168409,
+        "seconds": 39.23012779999408,
+        "features": [
+          {
+            "index": 5,
+            "token": "not",
+            "weight": 0.09369855948886945
+          },
+          {
+            "index": 4,
+            "token": "did",
+            "weight": 0.040212181137573313
+          },
+          {
+            "index": 15,
+            "token": "even",
+            "weight": 0.03227225755431195
+          },
+          {
+            "index": 2,
+            "token": "like",
+            "weight": 0.022315823707381763
+          },
+          {
+            "index": 14,
+            "token": "or",
+            "weight": 0.020397628381662095
+          },
+          {
+            "index": 6,
+            "token": "want",
+            "weight": 0.017611643423898395
+          },
+          {
+            "index": 19,
+            "token": "refund",
+            "weight": 0.01753461221692612
+          },
+          {
+            "index": 11,
+            "token": "regarding",
+            "weight": 0.015732722134992865
+          },
+          {
+            "index": 7,
+            "token": "to",
+            "weight": 0.014314439634309447
+          },
+          {
+            "index": 16,
+            "token": "offer",
+            "weight": -0.01185074360661963
+          },
+          {
+            "index": 20,
+            "token": "which",
+            "weight": -0.0075682001984625595
+          },
+          {
+            "index": 10,
+            "token": "warranty",
+            "weight": -0.006659329869861726
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "It looks like they did not want to honor their warranty regarding providing replacement or even offer a full refund, which they state on the Screen Protector case.",
+      "fixed_aspect": "screen",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.6683779954910278,
+        "neutral": 0.3011985421180725,
+        "positive": 0.03042343072593212
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 84,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8502955745215358,
+        "intercept": 0.31663172332724243,
+        "surrogate_prediction": 0.5549176025603283,
+        "original_prediction_residual": -0.11346039293069954,
+        "seconds": 37.626599000010174,
+        "features": [
+          {
+            "index": 5,
+            "token": "not",
+            "weight": 0.09227231688031681
+          },
+          {
+            "index": 4,
+            "token": "did",
+            "weight": 0.043058331556439816
+          },
+          {
+            "index": 15,
+            "token": "even",
+            "weight": 0.027678703848384233
+          },
+          {
+            "index": 6,
+            "token": "want",
+            "weight": 0.021079572170368818
+          },
+          {
+            "index": 14,
+            "token": "or",
+            "weight": 0.01917621926058108
+          },
+          {
+            "index": 19,
+            "token": "refund",
+            "weight": 0.0186372704455584
+          },
+          {
+            "index": 27,
+            "token": "case",
+            "weight": 0.017642424289325453
+          },
+          {
+            "index": 2,
+            "token": "like",
+            "weight": 0.016640153685151537
+          },
+          {
+            "index": 16,
+            "token": "offer",
+            "weight": -0.01613694087214454
+          },
+          {
+            "index": 11,
+            "token": "regarding",
+            "weight": 0.014602274260076835
+          },
+          {
+            "index": 18,
+            "token": "full",
+            "weight": -0.00856791451897156
+          },
+          {
+            "index": 10,
+            "token": "warranty",
+            "weight": -0.007796531772001024
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "It looks like they did not want to honor their warranty regarding providing replacement or even offer a full refund, which they state on the Screen Protector case.",
+      "fixed_aspect": "screen",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "negative",
+      "probabilities": {
+        "negative": 0.6683779954910278,
+        "neutral": 0.3011985421180725,
+        "positive": 0.03042343072593212
+      },
+      "explained_class": "negative",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 123,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.8501353161228711,
+        "intercept": 0.31511798720553685,
+        "surrogate_prediction": 0.5550461321467617,
+        "original_prediction_residual": -0.11333186334426615,
+        "seconds": 44.22185419999005,
+        "features": [
+          {
+            "index": 5,
+            "token": "not",
+            "weight": 0.08839062591548949
+          },
+          {
+            "index": 4,
+            "token": "did",
+            "weight": 0.04210685189988023
+          },
+          {
+            "index": 15,
+            "token": "even",
+            "weight": 0.027092839333154668
+          },
+          {
+            "index": 19,
+            "token": "refund",
+            "weight": 0.018626921709648775
+          },
+          {
+            "index": 6,
+            "token": "want",
+            "weight": 0.016988902318074112
+          },
+          {
+            "index": 14,
+            "token": "or",
+            "weight": 0.016385632499232278
+          },
+          {
+            "index": 2,
+            "token": "like",
+            "weight": 0.014532984026612444
+          },
+          {
+            "index": 11,
+            "token": "regarding",
+            "weight": 0.013846713424269241
+          },
+          {
+            "index": 7,
+            "token": "to",
+            "weight": 0.012960218033154558
+          },
+          {
+            "index": 22,
+            "token": "state",
+            "weight": 0.011884421687205849
+          },
+          {
+            "index": 16,
+            "token": "offer",
+            "weight": -0.01179192833677379
+          },
+          {
+            "index": 10,
+            "token": "warranty",
+            "weight": -0.011096037568723094
+          }
+        ]
+      }
+    }
+  ],
+  "shap": {
+    "task": "absa",
+    "text": "It looks like they did not want to honor their warranty regarding providing replacement or even offer a full refund, which they state on the Screen Protector case.",
+    "fixed_aspect": "screen",
+    "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+    "device": "cpu",
+    "class_order": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "predicted_class": "negative",
+    "probabilities": {
+      "negative": 0.6683779954910278,
+      "neutral": 0.3011985421180725,
+      "positive": 0.03042343072593212
+    },
+    "explained_class": "negative",
+    "strict_restore": {
+      "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "tensor_keys_restored": 104,
+      "legacy_keys_renamed": {
+        "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+        "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+      },
+      "strict_restore": true
+    },
+    "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+    "shap": {
+      "method": "Partition SHAP (hierarchical Owen values)",
+      "units": "Class-probability contributions",
+      "mask_token": "[MASK]",
+      "collapse_mask_token": false,
+      "max_evals": 128,
+      "baseline": [
+        0.36095336079597473,
+        0.3219662010669708,
+        0.31708046793937683
+      ],
+      "reconstructed_probability": [
+        0.6683779954910278,
+        0.3011985421180725,
+        0.03042343072593212
+      ],
+      "additivity_residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seconds": 17.82733640000515,
+      "features": [
+        {
+          "index": 0,
+          "token": "",
+          "weight": 0.0020583332516252995,
+          "all_class_weights": [
+            0.0020583332516252995,
+            -0.0017104418948292732,
+            -0.0003478961589280516
+          ]
+        },
+        {
+          "index": 1,
+          "token": "It ",
+          "weight": 0.0020583332516252995,
+          "all_class_weights": [
+            0.0020583332516252995,
+            -0.0017104418948292732,
+            -0.0003478961589280516
+          ]
+        },
+        {
+          "index": 2,
+          "token": "looks ",
+          "weight": 0.004177239257842302,
+          "all_class_weights": [
+            0.004177239257842302,
+            -0.0033968277275562286,
+            -0.00078041703091003
+          ]
+        },
+        {
+          "index": 3,
+          "token": "like ",
+          "weight": 0.004177239257842302,
+          "all_class_weights": [
+            0.004177239257842302,
+            -0.0033968277275562286,
+            -0.00078041703091003
+          ]
+        },
+        {
+          "index": 4,
+          "token": "they ",
+          "weight": 0.022603768855333328,
+          "all_class_weights": [
+            0.022603768855333328,
+            -0.006807323079556227,
+            -0.015796447318280116
+          ]
+        },
+        {
+          "index": 5,
+          "token": "did ",
+          "weight": 0.022603768855333328,
+          "all_class_weights": [
+            0.022603768855333328,
+            -0.006807323079556227,
+            -0.015796447318280116
+          ]
+        },
+        {
+          "index": 6,
+          "token": "not ",
+          "weight": 0.055422468576580286,
+          "all_class_weights": [
+            0.055422468576580286,
+            -0.02605874091386795,
+            -0.02936373234842904
+          ]
+        },
+        {
+          "index": 7,
+          "token": "want ",
+          "weight": 0.0516444849781692,
+          "all_class_weights": [
+            0.0516444849781692,
+            -0.02271564956754446,
+            -0.028928840794833377
+          ]
+        },
+        {
+          "index": 8,
+          "token": "to ",
+          "weight": 0.0023605650083886255,
+          "all_class_weights": [
+            0.0023605650083886255,
+            0.0022747905717955697,
+            -0.004635354688960231
+          ]
+        },
+        {
+          "index": 9,
+          "token": "honor ",
+          "weight": 0.0023605650083886255,
+          "all_class_weights": [
+            0.0023605650083886255,
+            0.0022747905717955697,
+            -0.004635354688960231
+          ]
+        },
+        {
+          "index": 10,
+          "token": "their ",
+          "weight": 0.0023605650083886255,
+          "all_class_weights": [
+            0.0023605650083886255,
+            0.0022747905717955697,
+            -0.004635354688960231
+          ]
+        },
+        {
+          "index": 11,
+          "token": "warrant",
+          "weight": 0.0013187316970692741,
+          "all_class_weights": [
+            0.0013187316970692741,
+            0.0034023189089364475,
+            -0.004721050578195394
+          ]
+        },
+        {
+          "index": 12,
+          "token": "y ",
+          "weight": 0.0013187316970692741,
+          "all_class_weights": [
+            0.0013187316970692741,
+            0.0034023189089364475,
+            -0.004721050578195394
+          ]
+        },
+        {
+          "index": 13,
+          "token": "regarding ",
+          "weight": 0.005512940645631817,
+          "all_class_weights": [
+            0.005512940645631817,
+            0.00323148640907473,
+            -0.008744432054097868
+          ]
+        },
+        {
+          "index": 14,
+          "token": "providing ",
+          "weight": 0.005512940645631817,
+          "all_class_weights": [
+            0.005512940645631817,
+            0.00323148640907473,
+            -0.008744432054097868
+          ]
+        },
+        {
+          "index": 15,
+          "token": "replacement ",
+          "weight": 0.005512940645631817,
+          "all_class_weights": [
+            0.005512940645631817,
+            0.00323148640907473,
+            -0.008744432054097868
+          ]
+        },
+        {
+          "index": 16,
+          "token": "or ",
+          "weight": 0.0072491283321546186,
+          "all_class_weights": [
+            0.0072491283321546186,
+            0.002025596900946564,
+            -0.009274731823501902
+          ]
+        },
+        {
+          "index": 17,
+          "token": "even ",
+          "weight": 0.0022349869832396507,
+          "all_class_weights": [
+            0.0022349869832396507,
+            -0.0010799616575241089,
+            -0.001155022589955479
+          ]
+        },
+        {
+          "index": 18,
+          "token": "offer ",
+          "weight": -0.00034281332045793533,
+          "all_class_weights": [
+            -0.00034281332045793533,
+            0.0011908076703548431,
+            -0.0008479892858304083
+          ]
+        },
+        {
+          "index": 19,
+          "token": "a ",
+          "weight": -0.0013933544978499413,
+          "all_class_weights": [
+            -0.0013933544978499413,
+            0.0047493744641542435,
+            -0.0033560123411007226
+          ]
+        },
+        {
+          "index": 20,
+          "token": "full ",
+          "weight": -0.0013933544978499413,
+          "all_class_weights": [
+            -0.0013933544978499413,
+            0.0047493744641542435,
+            -0.0033560123411007226
+          ]
+        },
+        {
+          "index": 21,
+          "token": "ref",
+          "weight": 0.010312906155983606,
+          "all_class_weights": [
+            0.010312906155983606,
+            0.002526562350491682,
+            -0.012839476364509512
+          ]
+        },
+        {
+          "index": 22,
+          "token": "und",
+          "weight": 0.009891322503487269,
+          "all_class_weights": [
+            0.009891322503487269,
+            0.002663246976832548,
+            -0.01255457920099919
+          ]
+        },
+        {
+          "index": 23,
+          "token": ", ",
+          "weight": 0.007373287032047907,
+          "all_class_weights": [
+            0.007373287032047907,
+            -0.0010116354872783027,
+            -0.006361642580789824
+          ]
+        },
+        {
+          "index": 24,
+          "token": "which ",
+          "weight": 0.006177065894007683,
+          "all_class_weights": [
+            0.006177065894007683,
+            0.00240879412740469,
+            -0.008585861069150269
+          ]
+        },
+        {
+          "index": 25,
+          "token": "they ",
+          "weight": 0.006177065894007683,
+          "all_class_weights": [
+            0.006177065894007683,
+            0.00240879412740469,
+            -0.008585861069150269
+          ]
+        },
+        {
+          "index": 26,
+          "token": "state ",
+          "weight": 0.010009540244936943,
+          "all_class_weights": [
+            0.010009540244936943,
+            -0.0020570242777466774,
+            -0.007952511426992714
+          ]
+        },
+        {
+          "index": 27,
+          "token": "on ",
+          "weight": 0.010009540244936943,
+          "all_class_weights": [
+            0.010009540244936943,
+            -0.0020570242777466774,
+            -0.007952511426992714
+          ]
+        },
+        {
+          "index": 28,
+          "token": "the ",
+          "weight": 0.009032463654875755,
+          "all_class_weights": [
+            0.009032463654875755,
+            0.003276440408080816,
+            -0.012308892409782857
+          ]
+        },
+        {
+          "index": 29,
+          "token": "Screen ",
+          "weight": 0.009032463654875755,
+          "all_class_weights": [
+            0.009032463654875755,
+            0.003276440408080816,
+            -0.012308892409782857
+          ]
+        },
+        {
+          "index": 30,
+          "token": "Protector ",
+          "weight": 0.009050721302628517,
+          "all_class_weights": [
+            0.009050721302628517,
+            0.004118372779339552,
+            -0.013169088016729802
+          ]
+        },
+        {
+          "index": 31,
+          "token": "case",
+          "weight": 0.009050721302628517,
+          "all_class_weights": [
+            0.009050721302628517,
+            0.004118372779339552,
+            -0.013169088016729802
+          ]
+        },
+        {
+          "index": 32,
+          "token": ".",
+          "weight": 0.01394934207201004,
+          "all_class_weights": [
+            0.01394934207201004,
+            -0.002794046327471733,
+            -0.011155309295281768
+          ]
+        },
+        {
+          "index": 33,
+          "token": "",
+          "weight": -1.4901161193847656e-08,
+          "all_class_weights": [
+            -1.4901161193847656e-08,
+            -3.725290298461914e-08,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "stability": {
+    "pairwise": [
+      {
+        "seeds": [
+          7,
+          21
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          42
+        ],
+        "top5_jaccard": 0.42857142857142855,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          84
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          42
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          84
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          123
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          84
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          123
+        ],
+        "top5_jaccard": 0.42857142857142855,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          84,
+          123
+        ],
+        "top5_jaccard": 0.6666666666666666,
+        "sign_agreement": 1.0
+      }
+    ],
+    "mean_top5_jaccard": 0.6523809523809524,
+    "min_local_r_squared": 0.8441280904376154,
+    "max_local_r_squared": 0.8502955745215358,
+    "max_absolute_surrogate_residual": 0.11899100604598478
+  }
+}

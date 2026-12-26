@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "source": "data/processed/reviews_test.csv",
+  "source_sha256": "68b5cdd62dcac6de0a3742ae62243b6ccba0a6d3a18d14159b4dc6d5426ff5d5",
+  "eligible_unique_pairs_per_aspect": {
+    "battery": 2373,
+    "charging": 10846,
+    "cable": 3644,
+    "screen": 15070,
+    "case": 24809,
+    "price": 8416,
+    "quality": 7884,
+    "fit": 8208,
+    "color": 5098,
+    "sound": 1843,
+    "shipping": 3057,
+    "magnet": 1816
+  },
+  "selected_per_aspect": {
+    "battery": 17,
+    "charging": 17,
+    "cable": 17,
+    "screen": 17,
+    "case": 17,
+    "price": 17,
+    "quality": 17,
+    "fit": 17,
+    "color": 16,
+    "sound": 16,
+    "shipping": 16,
+    "magnet": 16
+  },
+  "design": "Aspect-stratified pilot; 5–55 whitespace words; duplicate sentence/aspect pairs removed. Not prevalence-weighted or representative of all reviews.",
+  "gold_labels_available": false,
+  "model_predictions_hidden_from_annotator": true
+}

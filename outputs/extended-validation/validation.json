@@ -1,0 +1,12 @@
+{
+  "checks_passed": true,
+  "annotation_items": 200,
+  "diagnostic_probes": 14,
+  "lime_runs": 40,
+  "shap_runs": 8,
+  "max_shap_reconstruction_error": 0.0,
+  "human_labels_available": false,
+  "amazon_accuracy_measured": false,
+  "annotation_inputs_over_token_limit": 0,
+  "weights_sha256": "f411e9a00e96ad2335a70f2c8f0f15bb656d9d97f31e2b5d426e41de2ec6d9d8"
+}

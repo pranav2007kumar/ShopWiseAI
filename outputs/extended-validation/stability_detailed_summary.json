@@ -1,0 +1,712 @@
+{
+  "examples": [
+    {
+      "aspect": "case",
+      "text": "The case fits perfectly, but the charger does not work.",
+      "mean_coefficient_cosine": 0.9912587546916104,
+      "word_variation": [
+        {
+          "index": 0,
+          "token": "The",
+          "mean_weight": 0.0067483499390194384,
+          "weight_std": 0.0013269923604408412,
+          "selection_count": 5
+        },
+        {
+          "index": 1,
+          "token": "case",
+          "mean_weight": 0.0243473722453686,
+          "weight_std": 0.004345533728021356,
+          "selection_count": 5
+        },
+        {
+          "index": 2,
+          "token": "fits",
+          "mean_weight": -0.03066207547638394,
+          "weight_std": 0.006158369173335339,
+          "selection_count": 5
+        },
+        {
+          "index": 3,
+          "token": "perfectly",
+          "mean_weight": -0.042255501568661084,
+          "weight_std": 0.00261123852566117,
+          "selection_count": 5
+        },
+        {
+          "index": 4,
+          "token": "but",
+          "mean_weight": -0.009862409523991816,
+          "weight_std": 0.0072799874791703795,
+          "selection_count": 5
+        },
+        {
+          "index": 5,
+          "token": "the",
+          "mean_weight": 0.019491197249460784,
+          "weight_std": 0.0031431937148681016,
+          "selection_count": 5
+        },
+        {
+          "index": 6,
+          "token": "charger",
+          "mean_weight": 0.03267752147867028,
+          "weight_std": 0.0032499848181509515,
+          "selection_count": 5
+        },
+        {
+          "index": 7,
+          "token": "does",
+          "mean_weight": 0.042587537629355784,
+          "weight_std": 0.0027159418872426924,
+          "selection_count": 5
+        },
+        {
+          "index": 8,
+          "token": "not",
+          "mean_weight": 0.12133292721523174,
+          "weight_std": 0.00623245595742663,
+          "selection_count": 5
+        },
+        {
+          "index": 9,
+          "token": "work",
+          "mean_weight": 0.06508184162766605,
+          "weight_std": 0.0033065010432118958,
+          "selection_count": 5
+        }
+      ]
+    },
+    {
+      "aspect": "charging",
+      "text": "The case fits perfectly, but the charger does not work.",
+      "mean_coefficient_cosine": 0.9915202257082996,
+      "word_variation": [
+        {
+          "index": 0,
+          "token": "The",
+          "mean_weight": 0.008269175267660625,
+          "weight_std": 0.0010996954975836994,
+          "selection_count": 5
+        },
+        {
+          "index": 1,
+          "token": "case",
+          "mean_weight": 0.025749364205403844,
+          "weight_std": 0.004488855449045803,
+          "selection_count": 5
+        },
+        {
+          "index": 2,
+          "token": "fits",
+          "mean_weight": -0.033245895302369564,
+          "weight_std": 0.0062051019641844694,
+          "selection_count": 5
+        },
+        {
+          "index": 3,
+          "token": "perfectly",
+          "mean_weight": -0.03833870627042766,
+          "weight_std": 0.002872357682148321,
+          "selection_count": 5
+        },
+        {
+          "index": 4,
+          "token": "but",
+          "mean_weight": -0.004722486529765278,
+          "weight_std": 0.0068436043456208025,
+          "selection_count": 5
+        },
+        {
+          "index": 5,
+          "token": "the",
+          "mean_weight": 0.021532734499929013,
+          "weight_std": 0.002854629546226035,
+          "selection_count": 5
+        },
+        {
+          "index": 6,
+          "token": "charger",
+          "mean_weight": 0.021803347114940537,
+          "weight_std": 0.002670296498211121,
+          "selection_count": 5
+        },
+        {
+          "index": 7,
+          "token": "does",
+          "mean_weight": 0.041092132459781966,
+          "weight_std": 0.0030085096505606365,
+          "selection_count": 5
+        },
+        {
+          "index": 8,
+          "token": "not",
+          "mean_weight": 0.12532085513969143,
+          "weight_std": 0.006592943013279367,
+          "selection_count": 5
+        },
+        {
+          "index": 9,
+          "token": "work",
+          "mean_weight": 0.06754320898742441,
+          "weight_std": 0.003896380648934126,
+          "selection_count": 5
+        }
+      ]
+    },
+    {
+      "aspect": "battery",
+      "text": "That may be where the other pack of batteries are.",
+      "mean_coefficient_cosine": 0.9938033728638138,
+      "word_variation": [
+        {
+          "index": 0,
+          "token": "That",
+          "mean_weight": 0.003875488160119569,
+          "weight_std": 0.0012947484784340826,
+          "selection_count": 5
+        },
+        {
+          "index": 1,
+          "token": "may",
+          "mean_weight": -0.028913646982977534,
+          "weight_std": 0.001822172998280664,
+          "selection_count": 5
+        },
+        {
+          "index": 2,
+          "token": "be",
+          "mean_weight": 0.013394696153654607,
+          "weight_std": 0.0004801606687603287,
+          "selection_count": 5
+        },
+        {
+          "index": 3,
+          "token": "where",
+          "mean_weight": -0.004111850511307433,
+          "weight_std": 0.0013717110545222338,
+          "selection_count": 5
+        },
+        {
+          "index": 4,
+          "token": "the",
+          "mean_weight": 0.009120560609692706,
+          "weight_std": 0.001452191022553847,
+          "selection_count": 5
+        },
+        {
+          "index": 5,
+          "token": "other",
+          "mean_weight": 0.013492106599290954,
+          "weight_std": 0.0016741276685553444,
+          "selection_count": 5
+        },
+        {
+          "index": 6,
+          "token": "pack",
+          "mean_weight": 0.04263511797685373,
+          "weight_std": 0.0016952770480288353,
+          "selection_count": 5
+        },
+        {
+          "index": 7,
+          "token": "of",
+          "mean_weight": 0.006592091405960733,
+          "weight_std": 0.001932854491971322,
+          "selection_count": 5
+        },
+        {
+          "index": 8,
+          "token": "batteries",
+          "mean_weight": 0.019567521797810957,
+          "weight_std": 0.0012106217258297572,
+          "selection_count": 5
+        },
+        {
+          "index": 9,
+          "token": "are",
+          "mean_weight": -0.0012545700315437142,
+          "weight_std": 0.0007575571946465247,
+          "selection_count": 5
+        }
+      ]
+    },
+    {
+      "aspect": "screen",
+      "text": "It looks like they did not want to honor their warranty regarding providing replacement or even offer a full refund, which they state on the Screen Protector case.",
+      "mean_coefficient_cosine": 0.9690623008554629,
+      "word_variation": [
+        {
+          "index": 2,
+          "token": "like",
+          "mean_weight": 0.017952688310701397,
+          "weight_std": 0.002664386140064769,
+          "selection_count": 5
+        },
+        {
+          "index": 4,
+          "token": "did",
+          "mean_weight": 0.042852722271888286,
+          "weight_std": 0.002696052997920815,
+          "selection_count": 5
+        },
+        {
+          "index": 5,
+          "token": "not",
+          "mean_weight": 0.09030146976945361,
+          "weight_std": 0.00251033129575404,
+          "selection_count": 5
+        },
+        {
+          "index": 6,
+          "token": "want",
+          "mean_weight": 0.01806175906077248,
+          "weight_std": 0.001732710448309676,
+          "selection_count": 5
+        },
+        {
+          "index": 7,
+          "token": "to",
+          "mean_weight": 0.008531382109828756,
+          "weight_std": 0.007008020172739356,
+          "selection_count": 3
+        },
+        {
+          "index": 10,
+          "token": "warranty",
+          "mean_weight": -0.01078512573197525,
+          "weight_std": 0.0035057925721877054,
+          "selection_count": 5
+        },
+        {
+          "index": 11,
+          "token": "regarding",
+          "mean_weight": 0.011330350827956423,
+          "weight_std": 0.005763578539903625,
+          "selection_count": 4
+        },
+        {
+          "index": 12,
+          "token": "providing",
+          "mean_weight": -0.0038247442664221505,
+          "weight_std": 0.004689631153099553,
+          "selection_count": 2
+        },
+        {
+          "index": 13,
+          "token": "replacement",
+          "mean_weight": 0.002588153305773437,
+          "weight_std": 0.005176306611546874,
+          "selection_count": 1
+        },
+        {
+          "index": 14,
+          "token": "or",
+          "mean_weight": 0.018116640843650132,
+          "weight_std": 0.0021631877565657298,
+          "selection_count": 5
+        },
+        {
+          "index": 15,
+          "token": "even",
+          "mean_weight": 0.027752980255159827,
+          "weight_std": 0.003185637538378502,
+          "selection_count": 5
+        },
+        {
+          "index": 16,
+          "token": "offer",
+          "mean_weight": -0.009310959991107998,
+          "weight_std": 0.005519489825020304,
+          "selection_count": 4
+        },
+        {
+          "index": 18,
+          "token": "full",
+          "mean_weight": -0.001713582903794312,
+          "weight_std": 0.003427165807588624,
+          "selection_count": 1
+        },
+        {
+          "index": 19,
+          "token": "refund",
+          "mean_weight": 0.0207223094513719,
+          "weight_std": 0.0034116281845125267,
+          "selection_count": 5
+        },
+        {
+          "index": 20,
+          "token": "which",
+          "mean_weight": -0.002867691636806662,
+          "weight_std": 0.0035212432695324782,
+          "selection_count": 2
+        },
+        {
+          "index": 22,
+          "token": "state",
+          "mean_weight": 0.0023768843374411697,
+          "weight_std": 0.0047537686748823395,
+          "selection_count": 1
+        },
+        {
+          "index": 27,
+          "token": "case",
+          "mean_weight": 0.00617501126649606,
+          "weight_std": 0.00769030382868379,
+          "selection_count": 2
+        }
+      ]
+    },
+    {
+      "aspect": "price",
+      "text": "Crazy price for a piece of crap",
+      "mean_coefficient_cosine": 0.9985369882849968,
+      "word_variation": [
+        {
+          "index": 0,
+          "token": "Crazy",
+          "mean_weight": 0.014470302250858397,
+          "weight_std": 0.0008432628883199168,
+          "selection_count": 5
+        },
+        {
+          "index": 1,
+          "token": "price",
+          "mean_weight": -0.010278239128776312,
+          "weight_std": 0.0009819539125240715,
+          "selection_count": 5
+        },
+        {
+          "index": 2,
+          "token": "for",
+          "mean_weight": -0.021756786779562373,
+          "weight_std": 0.000631800266025793,
+          "selection_count": 5
+        },
+        {
+          "index": 3,
+          "token": "a",
+          "mean_weight": -0.00787831721597839,
+          "weight_std": 0.0006332056394163417,
+          "selection_count": 5
+        },
+        {
+          "index": 4,
+          "token": "piece",
+          "mean_weight": -5.77198239559307e-05,
+          "weight_std": 0.000720802119535765,
+          "selection_count": 5
+        },
+        {
+          "index": 5,
+          "token": "of",
+          "mean_weight": -0.0008673956201377442,
+          "weight_std": 0.0005645747488998689,
+          "selection_count": 5
+        },
+        {
+          "index": 6,
+          "token": "crap",
+          "mean_weight": 0.035871691440116184,
+          "weight_std": 0.0008744441381290707,
+          "selection_count": 5
+        }
+      ]
+    },
+    {
+      "aspect": "fit",
+      "text": "That was probably the main concern I had before buying the product since many reviews said that the phone with a case on it didn't fit in the armband.",
+      "mean_coefficient_cosine": 0.9062398120447598,
+      "word_variation": [
+        {
+          "index": 2,
+          "token": "probably",
+          "mean_weight": 0.0032993404878207664,
+          "weight_std": 0.006598680975641533,
+          "selection_count": 1
+        },
+        {
+          "index": 3,
+          "token": "the",
+          "mean_weight": -0.004757715437591151,
+          "weight_std": 0.003914124268578011,
+          "selection_count": 3
+        },
+        {
+          "index": 5,
+          "token": "concern",
+          "mean_weight": 0.04880830926267581,
+          "weight_std": 0.003586160980307998,
+          "selection_count": 5
+        },
+        {
+          "index": 6,
+          "token": "I",
+          "mean_weight": -0.007481883056355772,
+          "weight_std": 0.006965873117534353,
+          "selection_count": 3
+        },
+        {
+          "index": 9,
+          "token": "buying",
+          "mean_weight": -0.0035125267848348535,
+          "weight_std": 0.004583781239828359,
+          "selection_count": 2
+        },
+        {
+          "index": 11,
+          "token": "product",
+          "mean_weight": 0.02969560896289368,
+          "weight_std": 0.0021351497688126895,
+          "selection_count": 5
+        },
+        {
+          "index": 13,
+          "token": "many",
+          "mean_weight": 0.010444067403178737,
+          "weight_std": 0.00891849535584543,
+          "selection_count": 3
+        },
+        {
+          "index": 15,
+          "token": "said",
+          "mean_weight": 0.010747050295273331,
+          "weight_std": 0.008907332664867743,
+          "selection_count": 3
+        },
+        {
+          "index": 16,
+          "token": "that",
+          "mean_weight": 0.012417772899791022,
+          "weight_std": 0.010438071506233626,
+          "selection_count": 3
+        },
+        {
+          "index": 18,
+          "token": "phone",
+          "mean_weight": 0.029667893467695848,
+          "weight_std": 0.003465830133520167,
+          "selection_count": 5
+        },
+        {
+          "index": 21,
+          "token": "case",
+          "mean_weight": 0.016247232280527178,
+          "weight_std": 0.008682463400878568,
+          "selection_count": 4
+        },
+        {
+          "index": 22,
+          "token": "on",
+          "mean_weight": 0.01185354563600152,
+          "weight_std": 0.009761552591563959,
+          "selection_count": 3
+        },
+        {
+          "index": 23,
+          "token": "it",
+          "mean_weight": 0.011272140360416566,
+          "weight_std": 0.009362226176269015,
+          "selection_count": 3
+        },
+        {
+          "index": 24,
+          "token": "didn",
+          "mean_weight": 0.035782453142017126,
+          "weight_std": 0.005024525459143417,
+          "selection_count": 5
+        },
+        {
+          "index": 25,
+          "token": "t",
+          "mean_weight": 0.03607014709861099,
+          "weight_std": 0.003082587753681667,
+          "selection_count": 5
+        },
+        {
+          "index": 26,
+          "token": "fit",
+          "mean_weight": 0.046129269582657846,
+          "weight_std": 0.0021824929983807317,
+          "selection_count": 5
+        },
+        {
+          "index": 29,
+          "token": "armband",
+          "mean_weight": 0.007934525065366975,
+          "weight_std": 0.00971879502767451,
+          "selection_count": 2
+        }
+      ]
+    },
+    {
+      "aspect": "quality",
+      "text": "Excellent sound quality and very comfortable at a reasonable price",
+      "mean_coefficient_cosine": 0.997413168459252,
+      "word_variation": [
+        {
+          "index": 0,
+          "token": "Excellent",
+          "mean_weight": 0.12106819408601364,
+          "weight_std": 0.003223669735119975,
+          "selection_count": 5
+        },
+        {
+          "index": 1,
+          "token": "sound",
+          "mean_weight": 0.031913303118929905,
+          "weight_std": 0.002548489313152496,
+          "selection_count": 5
+        },
+        {
+          "index": 2,
+          "token": "quality",
+          "mean_weight": 0.023707201109263866,
+          "weight_std": 0.0017593966412326226,
+          "selection_count": 5
+        },
+        {
+          "index": 3,
+          "token": "and",
+          "mean_weight": 0.11433072730937788,
+          "weight_std": 0.002806435625921538,
+          "selection_count": 5
+        },
+        {
+          "index": 4,
+          "token": "very",
+          "mean_weight": 0.0438790889007812,
+          "weight_std": 0.0024935344499591935,
+          "selection_count": 5
+        },
+        {
+          "index": 5,
+          "token": "comfortable",
+          "mean_weight": 0.13166185194728952,
+          "weight_std": 0.0039047870076912407,
+          "selection_count": 5
+        },
+        {
+          "index": 6,
+          "token": "at",
+          "mean_weight": -0.011719650301268009,
+          "weight_std": 0.002452800706510827,
+          "selection_count": 5
+        },
+        {
+          "index": 7,
+          "token": "a",
+          "mean_weight": 0.009532654954009191,
+          "weight_std": 0.00592269338525923,
+          "selection_count": 5
+        },
+        {
+          "index": 8,
+          "token": "reasonable",
+          "mean_weight": 0.049723726923584545,
+          "weight_std": 0.0015213300246779901,
+          "selection_count": 5
+        },
+        {
+          "index": 9,
+          "token": "price",
+          "mean_weight": 0.029549838736313134,
+          "weight_std": 0.005668942635287546,
+          "selection_count": 5
+        }
+      ]
+    },
+    {
+      "aspect": "shipping",
+      "text": "I love my new case, it reminds me of the outer box.",
+      "mean_coefficient_cosine": 0.9948889786444576,
+      "word_variation": [
+        {
+          "index": 0,
+          "token": "I",
+          "mean_weight": 0.0346414585828488,
+          "weight_std": 0.0029762743284974806,
+          "selection_count": 5
+        },
+        {
+          "index": 1,
+          "token": "love",
+          "mean_weight": 0.20817891903461413,
+          "weight_std": 0.006414179244779969,
+          "selection_count": 5
+        },
+        {
+          "index": 2,
+          "token": "my",
+          "mean_weight": 0.022936145474811962,
+          "weight_std": 0.005940366070741119,
+          "selection_count": 5
+        },
+        {
+          "index": 3,
+          "token": "new",
+          "mean_weight": 0.049401343222323396,
+          "weight_std": 0.006665753373194273,
+          "selection_count": 5
+        },
+        {
+          "index": 4,
+          "token": "case",
+          "mean_weight": -0.005530095805212562,
+          "weight_std": 0.002819811342560399,
+          "selection_count": 5
+        },
+        {
+          "index": 5,
+          "token": "it",
+          "mean_weight": 0.04277820267017527,
+          "weight_std": 0.004163432856074498,
+          "selection_count": 5
+        },
+        {
+          "index": 6,
+          "token": "reminds",
+          "mean_weight": 0.0828572185736994,
+          "weight_std": 0.004645833135475699,
+          "selection_count": 5
+        },
+        {
+          "index": 7,
+          "token": "me",
+          "mean_weight": 0.015095724003941923,
+          "weight_std": 0.0028825615279444825,
+          "selection_count": 5
+        },
+        {
+          "index": 8,
+          "token": "of",
+          "mean_weight": 0.03533751528672918,
+          "weight_std": 0.005481070317154669,
+          "selection_count": 5
+        },
+        {
+          "index": 9,
+          "token": "the",
+          "mean_weight": 0.00858234843649501,
+          "weight_std": 0.003575082992405603,
+          "selection_count": 5
+        },
+        {
+          "index": 10,
+          "token": "outer",
+          "mean_weight": 0.014763891242059585,
+          "weight_std": 0.0006592282213049508,
+          "selection_count": 5
+        },
+        {
+          "index": 11,
+          "token": "box",
+          "mean_weight": 0.019021092664823443,
+          "weight_std": 0.00619200203927995,
+          "selection_count": 5
+        }
+      ]
+    }
+  ],
+  "coefficient_scope": "Signed LIME coefficients aligned by word position. A feature omitted by the sparse explanation is represented by zero. Cosine describes normalized vector similarity, not prediction accuracy."
+}

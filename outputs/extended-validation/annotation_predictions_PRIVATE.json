@@ -1,0 +1,2006 @@
+{
+  "weights_sha256": "f411e9a00e96ad2335a70f2c8f0f15bb656d9d97f31e2b5d426e41de2ec6d9d8",
+  "predictions": [
+    {
+      "id": "A016",
+      "aspect": "battery",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.27563634514808655,
+        "neutral": 0.6662755012512207,
+        "positive": 0.05808814987540245
+      }
+    },
+    {
+      "id": "A022",
+      "aspect": "battery",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7654880285263062,
+        "neutral": 0.10626541078090668,
+        "positive": 0.12824667990207672
+      }
+    },
+    {
+      "id": "A037",
+      "aspect": "battery",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.07824928313493729,
+        "neutral": 0.628797173500061,
+        "positive": 0.29295361042022705
+      }
+    },
+    {
+      "id": "A057",
+      "aspect": "battery",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.13658373057842255,
+        "neutral": 0.7254477143287659,
+        "positive": 0.13796855509281158
+      }
+    },
+    {
+      "id": "A070",
+      "aspect": "battery",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8679199814796448,
+        "neutral": 0.10060831904411316,
+        "positive": 0.031471747905015945
+      }
+    },
+    {
+      "id": "A098",
+      "aspect": "battery",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05597451329231262,
+        "neutral": 0.20537497103214264,
+        "positive": 0.7386505007743835
+      }
+    },
+    {
+      "id": "A101",
+      "aspect": "battery",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.858535885810852,
+        "neutral": 0.10362879186868668,
+        "positive": 0.037835393100976944
+      }
+    },
+    {
+      "id": "A110",
+      "aspect": "battery",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8239494562149048,
+        "neutral": 0.13786491751670837,
+        "positive": 0.038185589015483856
+      }
+    },
+    {
+      "id": "A115",
+      "aspect": "battery",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.16710150241851807,
+        "neutral": 0.7668555378913879,
+        "positive": 0.066042959690094
+      }
+    },
+    {
+      "id": "A116",
+      "aspect": "battery",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.17455248534679413,
+        "neutral": 0.6576547622680664,
+        "positive": 0.16779272258281708
+      }
+    },
+    {
+      "id": "A122",
+      "aspect": "battery",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8473408818244934,
+        "neutral": 0.10761340707540512,
+        "positive": 0.04504572972655296
+      }
+    },
+    {
+      "id": "A140",
+      "aspect": "battery",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.28424176573753357,
+        "neutral": 0.6562075614929199,
+        "positive": 0.059550683945417404
+      }
+    },
+    {
+      "id": "A164",
+      "aspect": "battery",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.09539332985877991,
+        "neutral": 0.6954674124717712,
+        "positive": 0.20913924276828766
+      }
+    },
+    {
+      "id": "A167",
+      "aspect": "battery",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.039035361260175705,
+        "neutral": 0.22973734140396118,
+        "positive": 0.7312272787094116
+      }
+    },
+    {
+      "id": "A170",
+      "aspect": "battery",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04954832047224045,
+        "neutral": 0.4687317907810211,
+        "positive": 0.4817199110984802
+      }
+    },
+    {
+      "id": "A176",
+      "aspect": "battery",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8023524880409241,
+        "neutral": 0.15633626282215118,
+        "positive": 0.04131131246685982
+      }
+    },
+    {
+      "id": "A178",
+      "aspect": "battery",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.07156851887702942,
+        "neutral": 0.8600055575370789,
+        "positive": 0.06842587888240814
+      }
+    },
+    {
+      "id": "A002",
+      "aspect": "charging",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7747743129730225,
+        "neutral": 0.18970511853694916,
+        "positive": 0.035520534962415695
+      }
+    },
+    {
+      "id": "A013",
+      "aspect": "charging",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.09098096191883087,
+        "neutral": 0.7310879826545715,
+        "positive": 0.17793099582195282
+      }
+    },
+    {
+      "id": "A029",
+      "aspect": "charging",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.16801364719867706,
+        "neutral": 0.7667945623397827,
+        "positive": 0.06519179791212082
+      }
+    },
+    {
+      "id": "A039",
+      "aspect": "charging",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.06715007871389389,
+        "neutral": 0.8516160249710083,
+        "positive": 0.0812339335680008
+      }
+    },
+    {
+      "id": "A054",
+      "aspect": "charging",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.5148383378982544,
+        "neutral": 0.43469980359077454,
+        "positive": 0.05046185851097107
+      }
+    },
+    {
+      "id": "A069",
+      "aspect": "charging",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.033719103783369064,
+        "neutral": 0.08921646326780319,
+        "positive": 0.8770644068717957
+      }
+    },
+    {
+      "id": "A073",
+      "aspect": "charging",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.034816592931747437,
+        "neutral": 0.05595901235938072,
+        "positive": 0.9092243909835815
+      }
+    },
+    {
+      "id": "A088",
+      "aspect": "charging",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7571563720703125,
+        "neutral": 0.20974333584308624,
+        "positive": 0.03310040012001991
+      }
+    },
+    {
+      "id": "A107",
+      "aspect": "charging",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.31287866830825806,
+        "neutral": 0.6250398755073547,
+        "positive": 0.06208142638206482
+      }
+    },
+    {
+      "id": "A125",
+      "aspect": "charging",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.044796109199523926,
+        "neutral": 0.22066925466060638,
+        "positive": 0.7345346212387085
+      }
+    },
+    {
+      "id": "A135",
+      "aspect": "charging",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.09908349066972733,
+        "neutral": 0.7960436344146729,
+        "positive": 0.10487297177314758
+      }
+    },
+    {
+      "id": "A139",
+      "aspect": "charging",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.06643831729888916,
+        "neutral": 0.5593518018722534,
+        "positive": 0.37420979142189026
+      }
+    },
+    {
+      "id": "A147",
+      "aspect": "charging",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7329118251800537,
+        "neutral": 0.19594714045524597,
+        "positive": 0.0711410790681839
+      }
+    },
+    {
+      "id": "A155",
+      "aspect": "charging",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.04991639032959938,
+        "neutral": 0.8253204226493835,
+        "positive": 0.12476316094398499
+      }
+    },
+    {
+      "id": "A165",
+      "aspect": "charging",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05105360224843025,
+        "neutral": 0.11633271723985672,
+        "positive": 0.8326137065887451
+      }
+    },
+    {
+      "id": "A169",
+      "aspect": "charging",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7951647639274597,
+        "neutral": 0.18245567381381989,
+        "positive": 0.022379562258720398
+      }
+    },
+    {
+      "id": "A181",
+      "aspect": "charging",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03887917846441269,
+        "neutral": 0.0770479068160057,
+        "positive": 0.8840728998184204
+      }
+    },
+    {
+      "id": "A001",
+      "aspect": "cable",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.2589905858039856,
+        "neutral": 0.6610407829284668,
+        "positive": 0.0799686387181282
+      }
+    },
+    {
+      "id": "A006",
+      "aspect": "cable",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05074003338813782,
+        "neutral": 0.09937594830989838,
+        "positive": 0.8498839735984802
+      }
+    },
+    {
+      "id": "A010",
+      "aspect": "cable",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8296594023704529,
+        "neutral": 0.144079327583313,
+        "positive": 0.026261359453201294
+      }
+    },
+    {
+      "id": "A031",
+      "aspect": "cable",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.5262430310249329,
+        "neutral": 0.43234410881996155,
+        "positive": 0.041412826627492905
+      }
+    },
+    {
+      "id": "A033",
+      "aspect": "cable",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.1060340479016304,
+        "neutral": 0.6410937905311584,
+        "positive": 0.25287213921546936
+      }
+    },
+    {
+      "id": "A038",
+      "aspect": "cable",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.30066555738449097,
+        "neutral": 0.6353697776794434,
+        "positive": 0.06396468728780746
+      }
+    },
+    {
+      "id": "A043",
+      "aspect": "cable",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7054975628852844,
+        "neutral": 0.24473823606967926,
+        "positive": 0.04976419731974602
+      }
+    },
+    {
+      "id": "A056",
+      "aspect": "cable",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04661636799573898,
+        "neutral": 0.1064138188958168,
+        "positive": 0.8469697833061218
+      }
+    },
+    {
+      "id": "A058",
+      "aspect": "cable",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.33145955204963684,
+        "neutral": 0.41641950607299805,
+        "positive": 0.25212088227272034
+      }
+    },
+    {
+      "id": "A080",
+      "aspect": "cable",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8048438429832458,
+        "neutral": 0.10756422579288483,
+        "positive": 0.08759189397096634
+      }
+    },
+    {
+      "id": "A086",
+      "aspect": "cable",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05869266390800476,
+        "neutral": 0.3780917525291443,
+        "positive": 0.5632156133651733
+      }
+    },
+    {
+      "id": "A094",
+      "aspect": "cable",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8431389927864075,
+        "neutral": 0.1171547919511795,
+        "positive": 0.03970625624060631
+      }
+    },
+    {
+      "id": "A128",
+      "aspect": "cable",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04097879305481911,
+        "neutral": 0.09759630262851715,
+        "positive": 0.8614248633384705
+      }
+    },
+    {
+      "id": "A130",
+      "aspect": "cable",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.2515406608581543,
+        "neutral": 0.5878809094429016,
+        "positive": 0.16057837009429932
+      }
+    },
+    {
+      "id": "A133",
+      "aspect": "cable",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8206830620765686,
+        "neutral": 0.12127194553613663,
+        "positive": 0.0580449216067791
+      }
+    },
+    {
+      "id": "A148",
+      "aspect": "cable",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.09039849042892456,
+        "neutral": 0.15038014948368073,
+        "positive": 0.7592213749885559
+      }
+    },
+    {
+      "id": "A200",
+      "aspect": "cable",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03501380980014801,
+        "neutral": 0.05469857156276703,
+        "positive": 0.910287618637085
+      }
+    },
+    {
+      "id": "A014",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.6683779954910278,
+        "neutral": 0.3011986017227173,
+        "positive": 0.030423421412706375
+      }
+    },
+    {
+      "id": "A017",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.49236202239990234,
+        "neutral": 0.4621310830116272,
+        "positive": 0.04550695791840553
+      }
+    },
+    {
+      "id": "A041",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7894670367240906,
+        "neutral": 0.18684226274490356,
+        "positive": 0.023690735921263695
+      }
+    },
+    {
+      "id": "A071",
+      "aspect": "screen",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.12147557735443115,
+        "neutral": 0.8080549240112305,
+        "positive": 0.07046952098608017
+      }
+    },
+    {
+      "id": "A075",
+      "aspect": "screen",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03531595692038536,
+        "neutral": 0.0587906613945961,
+        "positive": 0.9058933854103088
+      }
+    },
+    {
+      "id": "A104",
+      "aspect": "screen",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.05884924530982971,
+        "neutral": 0.7854000329971313,
+        "positive": 0.15575076639652252
+      }
+    },
+    {
+      "id": "A106",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7341301441192627,
+        "neutral": 0.23803845047950745,
+        "positive": 0.027831412851810455
+      }
+    },
+    {
+      "id": "A126",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.789766252040863,
+        "neutral": 0.17940497398376465,
+        "positive": 0.03082880564033985
+      }
+    },
+    {
+      "id": "A151",
+      "aspect": "screen",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.414968878030777,
+        "neutral": 0.47880035638809204,
+        "positive": 0.10623076558113098
+      }
+    },
+    {
+      "id": "A160",
+      "aspect": "screen",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.46138089895248413,
+        "neutral": 0.4986739754676819,
+        "positive": 0.03994515910744667
+      }
+    },
+    {
+      "id": "A171",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7944466471672058,
+        "neutral": 0.1680363118648529,
+        "positive": 0.037517089396715164
+      }
+    },
+    {
+      "id": "A173",
+      "aspect": "screen",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05493498593568802,
+        "neutral": 0.0719754695892334,
+        "positive": 0.8730895519256592
+      }
+    },
+    {
+      "id": "A179",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8032391667366028,
+        "neutral": 0.12427623569965363,
+        "positive": 0.0724845826625824
+      }
+    },
+    {
+      "id": "A180",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8411599397659302,
+        "neutral": 0.12421713769435883,
+        "positive": 0.03462289646267891
+      }
+    },
+    {
+      "id": "A191",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7616291642189026,
+        "neutral": 0.19278723001480103,
+        "positive": 0.045583534985780716
+      }
+    },
+    {
+      "id": "A195",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7801288962364197,
+        "neutral": 0.1951829344034195,
+        "positive": 0.024688204750418663
+      }
+    },
+    {
+      "id": "A199",
+      "aspect": "screen",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8264539837837219,
+        "neutral": 0.13063004612922668,
+        "positive": 0.04291589558124542
+      }
+    },
+    {
+      "id": "A003",
+      "aspect": "case",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.4028341472148895,
+        "neutral": 0.22235320508480072,
+        "positive": 0.37481263279914856
+      }
+    },
+    {
+      "id": "A005",
+      "aspect": "case",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.4546794295310974,
+        "neutral": 0.3845210373401642,
+        "positive": 0.16079959273338318
+      }
+    },
+    {
+      "id": "A020",
+      "aspect": "case",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05910545215010643,
+        "neutral": 0.1532810628414154,
+        "positive": 0.7876134514808655
+      }
+    },
+    {
+      "id": "A027",
+      "aspect": "case",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.6273869872093201,
+        "neutral": 0.1469998061656952,
+        "positive": 0.22561325132846832
+      }
+    },
+    {
+      "id": "A034",
+      "aspect": "case",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8129062652587891,
+        "neutral": 0.11550818383693695,
+        "positive": 0.07158560305833817
+      }
+    },
+    {
+      "id": "A049",
+      "aspect": "case",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.6736201643943787,
+        "neutral": 0.29826635122299194,
+        "positive": 0.028113530948758125
+      }
+    },
+    {
+      "id": "A067",
+      "aspect": "case",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.0987003818154335,
+        "neutral": 0.327838271856308,
+        "positive": 0.5734613537788391
+      }
+    },
+    {
+      "id": "A072",
+      "aspect": "case",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7544257640838623,
+        "neutral": 0.1779288649559021,
+        "positive": 0.06764537841081619
+      }
+    },
+    {
+      "id": "A077",
+      "aspect": "case",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.19533134996891022,
+        "neutral": 0.738085150718689,
+        "positive": 0.06658347696065903
+      }
+    },
+    {
+      "id": "A079",
+      "aspect": "case",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.5203602910041809,
+        "neutral": 0.176834836602211,
+        "positive": 0.3028048574924469
+      }
+    },
+    {
+      "id": "A083",
+      "aspect": "case",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.873460054397583,
+        "neutral": 0.09140805900096893,
+        "positive": 0.03513189032673836
+      }
+    },
+    {
+      "id": "A113",
+      "aspect": "case",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.0436202734708786,
+        "neutral": 0.053660403937101364,
+        "positive": 0.9027193188667297
+      }
+    },
+    {
+      "id": "A114",
+      "aspect": "case",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.09719061851501465,
+        "neutral": 0.42435312271118164,
+        "positive": 0.47845619916915894
+      }
+    },
+    {
+      "id": "A117",
+      "aspect": "case",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.07536998391151428,
+        "neutral": 0.840774655342102,
+        "positive": 0.08385536819696426
+      }
+    },
+    {
+      "id": "A159",
+      "aspect": "case",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04897882789373398,
+        "neutral": 0.07971940189599991,
+        "positive": 0.8713018298149109
+      }
+    },
+    {
+      "id": "A163",
+      "aspect": "case",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7909515500068665,
+        "neutral": 0.15289193391799927,
+        "positive": 0.056156571954488754
+      }
+    },
+    {
+      "id": "A189",
+      "aspect": "case",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.07073219120502472,
+        "neutral": 0.31975457072257996,
+        "positive": 0.6095131635665894
+      }
+    },
+    {
+      "id": "A015",
+      "aspect": "price",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.46244561672210693,
+        "neutral": 0.15914581716060638,
+        "positive": 0.37840861082077026
+      }
+    },
+    {
+      "id": "A023",
+      "aspect": "price",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.6738590598106384,
+        "neutral": 0.1688261479139328,
+        "positive": 0.15731477737426758
+      }
+    },
+    {
+      "id": "A025",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.040685877203941345,
+        "neutral": 0.06405739486217499,
+        "positive": 0.8952566981315613
+      }
+    },
+    {
+      "id": "A036",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.24324537813663483,
+        "neutral": 0.36432400345802307,
+        "positive": 0.3924306333065033
+      }
+    },
+    {
+      "id": "A040",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.0355398952960968,
+        "neutral": 0.04877711087465286,
+        "positive": 0.9156830310821533
+      }
+    },
+    {
+      "id": "A045",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04667085409164429,
+        "neutral": 0.1535455286502838,
+        "positive": 0.7997835874557495
+      }
+    },
+    {
+      "id": "A051",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05303104966878891,
+        "neutral": 0.0568944588303566,
+        "positive": 0.8900745511054993
+      }
+    },
+    {
+      "id": "A052",
+      "aspect": "price",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.45653003454208374,
+        "neutral": 0.33657214045524597,
+        "positive": 0.20689785480499268
+      }
+    },
+    {
+      "id": "A059",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03769400715827942,
+        "neutral": 0.0457020103931427,
+        "positive": 0.9166040420532227
+      }
+    },
+    {
+      "id": "A061",
+      "aspect": "price",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.49848687648773193,
+        "neutral": 0.3786819577217102,
+        "positive": 0.12283118814229965
+      }
+    },
+    {
+      "id": "A065",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.050036486238241196,
+        "neutral": 0.08553293347358704,
+        "positive": 0.8644305467605591
+      }
+    },
+    {
+      "id": "A084",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.1121802031993866,
+        "neutral": 0.21733242273330688,
+        "positive": 0.6704873442649841
+      }
+    },
+    {
+      "id": "A092",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.036148615181446075,
+        "neutral": 0.0496152900159359,
+        "positive": 0.9142360687255859
+      }
+    },
+    {
+      "id": "A109",
+      "aspect": "price",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.46667391061782837,
+        "neutral": 0.22012479603290558,
+        "positive": 0.31320130825042725
+      }
+    },
+    {
+      "id": "A144",
+      "aspect": "price",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.2611149251461029,
+        "neutral": 0.5822795629501343,
+        "positive": 0.1566055715084076
+      }
+    },
+    {
+      "id": "A177",
+      "aspect": "price",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.16518358886241913,
+        "neutral": 0.20161256194114685,
+        "positive": 0.63320392370224
+      }
+    },
+    {
+      "id": "A185",
+      "aspect": "price",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.693712592124939,
+        "neutral": 0.23176468908786774,
+        "positive": 0.07452268898487091
+      }
+    },
+    {
+      "id": "A019",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03850642591714859,
+        "neutral": 0.05248556658625603,
+        "positive": 0.9090080261230469
+      }
+    },
+    {
+      "id": "A028",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04362399876117706,
+        "neutral": 0.048891764134168625,
+        "positive": 0.907484233379364
+      }
+    },
+    {
+      "id": "A081",
+      "aspect": "quality",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.06022775545716286,
+        "neutral": 0.48858001828193665,
+        "positive": 0.4511922597885132
+      }
+    },
+    {
+      "id": "A100",
+      "aspect": "quality",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.10152173042297363,
+        "neutral": 0.6790357232093811,
+        "positive": 0.2194424867630005
+      }
+    },
+    {
+      "id": "A112",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.22441358864307404,
+        "neutral": 0.1768675595521927,
+        "positive": 0.5987188816070557
+      }
+    },
+    {
+      "id": "A118",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03234576806426048,
+        "neutral": 0.053038302809000015,
+        "positive": 0.9146158695220947
+      }
+    },
+    {
+      "id": "A123",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05644381046295166,
+        "neutral": 0.18550725281238556,
+        "positive": 0.7580488920211792
+      }
+    },
+    {
+      "id": "A124",
+      "aspect": "quality",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7024784684181213,
+        "neutral": 0.24284037947654724,
+        "positive": 0.05468118190765381
+      }
+    },
+    {
+      "id": "A131",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.041409581899642944,
+        "neutral": 0.0714256688952446,
+        "positive": 0.8871647715568542
+      }
+    },
+    {
+      "id": "A137",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.036794666200876236,
+        "neutral": 0.04936099797487259,
+        "positive": 0.9138444066047668
+      }
+    },
+    {
+      "id": "A142",
+      "aspect": "quality",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7528989315032959,
+        "neutral": 0.16652081906795502,
+        "positive": 0.08058031648397446
+      }
+    },
+    {
+      "id": "A145",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04493196681141853,
+        "neutral": 0.1395072340965271,
+        "positive": 0.8155608177185059
+      }
+    },
+    {
+      "id": "A149",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03823164850473404,
+        "neutral": 0.0768747478723526,
+        "positive": 0.8848935961723328
+      }
+    },
+    {
+      "id": "A182",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.041338641196489334,
+        "neutral": 0.061719153076410294,
+        "positive": 0.8969421982765198
+      }
+    },
+    {
+      "id": "A184",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.10015919059515,
+        "neutral": 0.07994008809328079,
+        "positive": 0.8199007511138916
+      }
+    },
+    {
+      "id": "A188",
+      "aspect": "quality",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7962230443954468,
+        "neutral": 0.17081677913665771,
+        "positive": 0.032960157841444016
+      }
+    },
+    {
+      "id": "A196",
+      "aspect": "quality",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03980936482548714,
+        "neutral": 0.06361322849988937,
+        "positive": 0.8965774178504944
+      }
+    },
+    {
+      "id": "A004",
+      "aspect": "fit",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8155368566513062,
+        "neutral": 0.14858132600784302,
+        "positive": 0.035881757736206055
+      }
+    },
+    {
+      "id": "A012",
+      "aspect": "fit",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.5705035924911499,
+        "neutral": 0.28337085247039795,
+        "positive": 0.14612556993961334
+      }
+    },
+    {
+      "id": "A018",
+      "aspect": "fit",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.040333908051252365,
+        "neutral": 0.06159064173698425,
+        "positive": 0.898075520992279
+      }
+    },
+    {
+      "id": "A032",
+      "aspect": "fit",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.06378377974033356,
+        "neutral": 0.2324381321668625,
+        "positive": 0.7037781476974487
+      }
+    },
+    {
+      "id": "A044",
+      "aspect": "fit",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7085690498352051,
+        "neutral": 0.2080228328704834,
+        "positive": 0.08340813964605331
+      }
+    },
+    {
+      "id": "A060",
+      "aspect": "fit",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.09231453388929367,
+        "neutral": 0.16953641176223755,
+        "positive": 0.7381490468978882
+      }
+    },
+    {
+      "id": "A062",
+      "aspect": "fit",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8436240553855896,
+        "neutral": 0.12471434473991394,
+        "positive": 0.031661540269851685
+      }
+    },
+    {
+      "id": "A066",
+      "aspect": "fit",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.4365660846233368,
+        "neutral": 0.5231761932373047,
+        "positive": 0.040257714688777924
+      }
+    },
+    {
+      "id": "A078",
+      "aspect": "fit",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.05228544399142265,
+        "neutral": 0.7196385264396667,
+        "positive": 0.2280760258436203
+      }
+    },
+    {
+      "id": "A103",
+      "aspect": "fit",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.053990814834833145,
+        "neutral": 0.16706079244613647,
+        "positive": 0.7789483666419983
+      }
+    },
+    {
+      "id": "A127",
+      "aspect": "fit",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8006835579872131,
+        "neutral": 0.17134711146354675,
+        "positive": 0.02796928957104683
+      }
+    },
+    {
+      "id": "A141",
+      "aspect": "fit",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.049604643136262894,
+        "neutral": 0.07944688200950623,
+        "positive": 0.8709484338760376
+      }
+    },
+    {
+      "id": "A152",
+      "aspect": "fit",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.37268418073654175,
+        "neutral": 0.47990143299102783,
+        "positive": 0.14741435647010803
+      }
+    },
+    {
+      "id": "A158",
+      "aspect": "fit",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.08556126058101654,
+        "neutral": 0.544978678226471,
+        "positive": 0.3694600462913513
+      }
+    },
+    {
+      "id": "A161",
+      "aspect": "fit",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7817868590354919,
+        "neutral": 0.17444942891597748,
+        "positive": 0.04376373067498207
+      }
+    },
+    {
+      "id": "A183",
+      "aspect": "fit",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.4345625936985016,
+        "neutral": 0.4582839906215668,
+        "positive": 0.10715341567993164
+      }
+    },
+    {
+      "id": "A198",
+      "aspect": "fit",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.049950793385505676,
+        "neutral": 0.3110690414905548,
+        "positive": 0.6389801502227783
+      }
+    },
+    {
+      "id": "A024",
+      "aspect": "color",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.15077349543571472,
+        "neutral": 0.11882957071065903,
+        "positive": 0.7303969860076904
+      }
+    },
+    {
+      "id": "A026",
+      "aspect": "color",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8536819815635681,
+        "neutral": 0.09878748655319214,
+        "positive": 0.04753054305911064
+      }
+    },
+    {
+      "id": "A047",
+      "aspect": "color",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.6442555785179138,
+        "neutral": 0.13963796198368073,
+        "positive": 0.21610641479492188
+      }
+    },
+    {
+      "id": "A064",
+      "aspect": "color",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.29339903593063354,
+        "neutral": 0.5405141115188599,
+        "positive": 0.1660868227481842
+      }
+    },
+    {
+      "id": "A076",
+      "aspect": "color",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.09172417968511581,
+        "neutral": 0.15568631887435913,
+        "positive": 0.7525895237922668
+      }
+    },
+    {
+      "id": "A087",
+      "aspect": "color",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.39105644822120667,
+        "neutral": 0.4920130968093872,
+        "positive": 0.11693035811185837
+      }
+    },
+    {
+      "id": "A089",
+      "aspect": "color",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05135193467140198,
+        "neutral": 0.06370720267295837,
+        "positive": 0.8849409222602844
+      }
+    },
+    {
+      "id": "A119",
+      "aspect": "color",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.11840899288654327,
+        "neutral": 0.12164822220802307,
+        "positive": 0.7599427700042725
+      }
+    },
+    {
+      "id": "A120",
+      "aspect": "color",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.25972867012023926,
+        "neutral": 0.6885172128677368,
+        "positive": 0.05175410583615303
+      }
+    },
+    {
+      "id": "A129",
+      "aspect": "color",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03517041727900505,
+        "neutral": 0.05204902961850166,
+        "positive": 0.9127805233001709
+      }
+    },
+    {
+      "id": "A150",
+      "aspect": "color",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.10773347318172455,
+        "neutral": 0.3101826608181,
+        "positive": 0.5820839405059814
+      }
+    },
+    {
+      "id": "A153",
+      "aspect": "color",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.15326759219169617,
+        "neutral": 0.7564249038696289,
+        "positive": 0.09030748903751373
+      }
+    },
+    {
+      "id": "A154",
+      "aspect": "color",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.09732004255056381,
+        "neutral": 0.08913067728281021,
+        "positive": 0.8135493397712708
+      }
+    },
+    {
+      "id": "A174",
+      "aspect": "color",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.32807984948158264,
+        "neutral": 0.21930982172489166,
+        "positive": 0.4526103734970093
+      }
+    },
+    {
+      "id": "A175",
+      "aspect": "color",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03886367380619049,
+        "neutral": 0.053823862224817276,
+        "positive": 0.9073124527931213
+      }
+    },
+    {
+      "id": "A194",
+      "aspect": "color",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.4607740342617035,
+        "neutral": 0.16985569894313812,
+        "positive": 0.3693702220916748
+      }
+    },
+    {
+      "id": "A007",
+      "aspect": "sound",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8523468971252441,
+        "neutral": 0.09278858453035355,
+        "positive": 0.054864443838596344
+      }
+    },
+    {
+      "id": "A009",
+      "aspect": "sound",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.21450908482074738,
+        "neutral": 0.12000083923339844,
+        "positive": 0.6654900908470154
+      }
+    },
+    {
+      "id": "A021",
+      "aspect": "sound",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.05136440694332123,
+        "neutral": 0.5604169964790344,
+        "positive": 0.38821858167648315
+      }
+    },
+    {
+      "id": "A063",
+      "aspect": "sound",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.3543398380279541,
+        "neutral": 0.5702956914901733,
+        "positive": 0.07536453008651733
+      }
+    },
+    {
+      "id": "A068",
+      "aspect": "sound",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7513393759727478,
+        "neutral": 0.21340665221214294,
+        "positive": 0.03525393828749657
+      }
+    },
+    {
+      "id": "A090",
+      "aspect": "sound",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7554312944412231,
+        "neutral": 0.21367554366588593,
+        "positive": 0.030893191695213318
+      }
+    },
+    {
+      "id": "A091",
+      "aspect": "sound",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05144244804978371,
+        "neutral": 0.07679758965969086,
+        "positive": 0.8717599511146545
+      }
+    },
+    {
+      "id": "A093",
+      "aspect": "sound",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.5928882360458374,
+        "neutral": 0.36537688970565796,
+        "positive": 0.041734881699085236
+      }
+    },
+    {
+      "id": "A095",
+      "aspect": "sound",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.26458731293678284,
+        "neutral": 0.6904942989349365,
+        "positive": 0.044918403029441833
+      }
+    },
+    {
+      "id": "A096",
+      "aspect": "sound",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.0782201737165451,
+        "neutral": 0.7740541696548462,
+        "positive": 0.1477256417274475
+      }
+    },
+    {
+      "id": "A099",
+      "aspect": "sound",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.055374227464199066,
+        "neutral": 0.11054512113332748,
+        "positive": 0.834080696105957
+      }
+    },
+    {
+      "id": "A132",
+      "aspect": "sound",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7099778056144714,
+        "neutral": 0.22808529436588287,
+        "positive": 0.061936911195516586
+      }
+    },
+    {
+      "id": "A146",
+      "aspect": "sound",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.06944999098777771,
+        "neutral": 0.7927500009536743,
+        "positive": 0.13780000805854797
+      }
+    },
+    {
+      "id": "A168",
+      "aspect": "sound",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.20273247361183167,
+        "neutral": 0.7475751042366028,
+        "positive": 0.04969239607453346
+      }
+    },
+    {
+      "id": "A186",
+      "aspect": "sound",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.08832401037216187,
+        "neutral": 0.7205365896224976,
+        "positive": 0.19113944470882416
+      }
+    },
+    {
+      "id": "A197",
+      "aspect": "sound",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.679750382900238,
+        "neutral": 0.28625044226646423,
+        "positive": 0.03399914130568504
+      }
+    },
+    {
+      "id": "A008",
+      "aspect": "shipping",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04339953139424324,
+        "neutral": 0.0887305960059166,
+        "positive": 0.8678698539733887
+      }
+    },
+    {
+      "id": "A035",
+      "aspect": "shipping",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04364091530442238,
+        "neutral": 0.05774632841348648,
+        "positive": 0.8986127972602844
+      }
+    },
+    {
+      "id": "A046",
+      "aspect": "shipping",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.6967807412147522,
+        "neutral": 0.2330169826745987,
+        "positive": 0.0702022984623909
+      }
+    },
+    {
+      "id": "A048",
+      "aspect": "shipping",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.4122624099254608,
+        "neutral": 0.14518022537231445,
+        "positive": 0.44255730509757996
+      }
+    },
+    {
+      "id": "A055",
+      "aspect": "shipping",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.07923432439565659,
+        "neutral": 0.7529152035713196,
+        "positive": 0.16785041987895966
+      }
+    },
+    {
+      "id": "A082",
+      "aspect": "shipping",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.16506338119506836,
+        "neutral": 0.6683270335197449,
+        "positive": 0.16660958528518677
+      }
+    },
+    {
+      "id": "A108",
+      "aspect": "shipping",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.38089051842689514,
+        "neutral": 0.5586774349212646,
+        "positive": 0.06043202430009842
+      }
+    },
+    {
+      "id": "A111",
+      "aspect": "shipping",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7534724473953247,
+        "neutral": 0.20631901919841766,
+        "positive": 0.04020855575799942
+      }
+    },
+    {
+      "id": "A121",
+      "aspect": "shipping",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.05929511412978172,
+        "neutral": 0.8569365739822388,
+        "positive": 0.08376825600862503
+      }
+    },
+    {
+      "id": "A134",
+      "aspect": "shipping",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.3032121956348419,
+        "neutral": 0.5928433537483215,
+        "positive": 0.10394452512264252
+      }
+    },
+    {
+      "id": "A162",
+      "aspect": "shipping",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.07255013287067413,
+        "neutral": 0.16143864393234253,
+        "positive": 0.7660112977027893
+      }
+    },
+    {
+      "id": "A166",
+      "aspect": "shipping",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.14608539640903473,
+        "neutral": 0.7441355586051941,
+        "positive": 0.10977907478809357
+      }
+    },
+    {
+      "id": "A172",
+      "aspect": "shipping",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.2028358429670334,
+        "neutral": 0.7416021823883057,
+        "positive": 0.05556195229291916
+      }
+    },
+    {
+      "id": "A187",
+      "aspect": "shipping",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.034416910260915756,
+        "neutral": 0.07188311219215393,
+        "positive": 0.8937000036239624
+      }
+    },
+    {
+      "id": "A190",
+      "aspect": "shipping",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.041222646832466125,
+        "neutral": 0.05250847339630127,
+        "positive": 0.9062688946723938
+      }
+    },
+    {
+      "id": "A192",
+      "aspect": "shipping",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.04601263254880905,
+        "neutral": 0.1314702033996582,
+        "positive": 0.8225171566009521
+      }
+    },
+    {
+      "id": "A011",
+      "aspect": "magnet",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.08212315291166306,
+        "neutral": 0.1971716582775116,
+        "positive": 0.7207052111625671
+      }
+    },
+    {
+      "id": "A030",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7308283448219299,
+        "neutral": 0.22544553875923157,
+        "positive": 0.04372614249587059
+      }
+    },
+    {
+      "id": "A042",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.4927908480167389,
+        "neutral": 0.4452965259552002,
+        "positive": 0.06191267445683479
+      }
+    },
+    {
+      "id": "A050",
+      "aspect": "magnet",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.03567981719970703,
+        "neutral": 0.05795968696475029,
+        "positive": 0.9063604474067688
+      }
+    },
+    {
+      "id": "A053",
+      "aspect": "magnet",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.05183597281575203,
+        "neutral": 0.4248967468738556,
+        "positive": 0.5232672095298767
+      }
+    },
+    {
+      "id": "A074",
+      "aspect": "magnet",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.06838371604681015,
+        "neutral": 0.48057061433792114,
+        "positive": 0.4510456621646881
+      }
+    },
+    {
+      "id": "A085",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.8002804517745972,
+        "neutral": 0.1712535172700882,
+        "positive": 0.028466029092669487
+      }
+    },
+    {
+      "id": "A097",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.6734814047813416,
+        "neutral": 0.2677783966064453,
+        "positive": 0.05874018371105194
+      }
+    },
+    {
+      "id": "A102",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.44825029373168945,
+        "neutral": 0.30492842197418213,
+        "positive": 0.24682122468948364
+      }
+    },
+    {
+      "id": "A105",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.4834957718849182,
+        "neutral": 0.46335282921791077,
+        "positive": 0.05315142497420311
+      }
+    },
+    {
+      "id": "A136",
+      "aspect": "magnet",
+      "prediction": "positive",
+      "probabilities": {
+        "negative": 0.3191327750682831,
+        "neutral": 0.12448042631149292,
+        "positive": 0.5563868880271912
+      }
+    },
+    {
+      "id": "A138",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7804902195930481,
+        "neutral": 0.17625407874584198,
+        "positive": 0.043255701661109924
+      }
+    },
+    {
+      "id": "A143",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7133421301841736,
+        "neutral": 0.24534043669700623,
+        "positive": 0.04131742939352989
+      }
+    },
+    {
+      "id": "A156",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7926592826843262,
+        "neutral": 0.17461930215358734,
+        "positive": 0.032721370458602905
+      }
+    },
+    {
+      "id": "A157",
+      "aspect": "magnet",
+      "prediction": "neutral",
+      "probabilities": {
+        "negative": 0.16611257195472717,
+        "neutral": 0.7771252989768982,
+        "positive": 0.05676216632127762
+      }
+    },
+    {
+      "id": "A193",
+      "aspect": "magnet",
+      "prediction": "negative",
+      "probabilities": {
+        "negative": 0.7269290685653687,
+        "neutral": 0.24688458442687988,
+        "positive": 0.02618636004626751
+      }
+    }
+  ],
+  "instruction": "Keep this separate from the blinded form until human labels are finished."
+}

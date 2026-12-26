@@ -1,0 +1,746 @@
+{
+  "text": "Excellent sound quality and very comfortable at a reasonable price",
+  "aspect": "quality",
+  "origin": "unlabelled Amazon pilot",
+  "id": "A019",
+  "prediction": "positive",
+  "runs": [
+    {
+      "task": "absa",
+      "text": "Excellent sound quality and very comfortable at a reasonable price",
+      "fixed_aspect": "quality",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.03850641846656799,
+        "neutral": 0.05248556658625603,
+        "positive": 0.9090080261230469
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 7,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.922398080685583,
+        "intercept": 0.3638996646239375,
+        "surrogate_prediction": 0.9132860563787963,
+        "original_prediction_residual": 0.004278030255749465,
+        "seconds": 18.075254700001096,
+        "features": [
+          {
+            "index": 5,
+            "token": "comfortable",
+            "weight": 0.1352758644188437
+          },
+          {
+            "index": 0,
+            "token": "Excellent",
+            "weight": 0.12183539765514577
+          },
+          {
+            "index": 3,
+            "token": "and",
+            "weight": 0.1113092607859408
+          },
+          {
+            "index": 8,
+            "token": "reasonable",
+            "weight": 0.050000300598413726
+          },
+          {
+            "index": 4,
+            "token": "very",
+            "weight": 0.04341661674357735
+          },
+          {
+            "index": 1,
+            "token": "sound",
+            "weight": 0.03498820152091935
+          },
+          {
+            "index": 2,
+            "token": "quality",
+            "weight": 0.02664357411970844
+          },
+          {
+            "index": 9,
+            "token": "price",
+            "weight": 0.022796504838828353
+          },
+          {
+            "index": 7,
+            "token": "a",
+            "weight": 0.013608728430749784
+          },
+          {
+            "index": 6,
+            "token": "at",
+            "weight": -0.010488057357268458
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "Excellent sound quality and very comfortable at a reasonable price",
+      "fixed_aspect": "quality",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.03850641846656799,
+        "neutral": 0.05248556658625603,
+        "positive": 0.9090080261230469
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 21,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.9188715682532994,
+        "intercept": 0.3710658651545204,
+        "surrogate_prediction": 0.9051798685196559,
+        "original_prediction_residual": -0.003828157603390947,
+        "seconds": 17.340873699999065,
+        "features": [
+          {
+            "index": 5,
+            "token": "comfortable",
+            "weight": 0.12668523556594943
+          },
+          {
+            "index": 0,
+            "token": "Excellent",
+            "weight": 0.12057193007369923
+          },
+          {
+            "index": 3,
+            "token": "and",
+            "weight": 0.11166651922086539
+          },
+          {
+            "index": 8,
+            "token": "reasonable",
+            "weight": 0.04883506556350195
+          },
+          {
+            "index": 4,
+            "token": "very",
+            "weight": 0.04545811178697466
+          },
+          {
+            "index": 1,
+            "token": "sound",
+            "weight": 0.03214349050909075
+          },
+          {
+            "index": 9,
+            "token": "price",
+            "weight": 0.02865822466530619
+          },
+          {
+            "index": 2,
+            "token": "quality",
+            "weight": 0.023934000819569777
+          },
+          {
+            "index": 6,
+            "token": "at",
+            "weight": -0.009673819756567647
+          },
+          {
+            "index": 7,
+            "token": "a",
+            "weight": 0.005835244916745896
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "Excellent sound quality and very comfortable at a reasonable price",
+      "fixed_aspect": "quality",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.03850641846656799,
+        "neutral": 0.05248556658625603,
+        "positive": 0.9090080261230469
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 42,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.9232650207438935,
+        "intercept": 0.3674652260158961,
+        "surrogate_prediction": 0.9120798576113451,
+        "original_prediction_residual": 0.00307183148829826,
+        "seconds": 15.96510099999432,
+        "features": [
+          {
+            "index": 5,
+            "token": "comfortable",
+            "weight": 0.12766989626728203
+          },
+          {
+            "index": 0,
+            "token": "Excellent",
+            "weight": 0.11878016801466247
+          },
+          {
+            "index": 3,
+            "token": "and",
+            "weight": 0.1137375110870658
+          },
+          {
+            "index": 8,
+            "token": "reasonable",
+            "weight": 0.050738583652543474
+          },
+          {
+            "index": 4,
+            "token": "very",
+            "weight": 0.0426083762522451
+          },
+          {
+            "index": 9,
+            "token": "price",
+            "weight": 0.03849267065438211
+          },
+          {
+            "index": 1,
+            "token": "sound",
+            "weight": 0.030399840831195655
+          },
+          {
+            "index": 2,
+            "token": "quality",
+            "weight": 0.021486843680942346
+          },
+          {
+            "index": 7,
+            "token": "a",
+            "weight": 0.0150856333598875
+          },
+          {
+            "index": 6,
+            "token": "at",
+            "weight": -0.014384892204757567
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "Excellent sound quality and very comfortable at a reasonable price",
+      "fixed_aspect": "quality",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.03850641846656799,
+        "neutral": 0.05248556658625603,
+        "positive": 0.9090080261230469
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 84,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.9284104626013097,
+        "intercept": 0.3645608004113669,
+        "surrogate_prediction": 0.9070175030033769,
+        "original_prediction_residual": -0.0019905231196699624,
+        "seconds": 17.770323000004282,
+        "features": [
+          {
+            "index": 5,
+            "token": "comfortable",
+            "weight": 0.13232199927577112
+          },
+          {
+            "index": 0,
+            "token": "Excellent",
+            "weight": 0.11739400463616927
+          },
+          {
+            "index": 3,
+            "token": "and",
+            "weight": 0.11622739370746304
+          },
+          {
+            "index": 4,
+            "token": "very",
+            "weight": 0.04761368150855273
+          },
+          {
+            "index": 8,
+            "token": "reasonable",
+            "weight": 0.04733202649097549
+          },
+          {
+            "index": 1,
+            "token": "sound",
+            "weight": 0.03410540951589085
+          },
+          {
+            "index": 9,
+            "token": "price",
+            "weight": 0.024810324396912706
+          },
+          {
+            "index": 2,
+            "token": "quality",
+            "weight": 0.024081139751122936
+          },
+          {
+            "index": 6,
+            "token": "at",
+            "weight": -0.014948754537325817
+          },
+          {
+            "index": 7,
+            "token": "a",
+            "weight": 0.013519477846477751
+          }
+        ]
+      }
+    },
+    {
+      "task": "absa",
+      "text": "Excellent sound quality and very comfortable at a reasonable price",
+      "fixed_aspect": "quality",
+      "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "device": "cpu",
+      "class_order": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "predicted_class": "positive",
+      "probabilities": {
+        "negative": 0.03850641846656799,
+        "neutral": 0.05248556658625603,
+        "positive": 0.9090080261230469
+      },
+      "explained_class": "positive",
+      "strict_restore": {
+        "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+        "tensor_keys_restored": 104,
+        "legacy_keys_renamed": {
+          "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+          "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+        },
+        "strict_restore": true
+      },
+      "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+      "lime": {
+        "method": "LIME text with position-specific words",
+        "units": "Local surrogate probability coefficients",
+        "seed": 123,
+        "samples": 512,
+        "num_features": 12,
+        "mask_token": "[MASK]",
+        "aspect_perturbed": false,
+        "local_r_squared": 0.9272100684574127,
+        "intercept": 0.3618154677616131,
+        "surrogate_prediction": 0.9094784223756339,
+        "original_prediction_residual": 0.0004703962525870464,
+        "seconds": 15.444552699991618,
+        "features": [
+          {
+            "index": 5,
+            "token": "comfortable",
+            "weight": 0.1363562642086013
+          },
+          {
+            "index": 0,
+            "token": "Excellent",
+            "weight": 0.12675947005039145
+          },
+          {
+            "index": 3,
+            "token": "and",
+            "weight": 0.11871295174555435
+          },
+          {
+            "index": 8,
+            "token": "reasonable",
+            "weight": 0.05171265831248808
+          },
+          {
+            "index": 4,
+            "token": "very",
+            "weight": 0.04029865821255617
+          },
+          {
+            "index": 9,
+            "token": "price",
+            "weight": 0.03299146912613631
+          },
+          {
+            "index": 1,
+            "token": "sound",
+            "weight": 0.027929573217552905
+          },
+          {
+            "index": 2,
+            "token": "quality",
+            "weight": 0.022390447174975826
+          },
+          {
+            "index": 6,
+            "token": "at",
+            "weight": -0.009102727650420552
+          },
+          {
+            "index": 7,
+            "token": "a",
+            "weight": -0.0003858097838149784
+          }
+        ]
+      }
+    }
+  ],
+  "shap": {
+    "task": "absa",
+    "text": "Excellent sound quality and very comfortable at a reasonable price",
+    "fixed_aspect": "quality",
+    "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+    "device": "cpu",
+    "class_order": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "predicted_class": "positive",
+    "probabilities": {
+      "negative": 0.03850641846656799,
+      "neutral": 0.05248556658625603,
+      "positive": 0.9090080261230469
+    },
+    "explained_class": "positive",
+    "strict_restore": {
+      "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-3-v3\\distilbert-absa",
+      "tensor_keys_restored": 104,
+      "legacy_keys_renamed": {
+        "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+        "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+      },
+      "strict_restore": true
+    },
+    "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+    "shap": {
+      "method": "Partition SHAP (hierarchical Owen values)",
+      "units": "Class-probability contributions",
+      "mask_token": "[MASK]",
+      "collapse_mask_token": false,
+      "max_evals": 128,
+      "baseline": [
+        0.35079848766326904,
+        0.323486328125,
+        0.32571521401405334
+      ],
+      "reconstructed_probability": [
+        0.03850641846656799,
+        0.05248556658625603,
+        0.9090080261230469
+      ],
+      "additivity_residual": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seconds": 3.64943449999555,
+      "features": [
+        {
+          "index": 0,
+          "token": "",
+          "weight": -1.1175870895385742e-08,
+          "all_class_weights": [
+            5.122274160385132e-09,
+            4.6566128730773926e-09,
+            -1.1175870895385742e-08
+          ]
+        },
+        {
+          "index": 1,
+          "token": "Excellent ",
+          "weight": 0.184126827865839,
+          "all_class_weights": [
+            -0.08974581258371472,
+            -0.09438100038096309,
+            0.184126827865839
+          ]
+        },
+        {
+          "index": 2,
+          "token": "sound ",
+          "weight": 0.03376923128962517,
+          "all_class_weights": [
+            -0.01821993407793343,
+            -0.015549305593594909,
+            0.03376923128962517
+          ]
+        },
+        {
+          "index": 3,
+          "token": "quality ",
+          "weight": 0.020417574793100357,
+          "all_class_weights": [
+            -0.011095927795395255,
+            -0.009321660501882434,
+            0.020417574793100357
+          ]
+        },
+        {
+          "index": 4,
+          "token": "and ",
+          "weight": 0.10236496478319168,
+          "all_class_weights": [
+            -0.05638703145086765,
+            -0.0459779417142272,
+            0.10236496478319168
+          ]
+        },
+        {
+          "index": 5,
+          "token": "very ",
+          "weight": 0.035332659259438515,
+          "all_class_weights": [
+            -0.01616969984024763,
+            -0.01916297967545688,
+            0.035332659259438515
+          ]
+        },
+        {
+          "index": 6,
+          "token": "comfortable ",
+          "weight": 0.1290398333221674,
+          "all_class_weights": [
+            -0.07160347513854504,
+            -0.057436353294178843,
+            0.1290398333221674
+          ]
+        },
+        {
+          "index": 7,
+          "token": "at ",
+          "weight": -0.02650419995188713,
+          "all_class_weights": [
+            0.014102702494710684,
+            0.012401507003232837,
+            -0.02650419995188713
+          ]
+        },
+        {
+          "index": 8,
+          "token": "a ",
+          "weight": 0.012561626732349396,
+          "all_class_weights": [
+            -0.006760517600923777,
+            -0.005801107967272401,
+            0.012561626732349396
+          ]
+        },
+        {
+          "index": 9,
+          "token": "reasonable ",
+          "weight": 0.06449143588542938,
+          "all_class_weights": [
+            -0.03245305921882391,
+            -0.03203837783075869,
+            0.06449143588542938
+          ]
+        },
+        {
+          "index": 10,
+          "token": "price",
+          "weight": 0.02769283577799797,
+          "all_class_weights": [
+            -0.023959298618137836,
+            -0.003733534598723054,
+            0.02769283577799797
+          ]
+        },
+        {
+          "index": 11,
+          "token": "",
+          "weight": 3.3527612686157227e-08,
+          "all_class_weights": [
+            -2.0489096641540527e-08,
+            -1.1641532182693481e-08,
+            3.3527612686157227e-08
+          ]
+        }
+      ]
+    }
+  },
+  "stability": {
+    "pairwise": [
+      {
+        "seeds": [
+          7,
+          21
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          42
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          7,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 0.9
+      },
+      {
+        "seeds": [
+          21,
+          42
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          21,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 0.9
+      },
+      {
+        "seeds": [
+          42,
+          84
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 1.0
+      },
+      {
+        "seeds": [
+          42,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 0.9
+      },
+      {
+        "seeds": [
+          84,
+          123
+        ],
+        "top5_jaccard": 1.0,
+        "sign_agreement": 0.9
+      }
+    ],
+    "mean_top5_jaccard": 1.0,
+    "min_local_r_squared": 0.9188715682532994,
+    "max_local_r_squared": 0.9284104626013097,
+    "max_absolute_surrogate_residual": 0.004278030255749465
+  }
+}
