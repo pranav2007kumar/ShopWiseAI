@@ -1,0 +1,110 @@
+{
+  "files": [
+    {
+      "file": "ShopWiseAI-1-v1-executed.ipynb",
+      "source": "https://www.kaggle.com/code/pranavkumar2007/shopwise-ai-1",
+      "requested_version": 1,
+      "returned_version": 1,
+      "kernel_version_id": 339476774,
+      "download_url": "https://www.kaggle.com/kernels/scriptcontent/339476774/download",
+      "code_cells": 26,
+      "cells_with_outputs": 23,
+      "output_blocks": 34,
+      "error_outputs": 0,
+      "plot_outputs": 5,
+      "sha256": "863af721fe644afb22646324f88e8e733e1f860b381f0c13b086862b08ac8bea",
+      "kind": "original executed Kaggle download"
+    },
+    {
+      "file": "ShopWiseAI-3-v3-executed.ipynb",
+      "source": "https://www.kaggle.com/code/pranavkumar2007/shopwise-ai-3",
+      "requested_version": 3,
+      "returned_version": 3,
+      "kernel_version_id": 356913191,
+      "download_url": "https://www.kaggle.com/kernels/scriptcontent/356913191/download",
+      "code_cells": 19,
+      "cells_with_outputs": 17,
+      "output_blocks": 84,
+      "error_outputs": 0,
+      "plot_outputs": 6,
+      "sha256": "5c804ebe36a0f0be4ba2e77f644750496dfcca55ad9a99df12559591f8b36f2f",
+      "kind": "original executed Kaggle download"
+    },
+    {
+      "file": "ShopWiseAI-2-v3-executed.ipynb",
+      "source": "https://www.kaggle.com/code/pranavkumar2007/shop-wise-ai-2",
+      "requested_version": 3,
+      "returned_version": 3,
+      "kernel_version_id": 356929287,
+      "download_url": "https://www.kaggle.com/kernels/scriptcontent/356929287/download",
+      "code_cells": 22,
+      "cells_with_outputs": 19,
+      "output_blocks": 99,
+      "error_outputs": 0,
+      "plot_outputs": 15,
+      "sha256": "348de1dec301efc1e851f3f5a123a885f0569fbb843de1329f661065338eb11a",
+      "kind": "original executed Kaggle download"
+    },
+    {
+      "file": "ShopWiseAI-4-Results-and-explainability-executed.ipynb",
+      "sha256": "be000201616a6292b614b6006b8bd4c1cbc9b3c185b3475979892f86da956430",
+      "code_cells": 16,
+      "cells_with_outputs": 16,
+      "output_blocks": 31,
+      "plot_outputs": 8,
+      "error_outputs": 0,
+      "source_sections": [
+        {
+          "source_file": "ShopWiseAI-4-v2-executed.ipynb",
+          "sha256": "625e8f6e29d038cac3fb52c37228e8ad0b2fb9c42d9faa81ccd12e9ed3c12df6",
+          "original_execution_context": "Kaggle notebook 4 v2",
+          "cell_start_index": 2,
+          "cell_count": 22,
+          "preserved_cells_sha256": "6deafe7d981de5c004b8a63b02c3ddfa329e966fbf9c12bceb4df9320c054d37",
+          "output_blocks": 18,
+          "plot_outputs": 2
+        },
+        {
+          "source_file": "ShopWiseAI-5-SHAP-LIME-executed.ipynb",
+          "sha256": "27b2e7f81af1e7ab13e77ba389e73eecb27fcb9ea70385288199edfbf6ed907d",
+          "original_execution_context": "Locally executed evidence display",
+          "cell_start_index": 25,
+          "cell_count": 5,
+          "preserved_cells_sha256": "53c924256030b07308295ab2cb242f4fa2bc1d3b024b64109cdaed232cdd2d9e",
+          "output_blocks": 10,
+          "plot_outputs": 4
+        },
+        {
+          "source_file": "ShopWiseAI-6-Extended-validation-executed.ipynb",
+          "sha256": "d5cb918775d88ea296be3446d086aa793a4629aa33986486ecd201449c82c175",
+          "original_execution_context": "Locally executed evidence display",
+          "cell_start_index": 31,
+          "cell_count": 3,
+          "preserved_cells_sha256": "f92d597e98a35960835e5e69d18e58caa318c65a36dafec5876246373459d2f9",
+          "output_blocks": 3,
+          "plot_outputs": 2
+        }
+      ],
+      "fresh_combined_execution": false,
+      "source_cells_and_outputs_preserved": true,
+      "kind": "merged executed sections; not a fresh single-kernel run",
+      "original_sources_archive": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI-cleanup-archive-2026-10-16\\notebook-merge\\results\\notebooks",
+      "original_kaggle_notebook4": {
+        "file": "ShopWiseAI-4-v2-executed.ipynb",
+        "source": "https://www.kaggle.com/code/pranavkumar2007/shop-wiseai-4",
+        "requested_version": 2,
+        "returned_version": 2,
+        "kernel_version_id": 356996130,
+        "download_url": "https://www.kaggle.com/kernels/scriptcontent/356996130/download",
+        "code_cells": 11,
+        "cells_with_outputs": 11,
+        "output_blocks": 18,
+        "error_outputs": 0,
+        "plot_outputs": 2,
+        "sha256": "625e8f6e29d038cac3fb52c37228e8ad0b2fb9c42d9faa81ccd12e9ed3c12df6"
+      }
+    }
+  ],
+  "errors": [],
+  "note": "Three original Kaggle downloads and one merged notebook preserving executed notebook 4, 5 and 6 cells/outputs."
+}
