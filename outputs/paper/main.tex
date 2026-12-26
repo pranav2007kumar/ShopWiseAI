@@ -1,0 +1,410 @@
+% ShopWise AI - Final Review
+% Upload this entire project ZIP to Overleaf. Main document: main.tex.
+% Compiler: pdfLaTeX. Each frame below is one slide.
+\documentclass[10pt,aspectratio=43]{beamer}
+\usetheme{Madrid}
+\usecolortheme{seahorse}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamerfont{frametitle}{size=\large}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\definecolor{lavender}{HTML}{D6D6EF}
+\definecolor{deepblue}{HTML}{262685}
+\setbeamercolor{frametitle}{bg=lavender,fg=black}
+\setbeamercolor{block title}{bg=deepblue,fg=white}
+\setbeamercolor{block body}{bg=lavender!40,fg=black}
+\graphicspath{{images/}}
+\setbeamertemplate{footline}{%
+  \leavevmode\hbox{%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=2.25ex,dp=1ex,center]{author in head/foot}
+    Group-6
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=2.25ex,dp=1ex,center]{title in head/foot}
+    ShopWise AI
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=2.25ex,dp=1ex,right]{date in head/foot}
+    October 2026\hspace{1em}\insertframenumber/\inserttotalframenumber\hspace{1em}
+  \end{beamercolorbox}}}
+\title[ShopWise AI]{ShopWise AI}
+\subtitle{Aspect-Based Sentiment Analysis of Product Reviews\\[0.2cm]
+Final Review -- Group-6\\23AID472 Text Analytics}
+\author[Group-6]{\small
+\begin{tabular}{l@{ -- }l}
+Pranav Kumar Reddy & CB.AI.U4AID24069\\
+Tharun Kumar Reddy & CB.AI.U4AID24033\\
+M Hemanth Reddy & CB.AI.U4AID24066\\
+Rajdeep K & CB.AI.U4AID24022
+\end{tabular}}
+\institute{Amrita Vishwa Vidyapeetham}
+\date{October 2026}
+\begin{document}
+\begin{frame}
+  \titlepage
+\end{frame}
+
+
+% Slide: Problem Definition and Final Objectives
+% Sources: project notebooks 1-4
+% Overall sentiment and feature sentiment answer different questions. The final scope covers analysis and report generation. No app, chat system, five-star prediction model, or fake-review classifier is claimed.
+\begin{frame}{Problem Definition and Final Objectives}
+\small
+\begin{block}{The Problem}
+An overall star rating hides which features customers praise or criticise. Hundreds of reviews are difficult to inspect manually.
+\end{block}
+\begin{block}{Completed Objectives}
+Compare overall sentiment classifiers on held-out reviews.\newline Estimate sentiment for 12 product aspects.\newline Aggregate aspect counts into ratings and transparent verdicts.\newline Inspect predictions with SHAP, LIME and diagnostic tests.
+\end{block}
+{\bfseries Research scope: saved models, evaluated experiments and product report cards.}\par\medskip
+\end{frame}
+
+% Slide: Literature Review and Comparison
+% Sources: Davoodi et al.; Boytsov et al.; Li et al.
+% Davoodi, Mezei and Heikkila, Electronic Commerce Research, online 2025 and issue 2026. Their Table 8 reports 92.62% RoBERTa validation accuracy on binary Trustpilot data, unlike our held-out three-class laptop evaluation. Boytsov et al. release 11.8 million reviews. Li et al. study verified opinion summarisation. No shared-dataset superiority claim. https://doi.org/10.1007/s10660-025-09948-4 ; https://aclanthology.org/2025.emnlp-industry.31/ ; https://aclanthology.org/2025.findings-acl.1273/
+\begin{frame}{Literature Review and Comparison}
+\small
+Related work informs the pipeline. Published scores use different tasks and datasets.\par\medskip
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=0.74689\hsize\raggedright\arraybackslash}X|>{\hsize=1.02697\hsize\raggedright\arraybackslash}X|>{\hsize=1.22614\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Paper} & \textbf{Main contribution} & \textbf{Comparison with our work}\\\hline
+Davoodi et al.\newline ECR 2025/2026 & Transformer ABSA on\newline Trustpilot e-commerce\newline reviews & RoBERTa: 92.62\% validation\newline accuracy with binary labels.\newline Our laptop ABSA: 78.81\%.\\\hline
+Boytsov et al.\newline EMNLP Industry 2025 & Aspect-guided LLM\newline review summarisation.\newline 11.8M released reviews. & Summary quality and\newline online business evaluation\newline differ from our classification.\\\hline
+Li et al.\newline ACL Findings 2025 & Modular opinion summaries\newline with verified aspect-aware\newline intermediate outputs. & Coverage and grounding\newline metrics differ from our\newline sentiment accuracy.\\\hline
+\end{tabularx}}
+\par\medskip
+{\bfseries Different labels, splits and metrics prevent direct ranking against these papers.}\par\medskip
+\end{frame}
+
+% Slide: Data Collection and Product Selection
+% Source: notebook 1, saved collection outputs
+% Source corpus: Amazon Reviews 2023, Cell Phones and Accessories. The first exploration used the first 150,000 rows, not random sampling. Popular-product selection and reviewer priority limit representativeness. Established reviewer means at least five reviews in the category, not verified honesty. Dataset: https://amazon-reviews-2023.github.io/
+\begin{frame}{Data Collection and Product Selection}
+\small
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=0.80913\hsize\raggedright\arraybackslash}X|>{\hsize=0.90249\hsize\raggedright\arraybackslash}X|>{\hsize=1.28838\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Stage} & \textbf{Recorded size} & \textbf{Purpose}\\\hline
+Full category scan & 20,812,945 reviews & Count reviews per product and reviewer.\\\hline
+Initial cleaned sample & 149,603 reviews & Median one review per product; too sparse for aggregation.\\\hline
+Candidate collection & 1,800,000 reviews & Collect 900 candidates for each chosen product.\\\hline
+After cleaning/filtering & 1,720,261 candidates & Remove exact duplicates, missing rows and non-English predictions.\\\hline
+Final dataset & 600,000 reviews & 2,000 products with exactly 300 reviews each.\\\hline
+\end{tabularx}}
+\par\medskip
+\begin{block}{Selection Rule}
+Top 2,000 eligible products, followed by clean-review quotas. Product counts are balanced; sentiment classes remain imbalanced.
+\end{block}
+\end{frame}
+
+
+% Slide: Preprocessing and Product-Level Splits
+% Source: notebook 1; review_split_validation.json
+% HTML and URLs are removed. Emoji become text descriptions. fastText predicts English. The classical stopword list removes not, so classical bigrams do not reliably preserve negation. Product-disjoint splits do not guarantee reviewer-disjoint splits.
+\begin{frame}{Preprocessing and Product-Level Splits}
+\small
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=0.97917\hsize\raggedright\arraybackslash}X|>{\hsize=0.77083\hsize\raggedright\arraybackslash}X|>{\hsize=0.89583\hsize\raggedright\arraybackslash}X|>{\hsize=1.35417\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Partition} & \textbf{Products} & \textbf{Reviews} & \textbf{Role}\\\hline
+Training & 1,600 & 480,000 & Learn model parameters\\\hline
+Validation & 200 & 60,000 & Select the best checkpoint\\\hline
+Test & 200 & 60,000 & Final model comparison\\\hline
+\end{tabularx}}
+\par\medskip
+\begin{block}{Natural Text}
+bert\_text retains sentence structure and negation. Transformers and VADER use it.
+\end{block}
+\begin{block}{Classical Text}
+classical\_text uses lowercase words, stopword removal and lemmatisation.
+\end{block}
+No products overlap between splits. Classical preprocessing can remove "not", which limits negation handling.\par\medskip
+\end{frame}
+
+% Slide: System Architecture
+% Sources: notebooks 1-4; saved DistilBERT models
+% Inference uses the retained DistilBERT sentiment and DistilBERT-ABSA models. Keywords find sentence/aspect pairs; this is not a learned aspect-extraction head. Only aspect-count balance determines the verdict. Overall sentiment supplies a separate mood summary. SHAP/LIME can explain either saved classifier.
+% Full-page image: its own heading is part of the supplied diagram.
+\begin{frame}[plain]
+\centering
+\makebox[\textwidth][c]{%
+\includegraphics[width=.98\paperwidth,height=.95\paperheight,keepaspectratio]{detailed-architecture.png}}
+\end{frame}
+
+% Slide: Experimental Design and Checkpoint Reliability
+% Sources: notebook 2 v3, notebook 3 v3 and checkpoint audits
+% Amazon labels are star-derived: 1-2 negative, 3 neutral, 4-5 positive. Transformers train on a stratified 100,000-review sample; classical models use 480,000. ABSA removes 45 conflict labels and groups normalized sentences before splitting. Validation selects checkpoints. Legacy LayerNorm gamma/beta names are mapped to weight/bias before strict restoration.
+\begin{frame}{Experimental Design and Checkpoint Reliability}
+\small
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=1.12033\hsize\raggedright\arraybackslash}X|>{\hsize=1.24481\hsize\raggedright\arraybackslash}X|>{\hsize=0.80913\hsize\raggedright\arraybackslash}X|>{\hsize=0.82573\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Task} & \textbf{Training examples} & \textbf{Validation} & \textbf{Test}\\\hline
+Amazon sentiment & 480,000 classical\newline 100,000 transformers & 60,000 & 60,000\\\hline
+Laptop ABSA & 1,629 & 330 & 354\\\hline
+\end{tabularx}}
+\par\medskip
+\begin{block}{Evaluation Controls}
+Same held-out test set within each task.\newline Best validation macro F1 selects each transformer checkpoint.\newline Strict restoration passed: 104 DistilBERT tensors, 201 BERT tensors and 201 RoBERTa tensors.
+\end{block}
+Amazon labels: 1-2 stars negative, 3 neutral, 4-5 positive.\newline ABSA splits share no normalised sentence.\par\medskip
+\end{frame}
+
+% Slide: Overall Sentiment: Seven-Model Comparison
+% Source: notebook 2 v3; 60,000 test reviews
+% Numbers come from model_comparison.csv. Classical and transformer training budgets differ. CPU and GPU timing values are average batched processing measurements, not controlled hardware or single-request latency. Off-the-shelf RoBERTa was trained on tweets and receives no Amazon fine-tuning.
+\begin{frame}{Overall Sentiment: Seven-Model Comparison}
+\small
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=1.84426\hsize\raggedright\arraybackslash}X|>{\hsize=0.82992\hsize\raggedright\arraybackslash}X|>{\hsize=0.89139\hsize\raggedright\arraybackslash}X|>{\hsize=0.89139\hsize\raggedright\arraybackslash}X|>{\hsize=0.89139\hsize\raggedright\arraybackslash}X|>{\hsize=0.65164\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Model} & \textbf{Accuracy} & \textbf{Macro F1} & \textbf{Neutral F1} & \textbf{ms/review} & \textbf{Device}\\\hline
+\textbf{RoBERTa-base} & \textbf{88.07\%} & \textbf{0.7250} & \textbf{0.4393} & \textbf{5.744} & \textbf{GPU}\\\hline
+BERT-base & 87.16\% & 0.7112 & 0.4095 & 6.402 & GPU\\\hline
+\textbf{DistilBERT} & \textbf{86.36\%} & \textbf{0.7029} & \textbf{0.3952} & \textbf{3.189} & \textbf{GPU}\\\hline
+TF-IDF + LogReg & 80.65\% & 0.6296 & 0.3216 & 0.029 & CPU\\\hline
+TF-IDF + SVM & 84.49\% & 0.6265 & 0.2774 & 0.030 & CPU\\\hline
+Twitter RoBERTa (as-is) & 81.63\% & 0.6003 & 0.1928 & 8.749 & GPU\\\hline
+VADER & 76.86\% & 0.4988 & 0.1197 & 0.308 & CPU\\\hline
+\end{tabularx}}
+\par\medskip
+\begin{block}{Finding}
+RoBERTa leads accuracy and macro F1. DistilBERT has lower recorded GPU prediction time. A positive-only classifier achieves 79.08\% accuracy.
+\end{block}
+\end{frame}
+
+
+% Slide: Error Analysis on 10,000 Reviews
+% Source: corrected notebook 4 v2, seed 42 sample
+% Negation slice uses the regex for not or n't, not a full linguistic negation detector. It is observational and uses star-derived labels. An improvement on this slice does not prove a causal negation-understanding mechanism. Classical preprocessing removes some negation words.
+\begin{frame}{Error Analysis on 10,000 Reviews}
+\small
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=1.45228\hsize\raggedright\arraybackslash}X|>{\hsize=0.66390\hsize\raggedright\arraybackslash}X|>{\hsize=0.93361\hsize\raggedright\arraybackslash}X|>{\hsize=0.95021\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Review subset} & \textbf{Count} & \textbf{TF-IDF LogReg} & \textbf{DistilBERT}\\\hline
+Contains not / n't & 3,193 & 69.93\% & 77.26\%\\\hline
+Other reviews & 6,807 & 85.74\% & 90.60\%\\\hline
+\end{tabularx}}
+\par\medskip
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=1.42308\hsize\raggedright\arraybackslash}X|>{\hsize=0.57692\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Agreement outcome} & \textbf{Reviews}\\\hline
+Both correct & 7,628\\\hline
+Only DistilBERT correct & 1,006\\\hline
+Only LogReg correct & 441\\\hline
+Both wrong & 925\\\hline
+\end{tabularx}}
+\par\medskip
+{\bfseries DistilBERT corrects 1,006 baseline errors.\par\medskip LogReg still wins on 441 examples.}\par\medskip
+Negation-slice advantage: 7.33 percentage points. This is an observational comparison.\par\medskip
+\end{frame}
+
+% Slide: Aspect Sentiment: Independent Laptop Test
+% Source: notebook 3 v3; grouped SemEval-2014 Laptops split
+% SemEval training source has 2,358 rows including 45 conflict examples. Filtering leaves 2,313 examples, split into 1,629 training, 330 validation and 354 test rows with no sentence overlap. These are laptop aspect labels, not Amazon feature ground truth. https://aclanthology.org/S14-2004/
+\begin{frame}{Aspect Sentiment: Independent Laptop Test}
+\small
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=1.64938\hsize\raggedright\arraybackslash}X|>{\hsize=0.66909\hsize\raggedright\arraybackslash}X|>{\hsize=0.68154\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Model} & \textbf{Accuracy} & \textbf{Macro F1}\\\hline
+\textbf{RoBERTa-base-ABSA} & \textbf{78.81\%} & \textbf{0.7748}\\\hline
+BERT-base-ABSA & 73.45\% & 0.7193\\\hline
+\textbf{DistilBERT-ABSA} & \textbf{72.88\%} & \textbf{0.7160}\\\hline
+TF-IDF + SVM (aspect-aware) & 70.06\% & 0.6586\\\hline
+VADER (sentence-level) & 62.43\% & 0.5918\\\hline
+\end{tabularx}}
+\par\medskip
+\begin{block}{Interpretation}
+RoBERTa leads on 354 held-out laptop examples. Retained DistilBERT-ABSA scores 72.88\%. Amazon aspect accuracy remains unmeasured.
+\end{block}
+\end{frame}
+
+
+% Slide: Predicted Sentiment Across 12 Aspects
+% Source: corrected notebook 4 v2; all 60,000 test reviews
+% Aggregate model predictions over 78,968 keyword-matched sentence/aspect mentions. Mentions are not unique reviewers. The estimated 1-5 scale maps negative to 1, neutral to 3 and positive to 5. This table aggregates across products and is not a human-labelled accuracy result.
+\begin{frame}{Predicted Sentiment Across 12 Aspects}
+\small
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=0.99585\hsize\raggedright\arraybackslash}X|>{\hsize=0.93361\hsize\raggedright\arraybackslash}X|>{\hsize=0.93361\hsize\raggedright\arraybackslash}X|>{\hsize=0.93361\hsize\raggedright\arraybackslash}X|>{\hsize=1.05809\hsize\raggedright\arraybackslash}X|>{\hsize=1.14523\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Aspect} & \textbf{Negative} & \textbf{Neutral} & \textbf{Positive} & \textbf{Mentions} & \textbf{Estimate /5}\\\hline
+Quality & 18.3\% & 5.1\% & 76.6\% & 4,580 & 4.16\\\hline
+Color & 19.4\% & 14.4\% & 66.2\% & 2,872 & 3.94\\\hline
+Fit & 20.5\% & 18.2\% & 61.3\% & 8,062 & 3.81\\\hline
+Price & 25.5\% & 9.5\% & 65.0\% & 6,485 & 3.79\\\hline
+Shipping & 18.2\% & 31.5\% & 50.3\% & 1,938 & 3.64\\\hline
+Case & 32.3\% & 26.1\% & 41.6\% & 24,170 & 3.19\\\hline
+Magnet & 31.2\% & 31.5\% & 37.3\% & 1,201 & 3.12\\\hline
+Charging & 30.5\% & 38.6\% & 30.8\% & 10,351 & 3.01\\\hline
+Battery & 31.6\% & 37.4\% & 31.0\% & 2,287 & 2.99\\\hline
+Cable & 33.4\% & 38.4\% & 28.3\% & 1,814 & 2.90\\\hline
+Sound & 42.2\% & 23.0\% & 34.8\% & 1,467 & 2.85\\\hline
+Screen & 42.2\% & 30.6\% & 27.1\% & 13,741 & 2.70\\\hline
+\end{tabularx}}
+\par\medskip
+Predicted mention shares and sentiment-derived estimates; these are not customer-provided feature stars.\par\medskip
+\end{frame}
+
+% Slide: Case Study: Product Aspect Ratings
+% Source: product B002JTWRN8, corrected notebook 4 v2
+% Real saved product example: Macally Cup Phone Holder for Car Mount. The report uses 300 test reviews and 246 aspect mentions. Score +0.195, Mixed. Product mean stars 4.1833. Case-related mentions can concern compatibility with a phone case. Shipping has only seven mentions and low evidence volume.
+\begin{frame}{Case Study: Product Aspect Ratings}
+\small
+{\bfseries Macally cup phone holder (B002JTWRN8)\newline 300 test reviews, 246 aspect mentions}\par\medskip
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=1.04167\hsize\raggedright\arraybackslash}X|>{\hsize=1.08333\hsize\raggedright\arraybackslash}X|>{\hsize=0.87500\hsize\raggedright\arraybackslash}X|>{\hsize=1.00000\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Aspect} & \textbf{Estimated rating} & \textbf{Mentions} & \textbf{Evidence volume}\\\hline
+Quality & 4.14 / 5 & 14 & Medium\\\hline
+Price & 3.71 / 5 & 28 & Medium\\\hline
+Fit & 3.46 / 5 & 130 & High\\\hline
+Case & 2.68 / 5 & 38 & High\\\hline
+Shipping & 3.57 / 5 & 7 & Low\\\hline
+\end{tabularx}}
+\par\medskip
+\begin{block}{Saved Verdict: Mixed}
+Score +0.195. Quality has a positive balance; case-related mentions have a negative balance. Shipping has low evidence volume.
+\end{block}
+\end{frame}
+
+
+% Slide: Verdict Formula and Product Outcomes
+% Source: corrected notebook 4 v2 and derived aspect ratings
+% For aspect a, the score is (positive-negative)/mentions. Product score is the mention-weighted average, equivalent to total positive minus total negative divided by total mentions. Recommended at score >=0.25, Avoid below -0.10, Mixed otherwise. Spearman score vs mean stars is 0.56510198. Confidence labels describe evidence volume, not calibrated probabilities.
+\begin{frame}{Verdict Formula and Product Outcomes}
+\small
+{\bfseries Product score = (positive mentions - negative mentions) / all mentions}\par\medskip
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=1.22449\hsize\raggedright\arraybackslash}X|>{\hsize=0.77551\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Score range} & \textbf{Verdict}\\\hline
+At least +0.25 & Recommended\\\hline
+-0.10 to below +0.25 & Mixed\\\hline
+Below -0.10 & Avoid\\\hline
+\end{tabularx}}
+\par\medskip
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=1.00000\hsize\raggedright\arraybackslash}X|>{\hsize=1.00000\hsize\raggedright\arraybackslash}X|>{\hsize=1.00000\hsize\raggedright\arraybackslash}X|>{\hsize=1.00000\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Recommended} & \textbf{Mixed} & \textbf{Avoid} & \textbf{Total products}\\\hline
+52 (26\%) & 136 (68\%) & 12 (6\%) & 200\\\hline
+\end{tabularx}}
+\par\medskip
+Aspect estimate /5 = (negative + 3 x neutral + 5 x positive) / mentions\par\medskip
+Score versus mean stars: Spearman 0.5651. Verdicts are fixed-rule summaries; recommendation accuracy is unvalidated.\par\medskip
+\end{frame}
+
+
+% Slide: Explainable AI: SHAP and LIME
+% Sources: saved explanation experiments; SHAP and LIME documentation
+% Partition SHAP reports hierarchical Owen values under token masking. LIME fits a local weighted regression over masked position-specific words. For ABSA the aspect term remains fixed. Both explain the original predicted class probability rather than the product verdict. SHAP: https://shap.readthedocs.io/en/latest/generated/shap.PartitionExplainer.html ; LIME: https://lime-ml.readthedocs.io/en/latest/lime.html#module-lime.lime_text
+\begin{frame}{Explainable AI: SHAP and LIME}
+\small
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=0.68465\hsize\raggedright\arraybackslash}X|>{\hsize=1.21369\hsize\raggedright\arraybackslash}X|>{\hsize=1.10166\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Method} & \textbf{What it computes} & \textbf{Main limitation}\\\hline
+Partition SHAP & Token probability contributions.\newline Baseline plus all contributions\newline reconstructs the prediction. & Depends on masking and\newline coalition assumptions.\newline Additivity is not correctness.\\\hline
+LIME & A local linear approximation\newline over masked words, with\newline coefficients and local R-squared. & Sensitive to sampling.\newline A good local fit may miss\newline the original probability.\\\hline
+\end{tabularx}}
+\par\medskip
+\begin{block}{Experiment Settings}
+SHAP budget: 128 evaluations. LIME: 512 masked samples.\newline For ABSA, only the sentence changes; the aspect stays fixed.\newline Explanations describe model behaviour, including mistakes.
+\end{block}
+\end{frame}
+
+% Slide: Explanation Example: A Failed Charger
+% Source: saved SHAP/LIME example 2, corrected sentiment model
+% Demonstration sentence, not a benchmark observation. Negative probability 0.8687531948. The chart groups the adjacent SHAP subwords charge and r as charger by summing their contributions. LIME uses the whole word. The two coefficient schemes are not numerically interchangeable. Local LIME R-squared is 0.8440.
+\begin{frame}{Explanation Example: A Failed Charger}
+\small
+\centering
+\includegraphics[width=\textwidth,height=4.9cm,keepaspectratio]{shap-lime-example.png}
+\begin{block}{Interpretation}
+Words such as \texttt{not} and \texttt{work} support the negative prediction (86.88\%). LIME local $R^2=0.844$. SHAP contributions and LIME coefficients have different meanings.
+\end{block}
+\end{frame}
+
+% Slide: Diagnostic Failure: Mixed Feature Opinions
+% Source: 14 authored probes using retained DistilBERT-ABSA
+% Authored behavioural probes, not human-labelled Amazon observations or a representative accuracy benchmark. All three case interpretations should be positive. The charger complaint changes case prediction to negative, and clause reversal does not correct it. Probabilities are not calibrated confidence.
+\begin{frame}{Diagnostic Failure: Mixed Feature Opinions}
+\small
+\centering
+\includegraphics[width=\textwidth,height=4.8cm,keepaspectratio]{mixed-aspect-diagnostic.png}
+\begin{block}{Observed failure}
+The case is praised, but adding a charger complaint changes its prediction to negative. These are authored diagnostic sentences, not a representative accuracy benchmark.
+\end{block}
+\end{frame}
+
+% Slide: Explanation Stability Across Five Seeds
+% Source: eight saved ABSA examples, five LIME seeds each
+% Seeds 7,21,42,84,123. Two authored mixed-aspect probes and six unlabelled Amazon sentences. Forty LIME fits and eight SHAP explanations. Mean top-five Jaccard compares selected word positions across seed pairs, not coefficient magnitude. Local R-squared is surrogate fit, not classifier accuracy. The maximum original-input LIME residual is 31.9 percentage points.
+\begin{frame}{Explanation Stability Across Five Seeds}
+\small
+\centering
+\includegraphics[width=\textwidth,height=4.6cm,keepaspectratio]{lime-stability.png}
+\begin{block}{Result}
+Eight examples, five seeds and 512 samples per LIME fit. Stable highlighted words do not guarantee a faithful approximation: the largest original-input probability gap is 31.9 percentage points.
+\end{block}
+\end{frame}
+
+% Slide: Completed Work and Review Evidence
+% Sources: four presentation notebooks and saved validation records
+% Notebooks 1-3 are original executed Kaggle downloads. Notebook 4 merges separately executed product results, SHAP/LIME evidence and diagnostics from former notebooks 4-6. All 31 source output blocks and 8 plots in the merged notebook are preserved. The merged file is not a fresh single-kernel run. The original sources remain in a recovery archive.
+\begin{frame}{Completed Work and Review Evidence}
+\small
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{|>{\hsize=0.56017\hsize\raggedright\arraybackslash}X|>{\hsize=1.36929\hsize\raggedright\arraybackslash}X|>{\hsize=1.07054\hsize\raggedright\arraybackslash}X|}\hline
+\textbf{Notebook} & \textbf{Completed work} & \textbf{Saved evidence}\\\hline
+1 & Collection, EDA, product sampling\newline and preprocessing & 600,000 reviews and\newline product-separated splits\\\hline
+2 & Overall sentiment comparison\newline and checkpoint correction & Seven models, test metrics\newline and restoration audits\\\hline
+3 & Aspect sentiment comparison & Five models on a sentence-\newline grouped laptop test set\\\hline
+4, merged & Product results, explanations\newline and diagnostic evaluation & 31 output blocks\newline and 8 plots\\\hline
+\end{tabularx}}
+\par\medskip
+\begin{block}{Delivered Research Artifacts}
+Retained trained models, comparison tables, estimated aspect ratings, product reports and executed notebooks. The research code has 31 passing checks.
+\end{block}
+\end{frame}
+
+% Slide: Limitations and Further Research
+% Sources: recorded experiments and implementation review
+% No Amazon human aspect labels or buying-recommendation gold standard has been completed. Do not present classification accuracy as summary faithfulness or real buying-decision accuracy. Further work is research only; no app is planned.
+\begin{frame}{Limitations and Further Research}
+\small
+\begin{itemize}
+\item Star ratings provide proxy labels, and neutral sentiment remains difficult.
+\item Laptop ABSA scores do not establish accuracy on Amazon phone-accessory aspects.
+\item Keyword matches and mixed-feature sentences can assign opinions to the wrong feature.
+\item Estimated ratings and verdict thresholds lack calibration against human judgements.
+\item LIME approximations can differ substantially from the original prediction.
+\end{itemize}
+\begin{block}{Further Research}
+Preserve negation in classical text. Improve feature context matching. Repeat model comparisons across seeds and independently validate domain transfer.
+\end{block}
+\end{frame}
+
+% Slide: Conclusion
+% Sources: corrected sentiment, ABSA and product evaluations
+% The final project is a research pipeline with traceable evaluations and report outputs. RoBERTa leads both classification comparisons. DistilBERT remains the saved smaller model. Distinguish overall sentiment, laptop ABSA evaluation and unvalidated Amazon feature transfer.
+\begin{frame}{Conclusion}
+\small
+\begin{block}{Final Findings}
+600,000 prepared reviews support a reproducible product-report pipeline.\newline RoBERTa leads: 88.07\% Amazon sentiment accuracy and 78.81\% laptop ABSA accuracy.\newline Retained DistilBERT: 86.36\% sentiment accuracy and 72.88\% laptop ABSA accuracy.\newline SHAP/LIME and diagnostic probes reveal useful evidence and clear limitations.
+\end{block}
+{\bfseries Thank You!}\par\medskip
+Questions and suggestions are welcome.\par\medskip
+\end{frame}
+
+% Slide: Selected References
+% Primary sources; full URLs also appear in speaker notes
+% Amazon dataset https://amazon-reviews-2023.github.io/ ; SemEval https://aclanthology.org/S14-2004/ ; DistilBERT https://arxiv.org/abs/1910.01108 ; SHAP https://arxiv.org/abs/1705.07874 ; LIME https://arxiv.org/abs/1602.04938 ; Davoodi https://doi.org/10.1007/s10660-025-09948-4 ; Boytsov https://aclanthology.org/2025.emnlp-industry.31/ ; Li https://aclanthology.org/2025.findings-acl.1273/
+\begin{frame}{Selected References}
+\small
+{\scriptsize [1] Amazon Reviews 2023, McAuley Lab.\newline amazon-reviews-2023.github.io}\par\smallskip
+{\scriptsize [2] Pontiki et al. (2014). SemEval-2014 Task 4: Aspect Based Sentiment Analysis.\newline ACL Anthology: S14-2004.}\par\smallskip
+{\scriptsize [3] Sanh et al. (2019). DistilBERT, a distilled version of BERT.\newline arXiv:1910.01108.}\par\smallskip
+{\scriptsize [4] Lundberg and Lee (2017). A Unified Approach to Interpreting Model Predictions.\newline arXiv:1705.07874.}\par\smallskip
+{\scriptsize [5] Ribeiro, Singh and Guestrin (2016). Why Should I Trust You?\newline Explaining the Predictions of Any Classifier. arXiv:1602.04938.}\par\smallskip
+{\scriptsize [6] Davoodi, Mezei and Heikkila (2025/2026). E-commerce aspect sentiment classification.\newline DOI:10.1007/s10660-025-09948-4.}\par\smallskip
+{\scriptsize [7] Boytsov et al. (2025). End-to-End Aspect-Guided Review Summarization at Scale.\newline EMNLP Industry. DOI:10.18653/v1/2025.emnlp-industry.31.}\par\smallskip
+{\scriptsize [8] Li et al. (2025). Decomposed Opinion Summarization with Verified Aspect-Aware Modules.\newline ACL Findings. DOI:10.18653/v1/2025.findings-acl.1273.}\par\smallskip
+\end{frame}
+\end{document}
