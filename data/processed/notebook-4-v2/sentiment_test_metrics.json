@@ -1,0 +1,43 @@
+{
+  "reviews": 60000,
+  "device": "cuda",
+  "accuracy": 0.8635833333333334,
+  "macro_f1": 0.7029450348345785,
+  "per_class": {
+    "negative": {
+      "precision": 0.7569596858033961,
+      "recall": 0.7892328074190051,
+      "f1-score": 0.7727594339622641,
+      "support": 8303.0
+    },
+    "neutral": {
+      "precision": 0.3091851654924897,
+      "recall": 0.5475517890772128,
+      "f1-score": 0.3952085634185711,
+      "support": 4248.0
+    },
+    "positive": {
+      "precision": 0.9798265632131447,
+      "recall": 0.9048873527366225,
+      "f1-score": 0.9408671071229004,
+      "support": 47449.0
+    },
+    "accuracy": 0.8635833333333334,
+    "macro avg": {
+      "precision": 0.6819904715030102,
+      "recall": 0.7472239830776135,
+      "f1-score": 0.7029450348345785,
+      "support": 60000.0
+    },
+    "weighted avg": {
+      "precision": 0.9015040908689699,
+      "recall": 0.8635833333333334,
+      "f1-score": 0.8789711820577545,
+      "support": 60000.0
+    }
+  },
+  "saved_version3_accuracy": 0.8635833333333334,
+  "saved_version3_macro_f1": 0.7029450348345785,
+  "accuracy_difference": 0.0,
+  "macro_f1_difference": 0.0
+}
