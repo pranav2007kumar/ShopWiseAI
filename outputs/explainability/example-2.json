@@ -1,0 +1,247 @@
+{
+  "task": "sentiment",
+  "text": "The charger does not work and gets very hot.",
+  "fixed_aspect": null,
+  "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-2-v3\\distilbert-sentiment",
+  "device": "cpu",
+  "class_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "predicted_class": "negative",
+  "probabilities": {
+    "negative": 0.86875319480896,
+    "neutral": 0.12755081057548523,
+    "positive": 0.003695924300700426
+  },
+  "explained_class": "negative",
+  "strict_restore": {
+    "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-2-v3\\distilbert-sentiment",
+    "tensor_keys_restored": 104,
+    "legacy_keys_renamed": {
+      "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+      "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+    },
+    "strict_restore": true
+  },
+  "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+  "shap": {
+    "method": "Partition SHAP (hierarchical Owen values)",
+    "units": "Class-probability contributions",
+    "mask_token": "[MASK]",
+    "collapse_mask_token": false,
+    "max_evals": 128,
+    "baseline": [
+      0.3372294008731842,
+      0.34546107053756714,
+      0.31730952858924866
+    ],
+    "reconstructed_probability": [
+      0.86875319480896,
+      0.12755081057548523,
+      0.0036959243007004816
+    ],
+    "additivity_residual": [
+      0.0,
+      0.0,
+      5.551115123125783e-17
+    ],
+    "seconds": 3.909514900005888,
+    "features": [
+      {
+        "index": 0,
+        "token": "",
+        "weight": 0.0049485089257359505,
+        "all_class_weights": [
+          0.0049485089257359505,
+          -0.0013449476100504398,
+          -0.003603566059609875
+        ]
+      },
+      {
+        "index": 1,
+        "token": "The ",
+        "weight": 0.0049485089257359505,
+        "all_class_weights": [
+          0.0049485089257359505,
+          -0.0013449476100504398,
+          -0.003603566059609875
+        ]
+      },
+      {
+        "index": 2,
+        "token": "charge",
+        "weight": 0.030904737301170826,
+        "all_class_weights": [
+          0.030904737301170826,
+          -0.01585380034521222,
+          -0.015050931979203597
+        ]
+      },
+      {
+        "index": 3,
+        "token": "r ",
+        "weight": 0.030904737301170826,
+        "all_class_weights": [
+          0.030904737301170826,
+          -0.01585380034521222,
+          -0.015050931979203597
+        ]
+      },
+      {
+        "index": 4,
+        "token": "does ",
+        "weight": 0.02837554458528757,
+        "all_class_weights": [
+          0.02837554458528757,
+          0.007834116229787469,
+          -0.036209646073984914
+        ]
+      },
+      {
+        "index": 5,
+        "token": "not ",
+        "weight": 0.16614076495170593,
+        "all_class_weights": [
+          0.16614076495170593,
+          -0.07778941723518074,
+          -0.08835135419212747
+        ]
+      },
+      {
+        "index": 6,
+        "token": "work ",
+        "weight": 0.13633998576551676,
+        "all_class_weights": [
+          0.13633998576551676,
+          -0.08748274156823754,
+          -0.04885726131033152
+        ]
+      },
+      {
+        "index": 7,
+        "token": "and ",
+        "weight": 0.06489788182079792,
+        "all_class_weights": [
+          0.06489788182079792,
+          -0.05609853100031614,
+          -0.008799334056675434
+        ]
+      },
+      {
+        "index": 8,
+        "token": "gets ",
+        "weight": 0.023196329983572166,
+        "all_class_weights": [
+          0.023196329983572166,
+          0.01670817006379366,
+          -0.03990450730392089
+        ]
+      },
+      {
+        "index": 9,
+        "token": "very ",
+        "weight": 0.003994350942472617,
+        "all_class_weights": [
+          0.003994350942472617,
+          0.01353620458394289,
+          -0.017530573958841465
+        ]
+      },
+      {
+        "index": 10,
+        "token": "hot",
+        "weight": 0.022607692206899326,
+        "all_class_weights": [
+          0.022607692206899326,
+          0.008548717945814133,
+          -0.031156388538268704
+        ]
+      },
+      {
+        "index": 11,
+        "token": ".",
+        "weight": 0.014264855533838272,
+        "all_class_weights": [
+          0.014264855533838272,
+          -0.008769305422902107,
+          -0.005495544173754752
+        ]
+      },
+      {
+        "index": 12,
+        "token": "",
+        "weight": -1.043081283569336e-07,
+        "all_class_weights": [
+          -1.043081283569336e-07,
+          2.2351741790771484e-08,
+          1.3969838619232178e-09
+        ]
+      }
+    ]
+  },
+  "lime": {
+    "method": "LIME text with position-specific words",
+    "units": "Local surrogate probability coefficients",
+    "seed": 42,
+    "samples": 512,
+    "num_features": 12,
+    "mask_token": "[MASK]",
+    "aspect_perturbed": false,
+    "local_r_squared": 0.8440041915282026,
+    "intercept": 0.19494989799574403,
+    "surrogate_prediction": 0.8011684432883847,
+    "original_prediction_residual": -0.0675847515205753,
+    "seconds": 9.391061000002082,
+    "features": [
+      {
+        "index": 3,
+        "token": "not",
+        "weight": 0.2756409501038493
+      },
+      {
+        "index": 4,
+        "token": "work",
+        "weight": 0.19867948111928957
+      },
+      {
+        "index": 1,
+        "token": "charger",
+        "weight": 0.04565966646390378
+      },
+      {
+        "index": 5,
+        "token": "and",
+        "weight": 0.04131855938410885
+      },
+      {
+        "index": 6,
+        "token": "gets",
+        "weight": 0.04043545518217528
+      },
+      {
+        "index": 8,
+        "token": "hot",
+        "weight": 0.0333629995956315
+      },
+      {
+        "index": 7,
+        "token": "very",
+        "weight": -0.03164159105329662
+      },
+      {
+        "index": 2,
+        "token": "does",
+        "weight": 0.008877227887124754
+      },
+      {
+        "index": 0,
+        "token": "The",
+        "weight": -0.006114203390145796
+      }
+    ]
+  },
+  "weights_sha256": "5f00cc4979badf3c28acc263fbf81ec62ff2b65175a2df66edf45ede851f22a0",
+  "example_type": "Demonstration sentence; not a benchmark observation"
+}

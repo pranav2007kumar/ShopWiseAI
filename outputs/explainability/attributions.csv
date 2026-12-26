@@ -1,0 +1,90 @@
+﻿example,task,aspect,explained_class,method,index,token,weight
+1,sentiment,,positive,shap,0,,-0.0012984313070774078
+1,sentiment,,positive,shap,1,The ,0.0037758387625217438
+1,sentiment,,positive,shap,2,case ,0.026257775723934174
+1,sentiment,,positive,shap,3,fits ,0.09072580933570862
+1,sentiment,,positive,shap,4,perfectly ,0.17438911646604538
+1,sentiment,,positive,shap,5,and ,0.11141816526651382
+1,sentiment,,positive,shap,6,feels ,0.02209147810935974
+1,sentiment,,positive,shap,7,sturdy,0.22503990679979324
+1,sentiment,,positive,shap,8,.,0.01324412226676941
+1,sentiment,,positive,shap,9,,0.0
+1,sentiment,,positive,lime,6,sturdy,0.22748807414071331
+1,sentiment,,positive,lime,3,perfectly,0.20313653392551456
+1,sentiment,,positive,lime,2,fits,0.12173377245705161
+1,sentiment,,positive,lime,4,and,0.11721612623284589
+1,sentiment,,positive,lime,1,case,0.06108139598503318
+1,sentiment,,positive,lime,0,The,0.03444395223758592
+1,sentiment,,positive,lime,5,feels,0.023777462662227442
+2,sentiment,,negative,shap,0,,0.0049485089257359505
+2,sentiment,,negative,shap,1,The ,0.0049485089257359505
+2,sentiment,,negative,shap,2,charge,0.030904737301170826
+2,sentiment,,negative,shap,3,r ,0.030904737301170826
+2,sentiment,,negative,shap,4,does ,0.02837554458528757
+2,sentiment,,negative,shap,5,not ,0.16614076495170593
+2,sentiment,,negative,shap,6,work ,0.13633998576551676
+2,sentiment,,negative,shap,7,and ,0.06489788182079792
+2,sentiment,,negative,shap,8,gets ,0.023196329983572166
+2,sentiment,,negative,shap,9,very ,0.003994350942472617
+2,sentiment,,negative,shap,10,hot,0.022607692206899326
+2,sentiment,,negative,shap,11,.,0.014264855533838272
+2,sentiment,,negative,shap,12,,-1.043081283569336e-07
+2,sentiment,,negative,lime,3,not,0.2756409501038493
+2,sentiment,,negative,lime,4,work,0.19867948111928957
+2,sentiment,,negative,lime,1,charger,0.04565966646390378
+2,sentiment,,negative,lime,5,and,0.04131855938410885
+2,sentiment,,negative,lime,6,gets,0.04043545518217528
+2,sentiment,,negative,lime,8,hot,0.0333629995956315
+2,sentiment,,negative,lime,7,very,-0.03164159105329662
+2,sentiment,,negative,lime,2,does,0.008877227887124754
+2,sentiment,,negative,lime,0,The,-0.006114203390145796
+3,absa,case,negative,shap,0,,0.002813052386045456
+3,absa,case,negative,shap,1,The ,0.03642401471734047
+3,absa,case,negative,shap,2,case ,0.008270024011532467
+3,absa,case,negative,shap,3,fits ,0.004263571153084437
+3,absa,case,negative,shap,4,perfectly,0.006894926230112712
+3,absa,case,negative,shap,5,", ",0.05461694300174713
+3,absa,case,negative,shap,6,but ,0.051193248480558395
+3,absa,case,negative,shap,7,the ,0.03102884627878666
+3,absa,case,negative,shap,8,charge,0.02634261269122362
+3,absa,case,negative,shap,9,r ,0.024149921722710133
+3,absa,case,negative,shap,10,does ,0.049482746204982206
+3,absa,case,negative,shap,11,not ,0.0797191980915765
+3,absa,case,negative,shap,12,work,0.05379626962045828
+3,absa,case,negative,shap,13,.,0.04580080136656761
+3,absa,case,negative,shap,14,,0.0
+3,absa,case,negative,lime,8,not,0.12705881393593588
+3,absa,case,negative,lime,9,work,0.06192071905026578
+3,absa,case,negative,lime,7,does,0.04649486618454148
+3,absa,case,negative,lime,3,perfectly,-0.03820815773958477
+3,absa,case,negative,lime,6,charger,0.0379531458974219
+3,absa,case,negative,lime,1,case,0.03003147654704896
+3,absa,case,negative,lime,2,fits,-0.029875519339090446
+3,absa,case,negative,lime,5,the,0.020971829142264378
+3,absa,case,negative,lime,4,but,-0.010603790074427527
+3,absa,case,negative,lime,0,The,0.006142242199229014
+4,absa,charging,negative,shap,0,,0.0035329235717654226
+4,absa,charging,negative,shap,1,The ,0.03775750827044248
+4,absa,charging,negative,shap,2,case ,0.006359577924013138
+4,absa,charging,negative,shap,3,fits ,0.0032688163220882414
+4,absa,charging,negative,shap,4,perfectly,0.007980781421065331
+4,absa,charging,negative,shap,5,", ",0.055215563625097275
+4,absa,charging,negative,shap,6,but ,0.05933605320751667
+4,absa,charging,negative,shap,7,the ,0.026500197127461433
+4,absa,charging,negative,shap,8,charge,0.0207151398062706
+4,absa,charging,negative,shap,9,r ,0.01899529993534088
+4,absa,charging,negative,shap,10,does ,0.05421544626976053
+4,absa,charging,negative,shap,11,not ,0.08424126465494433
+4,absa,charging,negative,shap,12,work,0.05672465326885382
+4,absa,charging,negative,shap,13,.,0.041458817198872566
+4,absa,charging,negative,shap,14,,1.4901161193847656e-08
+4,absa,charging,negative,lime,8,not,0.13015055449061078
+4,absa,charging,negative,lime,9,work,0.06472397019789886
+4,absa,charging,negative,lime,7,does,0.04445195739495388
+4,absa,charging,negative,lime,3,perfectly,-0.03344931258812549
+4,absa,charging,negative,lime,2,fits,-0.03319661742917873
+4,absa,charging,negative,lime,1,case,0.03254496360459983
+4,absa,charging,negative,lime,6,charger,0.025287942917911737
+4,absa,charging,negative,lime,5,the,0.02297517388098582
+4,absa,charging,negative,lime,0,The,0.009381014212512358
+4,absa,charging,negative,lime,4,but,-0.0044664643773613755

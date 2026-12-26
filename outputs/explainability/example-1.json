@@ -1,0 +1,207 @@
+{
+  "task": "sentiment",
+  "text": "The case fits perfectly and feels sturdy.",
+  "fixed_aspect": null,
+  "model_path": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-2-v3\\distilbert-sentiment",
+  "device": "cpu",
+  "class_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "predicted_class": "positive",
+  "probabilities": {
+    "negative": 0.002615216886624694,
+    "neutral": 0.012925339862704277,
+    "positive": 0.984459400177002
+  },
+  "explained_class": "positive",
+  "strict_restore": {
+    "checkpoint": "E:\\SEM-V\\23AID472-Text Analytics\\ShopWiseAI\\models\\notebook-2-v3\\distilbert-sentiment",
+    "tensor_keys_restored": 104,
+    "legacy_keys_renamed": {
+      "distilbert.embeddings.LayerNorm.beta": "distilbert.embeddings.LayerNorm.bias",
+      "distilbert.embeddings.LayerNorm.gamma": "distilbert.embeddings.LayerNorm.weight"
+    },
+    "strict_restore": true
+  },
+  "scope": "Local model probability attribution; not product-verdict attribution or proof of correctness.",
+  "shap": {
+    "method": "Partition SHAP (hierarchical Owen values)",
+    "units": "Class-probability contributions",
+    "mask_token": "[MASK]",
+    "collapse_mask_token": false,
+    "max_evals": 128,
+    "baseline": [
+      0.3390154540538788,
+      0.3421689569950104,
+      0.3188156187534332
+    ],
+    "reconstructed_probability": [
+      0.002615216886624694,
+      0.012925339862704277,
+      0.984459400177002
+    ],
+    "additivity_residual": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seconds": 17.706091600004584,
+    "features": [
+      {
+        "index": 0,
+        "token": "",
+        "weight": -0.0012984313070774078,
+        "all_class_weights": [
+          -0.00025413006369490176,
+          0.0015525269554927945,
+          -0.0012984313070774078
+        ]
+      },
+      {
+        "index": 1,
+        "token": "The ",
+        "weight": 0.0037758387625217438,
+        "all_class_weights": [
+          -0.0013144957920303568,
+          -0.0024613585555925965,
+          0.0037758387625217438
+        ]
+      },
+      {
+        "index": 2,
+        "token": "case ",
+        "weight": 0.026257775723934174,
+        "all_class_weights": [
+          -0.01783765027357731,
+          -0.008420133031904697,
+          0.026257775723934174
+        ]
+      },
+      {
+        "index": 3,
+        "token": "fits ",
+        "weight": 0.09072580933570862,
+        "all_class_weights": [
+          -0.05074208202131558,
+          -0.03998372261412442,
+          0.09072580933570862
+        ]
+      },
+      {
+        "index": 4,
+        "token": "perfectly ",
+        "weight": 0.17438911646604538,
+        "all_class_weights": [
+          -0.07426335298805498,
+          -0.10012577683664858,
+          0.17438911646604538
+        ]
+      },
+      {
+        "index": 5,
+        "token": "and ",
+        "weight": 0.11141816526651382,
+        "all_class_weights": [
+          -0.044918261643033475,
+          -0.06649989634752274,
+          0.11141816526651382
+        ]
+      },
+      {
+        "index": 6,
+        "token": "feels ",
+        "weight": 0.02209147810935974,
+        "all_class_weights": [
+          -0.015228435469907708,
+          -0.0068630570895038545,
+          0.02209147810935974
+        ]
+      },
+      {
+        "index": 7,
+        "token": "sturdy",
+        "weight": 0.22503990679979324,
+        "all_class_weights": [
+          -0.12440407865506131,
+          -0.1006358465529047,
+          0.22503990679979324
+        ]
+      },
+      {
+        "index": 8,
+        "token": ".",
+        "weight": 0.01324412226676941,
+        "all_class_weights": [
+          -0.0074377502605784684,
+          -0.005806353059597313,
+          0.01324412226676941
+        ]
+      },
+      {
+        "index": 9,
+        "token": "",
+        "weight": 0.0,
+        "all_class_weights": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "lime": {
+    "method": "LIME text with position-specific words",
+    "units": "Local surrogate probability coefficients",
+    "seed": 42,
+    "samples": 512,
+    "num_features": 12,
+    "mask_token": "[MASK]",
+    "aspect_perturbed": false,
+    "local_r_squared": 0.858882116456043,
+    "intercept": 0.3084654232317716,
+    "surrogate_prediction": 1.0973427408727434,
+    "original_prediction_residual": 0.11288334069574146,
+    "seconds": 10.516543200006709,
+    "features": [
+      {
+        "index": 6,
+        "token": "sturdy",
+        "weight": 0.22748807414071331
+      },
+      {
+        "index": 3,
+        "token": "perfectly",
+        "weight": 0.20313653392551456
+      },
+      {
+        "index": 2,
+        "token": "fits",
+        "weight": 0.12173377245705161
+      },
+      {
+        "index": 4,
+        "token": "and",
+        "weight": 0.11721612623284589
+      },
+      {
+        "index": 1,
+        "token": "case",
+        "weight": 0.06108139598503318
+      },
+      {
+        "index": 0,
+        "token": "The",
+        "weight": 0.03444395223758592
+      },
+      {
+        "index": 5,
+        "token": "feels",
+        "weight": 0.023777462662227442
+      }
+    ]
+  },
+  "weights_sha256": "5f00cc4979badf3c28acc263fbf81ec62ff2b65175a2df66edf45ede851f22a0",
+  "example_type": "Demonstration sentence; not a benchmark observation"
+}
