@@ -1,62 +1,46 @@
 # ShopWiseAI
 
-<div align="center">
+An explainable, aspect-level NLP framework for analyzing large-scale Amazon product reviews (**Overall Sentiment**, **Aspect Sentiment**, **Estimated Feature Ratings**, and **SHAP/LIME Explanations**).
 
-**Turn raw customer reviews into transparent sentiment, aspect-level ratings, product verdicts, and SHAP/LIME explanations.**
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.7.1-EE4C2C?logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-5.15.0-FFD21E?logo=huggingface&logoColor=black)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-1.9.0-F7931E?logo=scikitlearn&logoColor=white)
+![XAI](https://img.shields.io/badge/XAI-SHAP%20%7C%20LIME-6C47FF)
+![Reviews](https://img.shields.io/badge/Amazon%20Reviews-600%2C000-00b4d8)
 
-[![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.7.1-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)
-[![Transformers](https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/docs/transformers)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9.0-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
-[![SHAP](https://img.shields.io/badge/XAI-SHAP-6C47FF?style=for-the-badge)](https://shap.readthedocs.io)
-[![LIME](https://img.shields.io/badge/XAI-LIME-2D3748?style=for-the-badge)](https://github.com/marcotcr/lime)
+**ShopWiseAI** evaluates classical and transformer models across **600,000 English Amazon reviews** (product-disjoint splits) and **2,313 SemEval laptop ABSA pairs** (sentence-grouped splits). On the held-out test sets, **RoBERTa-base** leads overall sentiment (**88.07% accuracy / 0.7250 macro-F1**) and ABSA (**78.81% / 0.7748**), while the faster retained **DistilBERT** models (**86.36% / 0.7029** and **72.88% / 0.7160**) process **60,000 test reviews** across **200 products** into **78,968 aspect mentions**, **1,958 estimated 1–5 feature ratings**, and rule-based product verdicts (**52 Recommended, 136 Mixed, 12 Avoid**) paired with audited SHAP and LIME explanations.
 
-</div>
-
----
-
-## 🎯 Overview
-
-ShopWiseAI is a research framework for explainable product review analysis. Instead of reducing thousands of opinions to a single average star score, it decomposes reviews into:
-- **Overall Sentiment Classification**: Benchmarking classical (VADER, TF-IDF + LogReg/SVM) and fine-tuned transformer models (DistilBERT, BERT, RoBERTa) on 600,000 Amazon reviews with product-disjoint splits.
-- **Aspect-Based Sentiment Analysis (ABSA)**: Leak-free sentence-grouped evaluation on SemEval laptop gold labels across classical and transformer architectures.
-- **Estimated Feature Ratings & Verdicts**: Converting predicted aspect sentiment counts into 1–5 feature ratings and deterministic product verdicts (`Recommended`, `Mixed`, `Avoid`).
-- **Explainability & Diagnostics**: SHAP and LIME attributions, mixed-aspect probes, LIME seed-stability analysis, and an offline human-annotation pilot form.
-
-> **No app is planned or included.** This repository contains the research codebase, executed notebooks, benchmark tables, graphs, and reports.
+> **No app is planned or included.** This repository contains the research codebase, executed notebooks, benchmark tables, graphs, and validation reports.
 
 ---
 
-## ✅ What ShopWiseAI Does
+## 🔭 Project Overview
 
-```text
-┌────────────────────────────────────────────────────────────────────────────┐
-│                           SHOPWISEAI PIPELINE                              │
-│                                                                            │
-│   Raw Customer Reviews (600,000 Amazon  +  2,313 SemEval Laptop)           │
-│           │                                                                │
-│           ▼                                                                │
-│   ┌───────────────────┐    ┌────────────────────┐    ┌──────────────────┐  │
-│   │  Split Validation │───▶│  Overall Sentiment │───▶│  ABSA Aspect     │  │
-│   │  (Product/Sent.   │    │  (VADER, TF-IDF,   │    │  Extraction &    │  │
-│   │   Disjoint)       │    │   BERT/RoBERTa)    │    │  Polarity        │  │
-│   └───────────────────┘    └────────────────────┘    └────────┬─────────┘  │
-│                                                               │            │
-│           ┌───────────────────────────────────────────────────┘            │
-│           ▼                                                                │
-│   ┌───────────────────┐    ┌────────────────────┐    ┌──────────────────┐  │
-│   │  1–5 Feature      │    │  Product Verdicts  │    │  SHAP & LIME     │  │
-│   │  Rating Estimates │    │  (Rec / Mixed /    │    │  Attributions &  │  │
-│   │  (1,958 pairs)    │    │   Avoid Rules)     │    │  Stability Tests │  │
-│   └───────────────────┘    └────────────────────┘    └──────────────────┘  │
-└────────────────────────────────────────────────────────────────────────────┘
-```
+A single average star rating hides what customers actually like or dislike about a product. A review such as *"The case looks nice, but the battery is terrible"* mixes praise and criticism that a coarse rating or document-level sentiment score collapses into one label.
+
+- **The Problem:** Overall star averages conceal feature-level defects, class-imbalanced accuracy hides weak neutral predictions (always predicting positive achieves **79.08% accuracy**), random splits leak product or sentence patterns across partitions, and black-box transformer predictions rarely show *which words* drove a verdict—or whether those explanations are stable and faithful.
+- **The ShopWiseAI Solution:** A leak-free, end-to-end research pipeline that pairs **product-disjoint** and **sentence-grouped** evaluation with **strict checkpoint restoration audits**, **aspect-level aggregation and deterministic verdict rules**, and **multi-seed SHAP/LIME diagnostic validation** that exposes model failures instead of hiding them.
+
+### **Key Innovations**
+- **Leak-Free Partitioning:** Enforces zero product overlap across Amazon partitions (`480k / 60k / 60k` reviews; `1,600 / 200 / 200` products) and zero normalized-sentence overlap across SemEval laptop splits (`1,629 / 330 / 354` examples).
+- **Strict Checkpoint Restoration Audits:** Normalizes legacy `LayerNorm` parameter names and verifies every tensor on reload (**DistilBERT: 104**, **BERT: 201**, **RoBERTa: 201**) with pinned SHA-256 hashes.
+- **Balanced Sentiment & ABSA Benchmarking:** Evaluates **7 overall sentiment models** and **5 ABSA models** using **macro-F1** and **neutral-class F1** alongside accuracy to defeat majority-class bias.
+- **Deterministic Product Summaries:** Aggregates **78,968 predicted aspect mentions** into **1,958 estimated 1–5 feature ratings** and transparent `Recommended` / `Mixed` / `Avoid` rules across **200 held-out products**.
+- **Audited Explainability (SHAP + LIME):** Combines **Partition SHAP** (verified numerical additivity down to `0.00e+00` error) with **5-seed LIME stability tests** (**40 fits**) and **14 authored mixed-aspect probes** to quantify both fidelity and cross-aspect confusion.
 
 ---
 
 ## 🏛️ System Architecture
 
-### End-to-End Research & Explainability Architecture
+| Phase | Module | Technology / Method | Function |
+| :--- | :--- | :--- | :--- |
+| **1** | **Data Engineering** | Product-Disjoint & Sentence-Grouped Splits | Eliminates product and duplicate-sentence leakage (`600k` Amazon + `2,313` SemEval) |
+| **2** | **Sentiment Modeling** | VADER, TF-IDF (LogReg/SVM), DistilBERT, BERT, RoBERTa | Benchmarks 7 overall sentiment models on star-derived 3-class labels |
+| **3** | **Aspect Modeling** | VADER, Aspect SVM, DistilBERT, BERT, RoBERTa | Benchmarks 5 ABSA models on gold SemEval laptop aspect sentiment |
+| **4** | **Checkpoint Audits** | `src/checkpoints.py` | Enforces strict tensor restoration and SHA-256 hash verification |
+| **5** | **Aggregation & Verdicts** | `src/aspects.py`, `src/verdict.py` | Converts `78,968` mentions into `1–5` feature ratings and rule-based verdicts |
+| **6** | **XAI & Diagnostics** | Partition SHAP, LIME, Probes (`src/explainability.py`) | Explains token attributions, tests 5-seed stability, and exposes feature confusion |
 
 ```mermaid
 flowchart LR
@@ -93,21 +77,135 @@ flowchart LR
 ### How a Review Is Analyzed
 
 ```text
-Input Review: "The case looks great, but the battery dies in two hours."
+Input Review: "The case looks nice, but the battery is terrible."
         │
-        ├─▶ Overall Sentiment Model (DistilBERT)
-        │         └─▶ Polarity probabilities (Negative / Neutral / Positive)
+        ├─▶ Overall Sentiment (DistilBERT)
+        │         └─▶ Negative / Neutral / Positive probabilities
         │
-        ├─▶ Aspect Matcher + ABSA Model (DistilBERT-ABSA)
+        ├─▶ Aspect Matcher + ABSA (DistilBERT-ABSA)
         │         ├─▶ Aspect: "case"    → Positive
         │         └─▶ Aspect: "battery" → Negative
         │
-        ├─▶ Product Aggregation & Verdict Rules
-        │         └─▶ 1–5 estimated aspect ratings + Recommended / Mixed / Avoid
+        ├─▶ Aggregation & Verdict Rules
+        │         └─▶ Estimated 1–5 feature ratings + Recommended / Mixed / Avoid
         │
-        └─▶ Explainability Engine (SHAP & LIME)
-                  └─▶ Token-level attribution plot + stability diagnostics
+        └─▶ Explainability Engine (Partition SHAP & LIME)
+                  └─▶ Token attributions + reconstruction & surrogate R² checks
 ```
+
+---
+
+## 🧠 Deep Dive: Why Each Component Is Used
+
+### **1. Leak-Free Data Partitioning (`src/data_validation.py`)**
+- **Input:** `600,000` English Amazon reviews (`2,000` products, `300` reviews each) and `2,313` SemEval laptop aspect examples (conflict labels excluded).
+- **Design:** Amazon is split by **product ID** (`1,600 / 200 / 200` products); SemEval is split by **normalized sentence** (`1,629 / 330 / 354` rows).
+- **Why It Matters:** Naive random splits allow reviews of the same product or near-identical sentences to appear in both training and test sets, artificially inflating scores. Grouping guarantees every reported test metric reflects unseen products and unseen sentences.
+
+### **2. Checkpoint Auditing & Model Retention (`src/checkpoints.py`)**
+- **Input:** Fine-tuned checkpoints for DistilBERT, BERT, and RoBERTa across both sentiment and ABSA tasks.
+- **Design:** Normalizes legacy `LayerNorm` tensor names prior to loading and verifies strict full-model restoration (**104 / 201 / 201** tensors) alongside SHA-256 weight verification.
+- **Why DistilBERT Was Retained Over RoBERTa:** Although RoBERTa achieves the highest accuracy and macro-F1 on both tasks, DistilBERT offers nearly **2× faster batched GPU inference** (`3.19 ms/review` vs. `5.74 ms/review`) with a compact checkpoint, making downstream processing of all `60,000` test reviews practical (**645.4 s** total run). All benchmark comparison weights for BERT and RoBERTa remain documented in the notebooks and tables.
+
+### **3. Aspect-Based Ratings & Rule-Based Verdicts (`src/aspects.py`, `src/verdict.py`)**
+- **Input:** Sentence/aspect pairs matched from Amazon test reviews and classified by DistilBERT-ABSA.
+- **Design:** Aggregates predicted positive/neutral/negative counts per product and aspect into estimated **1–5 feature ratings** and deterministic verdict bands (`Recommended`, `Mixed`, `Avoid`).
+- **Why Deterministic Rules?** Unlike opaque neural recommenders, explicit count-based rules make every verdict directly auditable back to the underlying review evidence and let readers inspect mention volume before trusting a label.
+
+### **4. Explainability & Failure Diagnostics (`src/explainability.py`)**
+- **Input:** Saved DistilBERT sentiment and ABSA models (`[MASK]` token perturbation; `128` evaluations for Partition SHAP; `512` samples, `12` features for LIME).
+- **Design:** Computes hierarchical Owen values (Partition SHAP) and local linear surrogates (LIME), then stress-tests them with **5 random seeds** (`7, 21, 42, 84, 123`) and **14 authored mixed-aspect probes**.
+- **Why Audit the Explanations Too?** A single pretty bar chart can mislead. Testing multiple seeds reveals ranking instability and original-input surrogate error (up to **31.9 percentage points** for aspect `case`), while mixed-aspect probes catch cross-aspect sentiment leakage directly.
+
+---
+
+## 📊 Performance Results & Visualizations
+
+### Overall Sentiment Comparison (60,000 Held-Out Reviews)
+
+| Model | Accuracy | Macro-F1 | Neutral F1 | Batched ms/review | Device |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **RoBERTa-base** | **88.07%** | **0.7250** | **0.4393** | 5.7437 | cuda |
+| BERT-base | 87.16% | 0.7112 | 0.4095 | 6.4016 | cuda |
+| DistilBERT *(retained)* | 86.36% | 0.7029 | 0.3952 | 3.1886 | cuda |
+| TF-IDF LogReg | 80.65% | 0.6296 | 0.3216 | 0.0289 | cpu |
+| TF-IDF SVM | 84.49% | 0.6265 | 0.2774 | 0.0304 | cpu |
+| RoBERTa Zero-Shot | 81.63% | 0.6003 | 0.1928 | 8.7493 | cuda |
+| VADER | 76.86% | 0.4988 | 0.1197 | 0.3083 | cpu |
+
+> **Why every metric tells a different story:**
+> - **Why Accuracy Alone Misleads:** Always predicting `positive` yields **79.08% accuracy** due to class skew. `VADER` (`76.86%`) actually trails that trivial baseline, which is why **macro-F1** is tracked alongside accuracy.
+> - **Why `TF-IDF LogReg` Beats `SVM` on Macro-F1:** `SVM` scores **+3.84 pp higher accuracy** (`84.49%` vs. `80.65%`) by favoring majority classes, while `LogReg` handles the minority `neutral` class better (**0.3216** vs. **0.2774** neutral F1), lifting macro-F1.
+> - **Why Neutral Remains Hardest:** Even the best fine-tuned model (`RoBERTa-base`) reaches only **0.4393 neutral F1** because 3-star reviews often combine praise and complaints in one text.
+> - **Why Throughput Is Not a Controlled Speedup:** Classical models ran on CPU and transformers on GPU with different training budgets (`480k` full train vs. `100k` sample). Numbers reflect recorded runs, not controlled single-review latency benchmarks.
+
+### Aspect-Based Sentiment Comparison (SemEval Laptop Test Split, 354 Examples)
+
+| Model | Accuracy | Macro-F1 |
+| :--- | :---: | :---: |
+| **RoBERTa-base-ABSA** | **78.81%** | **0.7748** |
+| BERT-base-ABSA | 73.45% | 0.7193 |
+| DistilBERT-ABSA *(retained)* | 72.88% | 0.7160 |
+| TF-IDF + SVM (aspect-aware) | 70.06% | 0.6586 |
+| VADER (sentence-level) | 62.43% | 0.5918 |
+
+> **Why transformer ABSA beats lexicon and SVM baselines:**
+> - `VADER` scores lowest (**62.43% / 0.5918**) because it is **aspect-agnostic**—it outputs one polarity for the whole sentence regardless of which feature is queried.
+> - `DistilBERT-ABSA` outperforms the aspect-aware SVM (**+5.74 pp macro-F1**) by modeling contextual links between opinion words and the target aspect, and lands close to `BERT-base-ABSA` (**0.7160** vs. **0.7193**) at lower inference cost.
+> - **Domain caveat:** These scores measure **laptop-domain** gold labels (`354` test rows), not Amazon-domain aspect accuracy.
+
+---
+
+### **1. Error & Negation Analysis (Why Context Matters)**
+On a seed-42 diagnostic slice of **10,000 Amazon test reviews**, **DistilBERT** and **TF-IDF Logistic Regression** behave very differently on negated phrasing:
+- **Both correct:** `7,628` reviews | **Both wrong:** `925` reviews
+- **Only DistilBERT correct:** `1,006` reviews vs. **Only LogReg correct:** `441` reviews
+- **Negation Slice (`3,193` reviews):** DistilBERT reaches **77.26% accuracy** vs. **69.93%** for Logistic Regression (**+7.33 pp**).
+- **Why?** Bag-of-words n-grams treat negation words loosely when separated from sentiment adjectives (e.g., *"does not hold a charge well at all"*), whereas self-attention links negation scope directly to the affected predicate. This is an observational slice on star-derived labels, not a causal proof.
+
+### **2. Mixed-Aspect Diagnostic (Why Feature Confusion Happens)**
+To test whether a laptop-trained ABSA model separates conflicting opinions in a single Amazon-style sentence, we ran **14 authored mixed-feature probes** (**4 of 14** disagreed with expected labels):
+- **Isolated clause:** *"The case fits perfectly."* → `case`: **positive** (negative probability **6.3%**)
+- **Mixed sentence:** *"The case fits perfectly, but the charger does not work."* → `case`: **negative** (negative probability jumps to **85.6%**)
+- **Reversed order:** *"The charger does not work, but the case fits perfectly."* → `case`: **negative** (**86.6%**)
+- **Why it happens:** Even though the aspect term `case` is explicitly fixed, strong negative cues from the unrelated `charger` clause bleed into the representation. The battery/screen probe showed a similar issue, and *"The battery lasts all day."* alone was predicted `neutral`—highlighting both cross-aspect interference and domain-shift sensitivity from laptop training data.
+
+![Mixed-Aspect Diagnostic](outputs/visualizations/mixed_aspect_diagnostic.png)
+
+### **3. LIME Seed Stability & Fidelity (Why One Explanation Isn't Enough)**
+We ran **40 LIME fits** across **8 ABSA examples** (2 authored probes + 6 real unlabeled Amazon sentences) using **5 random seeds** (`7, 21, 42, 84, 123`), alongside **8 Partition SHAP** checks:
+- **Top-five Jaccard overlap** ranges from **0.652** (`screen`) to **1.000** (`battery`, `price`, `quality`), with high signed weight cosine similarity (**0.906–0.999**).
+- **Why high `R²` can still mislead:** Local surrogate `R²` sits between **0.642** (`battery`) and **0.928** (`quality`), yet the **maximum probability discrepancy at the original input** reaches **31.9 percentage points** for aspect `case` (and **31.0 pp** for `charging`)—versus just **0.4 pp** for `quality`.
+- **Takeaway:** Reasonable local `R²` and stable word rankings do **not** guarantee a faithful probability approximation at the unperturbed sentence. By contrast, Partition SHAP achieved **0.00e+00** maximum numerical reconstruction error (additivity check only—not a proof of semantic correctness).
+
+![LIME Seed Stability](outputs/visualizations/lime_stability.png)
+
+### **4. Explainable AI Attributions (SHAP vs. LIME)**
+Both plots below compare **Partition SHAP** (left, probability contribution via hierarchical Owen values) against **LIME** (right, local linear surrogate coefficients). Green bars push toward the displayed predicted class; red bars push away.
+
+- **Example 1 — Overall Sentiment (`Positive`):** *"The case fits perfectly and feels sturdy."*
+  - **Result:** SHAP reconstruction error = **`0`**, LIME local **`R² = 0.859`**.
+  - **Why:** Both methods surface clean praise tokens (`perfectly`, `sturdy`, `fits`) as the dominant positive drivers, showing agreement on straightforward single-polarity reviews.
+- **Example 2 — Overall Sentiment (`Negative`):** *"The charger does not work and gets very hot."*
+  - **Result:** SHAP reconstruction error = **`5.55e-17`**, LIME local **`R² = 0.844`**.
+  - **Why:** Both methods concentrate weight on `not` and `work`, confirming the model responds directly to the negated defect phrase rather than surface punctuation or stop words.
+
+| Example 1 — Positive Review | Example 2 — Negative Review |
+| :---: | :---: |
+| ![SHAP vs LIME Example 1](outputs/visualizations/shap_lime_example_1.png) | ![SHAP vs LIME Example 2](outputs/visualizations/shap_lime_example_2.png) |
+
+*(Additional mixed-aspect attribution plots—Examples 3 & 4—are preserved in `outputs/visualizations/` and `outputs/explainability/ShopWiseAI-SHAP-LIME.html`.)*
+
+### **5. Product-Level Outcomes (200 Held-Out Amazon Products)**
+Processing all **60,000 test reviews** (**300 reviews per product**, **645.4 s** runtime) extracted **78,968 sentence/aspect mentions** across **1,958 product/aspect rows**:
+
+| Verdict | Products | Share | Why Products Land Here |
+| :--- | :---: | :---: | :--- |
+| **Recommended** | 52 | 26% | Consistently strong predicted sentiment across sufficient review evidence |
+| **Mixed** | 136 | 68% | Most common—real products attract praise on some features (e.g., fit) and complaints on others (e.g., battery/charging) |
+| **Avoid** | 12 | 6% | Concentrated negative predicted sentiment meeting the rule threshold |
+
+> *These labels summarize predicted review evidence via transparent rules—they are not independently verified buying advice.*
 
 ---
 
@@ -148,7 +246,7 @@ ShopWiseAI/
 │   ├── notebooks/                          # 4 executed Kaggle/analysis notebooks
 │   ├── results/                            # Metrics JSONs, HTML overview & predictions
 │   ├── tables/                             # Comparison CSVs and Excel workbook
-│   ├── visualizations/                     # Graphs, benchmark charts & XAI plots
+│   ├── visualizations/                     # Graphs and SHAP/LIME diagnostic plots
 │   ├── explainability/                     # SHAP/LIME attributions & HTML viewer
 │   ├── extended-validation/                # Stability tests, diagnostics & label form
 │   └── paper/                              # Final PDF report and Overleaf LaTeX source
@@ -166,28 +264,20 @@ ShopWiseAI/
 └── requirements-explainability.txt         # Full explainability dependencies
 ```
 
-> **Note:** Three files exceeding GitHub's 100 MB limit are excluded via `.gitignore`: `data/processed/reviews_train.csv` (382 MB) and the two `model.safetensors` weights (`distilbert-sentiment` and `distilbert-absa`, 255 MB each). All saved outputs, executed notebooks, tables, graphs, and reports are included in `outputs/` and `reports/`.
-
 ---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-
 - Python 3.13 (or 3.10+ compatible environment)
 - GPU recommended only if re-running transformer training or inference locally
-- Saved results, notebooks, tables, and graphs can be explored without training or a GPU
+- Saved notebooks, tables, graphs, and reports can be inspected without training or a GPU
 
 ### Installation
-
-1. **Clone the repository**
 ```bash
 git clone https://github.com/pranav2007kumar/ShopWiseAI.git
 cd ShopWiseAI
-```
 
-2. **Install dependencies**
-```bash
 # Core analysis only
 pip install -r requirements.txt
 
@@ -198,26 +288,23 @@ pip install -r requirements-models.txt
 pip install -r requirements-explainability.txt
 ```
 
-### Checking Artifacts & Running Tests
-
+### Verify Artifacts & Run Tests
 ```bash
 python -B scripts/check_project.py
 python -B tests/run_all_tests.py
 ```
 
-### Running Explainability Tools
-
+### Generate Explanations
 ```bash
 # Run saved demonstration explanations
 python -B scripts/explain_reviews.py
 
-# Explain a custom aspect sentiment prediction (requires local model weights)
+# Explain a custom aspect prediction (requires local model weights)
 python -B scripts/explain_reviews.py --task absa --aspect charging --text "The charger does not work."
 ```
 
-### Evaluating Human Aspect Labels
-
-Open [outputs/extended-validation/Label-Amazon-aspects.html](outputs/extended-validation/Label-Amazon-aspects.html) in a browser, label the blinded sentence/aspect pairs, download the JSON file, and score it with:
+### Score Independent Human Aspect Labels
+Open [outputs/extended-validation/Label-Amazon-aspects.html](outputs/extended-validation/Label-Amazon-aspects.html), label the 200 blinded sentence/aspect pairs, download the JSON file, and run:
 
 ```bash
 python -B scripts/evaluate_human_aspects.py "path/to/ShopWiseAI-my-human-labels.json"
@@ -225,114 +312,28 @@ python -B scripts/evaluate_human_aspects.py "path/to/ShopWiseAI-my-human-labels.
 
 ---
 
-## 📊 Features
+## 📝 Datasets & Dependencies
 
-### Overall Sentiment Pipeline
-- **Product-Disjoint Splits**: 600,000 English Amazon reviews across 2,000 products (`480k / 60k / 60k` reviews; `1,600 / 200 / 200` products).
-- **Strict Checkpoint Auditing**: Verified restoration across all fine-tuned transformer checkpoints (DistilBERT 104 tensors, BERT 201, RoBERTa 201).
-- **Error & Negation Analysis**: 10,000-review diagnostic slice comparing DistilBERT vs. Logistic Regression (77.26% vs. 69.93% on 3,193 negation reviews).
+Three files exceeding GitHub's 100 MB limit are excluded via `.gitignore`:
+- `data/processed/reviews_train.csv` (382 MB)
+- `models/notebook-2-v3/distilbert-sentiment/model.safetensors` (255 MB)
+- `models/notebook-3-v3/distilbert-absa/model.safetensors` (255 MB)
 
-### Aspect-Based Sentiment Analysis (ABSA)
-- **Leak-Free Sentence Grouping**: 2,313 SemEval laptop examples split with zero normalized-sentence overlap (`1,629 / 330 / 354`).
-- **Estimated 1–5 Feature Ratings**: 1,958 product/aspect pairs derived from 78,968 sentence/aspect mentions across 200 test products.
-- **Rule-Based Product Verdicts**: 52 `Recommended` (26%), 136 `Mixed` (68%), and 12 `Avoid` (6%).
+Included datasets:
+- **Amazon Reviews (English):** `600,000` reviews across `2,000` products (`480k / 60k / 60k` product-disjoint splits). Overall labels derive from star ratings (`1–2` negative, `3` neutral, `4–5` positive).
+- **SemEval Laptop ABSA:** `2,313` gold-labeled sentence/aspect pairs (`1,629 / 330 / 354` sentence-grouped splits, conflict labels removed).
 
-### Explainability & Diagnostics
-- **SHAP & LIME Explanations**: Interactive HTML report, JSON attributions, and side-by-side comparison graphs.
-- **Mixed-Aspect Probes**: 14 authored multi-feature test sentences exposing cross-aspect feature confusion.
-- **LIME Stability Study**: 40 LIME fits across 5 random seeds and 8 SHAP checks.
-
----
-
-## 📈 Results
-
-### Overall Sentiment (60,000-Review Held-Out Test Set)
-
-| Model | Accuracy | Macro-F1 | Neutral F1 | Batched ms/review | Device |
-|---|---:|---:|---:|---:|---|
-| **RoBERTa-base** | **88.07%** | **0.7250** | **0.4393** | 5.7437 | cuda |
-| BERT-base | 87.16% | 0.7112 | 0.4095 | 6.4016 | cuda |
-| DistilBERT *(retained)* | 86.36% | 0.7029 | 0.3952 | 3.1886 | cuda |
-| TF-IDF LogReg | 80.65% | 0.6296 | 0.3216 | 0.0289 | cpu |
-| TF-IDF SVM | 84.49% | 0.6265 | 0.2774 | 0.0304 | cpu |
-| RoBERTa Zero-Shot | 81.63% | 0.6003 | 0.1928 | 8.7493 | cuda |
-| VADER | 76.86% | 0.4988 | 0.1197 | 0.3083 | cpu |
-
-### Aspect-Based Sentiment Analysis (SemEval Laptop Test Split, 354 Examples)
-
-| Model | Accuracy | Macro-F1 |
-|---|---:|---:|
-| **RoBERTa-base-ABSA** | **78.81%** | **0.7748** |
-| BERT-base-ABSA | 73.45% | 0.7193 |
-| DistilBERT-ABSA *(retained)* | 72.88% | 0.7160 |
-| TF-IDF + SVM (aspect-aware) | 70.06% | 0.6586 |
-| VADER (sentence-level) | 62.43% | 0.5918 |
-
-### Product Verdicts (200 Held-Out Amazon Test Products)
-
-| Verdict | Products | Share |
-|---|---:|---:|
-| Recommended | 52 | 26% |
-| Mixed | 136 | 68% |
-| Avoid | 12 | 6% |
-
-### Graphs & Visualizations
-
-| LIME Seed Stability | Mixed-Aspect Diagnostic |
-| :---: | :---: |
-| ![LIME Stability](outputs/visualizations/lime_stability.png) | ![Mixed-Aspect Diagnostic](outputs/visualizations/mixed_aspect_diagnostic.png) |
-
-| SHAP vs. LIME — Example 1 | SHAP vs. LIME — Example 2 |
-| :---: | :---: |
-| ![SHAP vs LIME Example 1](outputs/visualizations/shap_lime_example_1.png) | ![SHAP vs LIME Example 2](outputs/visualizations/shap_lime_example_2.png) |
-
-Pre-computed results are available in `outputs/`:
-- **outputs/notebooks/**: Four executed notebooks with full outputs and plots
-- **outputs/results/**: JSON metrics, checkpoint audits, predictions, and [ShopWiseAI-results.html](outputs/results/ShopWiseAI-results.html)
-- **outputs/tables/**: Comparison CSVs and [ShopWiseAI-results.xlsx](outputs/tables/ShopWiseAI-results.xlsx)
-- **outputs/visualizations/**: Benchmark graphs, diagnostic plots, and XAI charts
-- **outputs/paper/**: [ShopWiseAI-Final-Report.pdf](outputs/paper/ShopWiseAI-Final-Report.pdf) and Overleaf LaTeX source
-
----
-
-## 📦 Dependencies
-
-Core dependencies:
-- Python 3.13
-- PyTorch == 2.7.1
-- Transformers == 5.15.0
-- numpy == 2.2.3
-- pandas == 2.3.1
-- scikit-learn == 1.9.0
-- shap == 0.52.0
-- lime == 0.2.0.1
-- matplotlib == 3.10.5
-- joblib == 1.4.2
-
-See `requirements.txt`, `requirements-models.txt`, and `requirements-explainability.txt` for exact specifications.
-
----
-
-## 📝 Datasets
-
-- **Amazon Reviews (English)**: 600,000 reviews across 2,000 products, partitioned into product-disjoint train (480k), validation (60k), and test (60k) sets. Labels are derived from star ratings (1–2 negative, 3 neutral, 4–5 positive).
-- **SemEval Laptop ABSA**: 2,313 gold-labeled sentence/aspect examples (excluding conflicts), split by normalized sentence into train (1,629), validation (330), and test (354).
+Core dependencies are listed in `requirements.txt`, `requirements-models.txt`, and `requirements-explainability.txt` (`PyTorch 2.7.1`, `Transformers 5.15.0`, `numpy 2.2.3`, `pandas 2.3.1`, `scikit-learn 1.9.0`, `shap 0.52.0`, `lime 0.2.0.1`, `matplotlib 3.10.5`, `joblib 1.4.2`).
 
 ---
 
 ## ⚠️ Limitations
 
-- The 1–5 aspect ratings convert predicted sentiment counts and are not customer-provided feature stars.
-- Product verdicts (`Recommended` / `Mixed` / `Avoid`) are deterministic rules, not validated buying recommendations.
-- Amazon-domain aspect sentiment accuracy remains unmeasured pending independent human labels; SemEval laptop ABSA scores do not establish Amazon accuracy.
-- Classical and transformer sentiment models use different training budgets (full 480k vs. 100k sample).
-- SHAP/LIME explain model outputs and do not prove correctness or causality.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to open an issue or submit a Pull Request.
+- The **1–5 aspect ratings** convert predicted sentiment counts; they are not customer-provided feature stars.
+- **Product verdicts** (`Recommended` / `Mixed` / `Avoid`) are deterministic rules, not validated buying recommendations.
+- **Amazon-domain aspect accuracy** remains unmeasured pending independent human labels; SemEval laptop scores do not establish Amazon accuracy.
+- Classical and transformer sentiment models use **different training budgets** (`480k` full train vs. `100k` sample), and single-split comparisons do not establish statistical significance.
+- **SHAP/LIME** explain local model outputs under `[MASK]` perturbations and do not prove correctness, causality, or model-wide faithfulness.
 
 ---
 
@@ -341,6 +342,8 @@ Contributions are welcome! Please feel free to open an issue or submit a Pull Re
 - SemEval ABSA benchmark organizers and dataset contributors
 - Hugging Face Transformers (`distilbert-base-uncased`, `bert-base-uncased`, `roberta-base`)
 - SHAP and LIME explainability library authors
+
+Contributions and issues are welcome via Pull Request.
 
 ---
 
